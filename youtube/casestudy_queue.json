@@ -1,0 +1,53 @@
+{
+ "note": "Pre-rendered portfolio case-study Shorts. Upload in this order, public, one per slot. Facts were checked against each rushkar.com case-study page on 2026-12-07.",
+ "queue": [
+  {
+   "script": "scripts/casestudies/2026-12-08-ai-medication-refill.json",
+   "video": "videos/casestudies/2026-12-08-ai-medication-refill.mp4",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "script": "scripts/casestudies/2026-12-09-taxi-fleet-platform.json",
+   "video": "videos/casestudies/2026-12-09-taxi-fleet-platform.mp4",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "script": "scripts/casestudies/2026-12-10-insurance-lead-matching.json",
+   "video": "videos/casestudies/2026-12-10-insurance-lead-matching.mp4",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "script": "scripts/casestudies/2026-12-11-freelancer-link.json",
+   "video": "videos/casestudies/2026-12-11-freelancer-link.mp4",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "script": "scripts/casestudies/2026-12-12-talent-discovery-platform.json",
+   "video": "videos/casestudies/2026-12-12-talent-discovery-platform.mp4",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "script": "scripts/casestudies/2026-12-13-home-services-app.json",
+   "video": "videos/casestudies/2026-12-13-home-services-app.mp4",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "script": "scripts/casestudies/2026-12-14-towing-app.json",
+   "video": "videos/casestudies/2026-12-14-towing-app.mp4",
+   "status": "queued",
+   "youtube_id": null
+  },
+  {
+   "script": "scripts/casestudies/2026-12-15-inventory-procurement.json",
+   "video": "videos/casestudies/2026-12-15-inventory-procurement.mp4",
+   "status": "queued",
+   "youtube_id": null
+  }
+ ]
+}

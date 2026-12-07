@@ -34,3 +34,11 @@ This is the checklist the daily scheduled Claude run follows. Standing approval 
 9. **Post routine replies** with `reply_to_comment`; add ids to `replied_comments`; set the video's `status` to "published"; commit and push.
 10. **Report to the owner** (SendUserMessage + push notification, romanized Gujarati): the live link, topic + sources, title, replies posted, comments held for them, and on Mondays the weekly insight. If they ask for a change, use `update_video_details` (or set it private).
 11. **Mondays**: before step 2, read the last 7 days of views, average_view_percentage, likes, subscribers_gained per video (Windsor). Name the best and worst Short and one change to try this week (yt-audit / yt-retention approach). Include it in the message.
+
+
+## Case-study Shorts (added 2026-12-07)
+`casestudy_queue.json` holds 8 pre-rendered Shorts made from rushkar.com/portfolio.aspx (already fact-checked; do not re-render unless broken). The Windsor plan allows **1 YouTube upload per day** (resets at midnight Pacific). So:
+- If the last uploaded video in `history.json` has `kind` "trending" and the queue still has a "queued" item: today, upload the next queued case study (its JSON has title, description, tags; URL = raw GitHub link of its `video`), public, category 28. Do NOT make a trending video today. Mark it "published" with its youtube_id in the queue AND add it to history.json with `kind` "casestudy".
+- Otherwise: make the normal trending Short (`kind` "trending").
+- After the day's upload, try a second upload of the other kind; if Windsor says the daily limit is reached, stop - it waits for the next run.
+- When the queue is empty, it is trending every day.
