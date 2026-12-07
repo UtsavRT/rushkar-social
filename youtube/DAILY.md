@@ -42,3 +42,8 @@ This is the checklist the daily scheduled Claude run follows. Standing approval 
 - Otherwise: make the normal trending Short (`kind` "trending").
 - After the day's upload, try a second upload of the other kind; if Windsor says the daily limit is reached, stop - it waits for the next run.
 - When the queue is empty, it is trending every day.
+
+## Playlists (created 2026-12-07)
+After every upload, Windsor `add_video_to_playlist`:
+- trending Short → `PLVbGba1UuNYU` ("Daily Tech Tips (Shorts)")
+- case study → `PLOea7tzm8yC4` ("Project Case Studies: How We Built It")
