@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-12",
+ "topic": "Case study: talent-discovery-platform",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "We Built a Talent App for Showbiz in 4 Months #shorts",
+ "description": "How we built a talent marketplace for the entertainment industry: a website, Android and iOS apps and an admin panel for talent profiles, employers, jobs and auditions, messaging and subscriptions.\n\nDelivered in four months from concept to launch, and live for over a year.\n\nFull case study: https://rushkar.com/ai-talent-discovery-platform-development.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #appdevelopment #flutter #casestudy #marketplace",
+ "tags": [
+  "talent marketplace",
+  "entertainment app",
+  "audition app",
+  "Flutter app development",
+  "iOS and Android app",
+  "marketplace development",
+  ".NET Web API",
+  "Azure",
+  "app development case study",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You lose talent if your auditions live on 5 different sites. How did one app fix that in 4 months?",
+   "head": "Showbiz talent, 1 app",
+   "highlight": "1 app",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "In entertainment, talent, portfolios, employers and auditions were spread across separate platforms.",
+   "head": "The problem",
+   "sub": "Talent and auditions scattered everywhere",
+   "tag": "Entertainment"
+  },
+  {
+   "kind": "point",
+   "say": "We built a website, Android and iOS apps, and an admin panel, all on one platform.",
+   "head": "What we built",
+   "bullets": [
+    "Website",
+    "Android + iOS",
+    "Admin panel"
+   ],
+   "tag": "Multi-platform"
+  },
+  {
+   "kind": "point",
+   "say": "Talent profiles, jobs and auditions, direct messaging and subscriptions. In five language options.",
+   "head": "Inside the app",
+   "bullets": [
+    "Profiles & auditions",
+    "Messaging",
+    "Subscriptions"
+   ],
+   "tag": "Features"
+  },
+  {
+   "kind": "stat",
+   "big": "4 mo",
+   "say": "Concept to launch in four months. Live for over a year, built with Flutter, dot net and Azure.",
+   "head": "concept to launch",
+   "tag": "Delivery"
+  },
+  {
+   "kind": "cta",
+   "say": "Have a marketplace idea? Comment IDEA, and follow for more real builds.",
+   "head": "Comment \"IDEA\"",
+   "highlight": "IDEA",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}

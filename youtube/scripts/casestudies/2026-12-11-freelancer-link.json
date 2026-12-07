@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-11",
+ "topic": "Case study: freelancer-link",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "From WhatsApp Chaos to One Platform in 12 Weeks #shorts",
+ "description": "How we built Freelancer Link, a workforce management platform for a professional services company in the UAE that was running on phone calls, WhatsApp, email and spreadsheets.\n\nThe admin team verifies users and assigns freelancers by skills, experience, availability and workload, with an operations calendar, invoices, payments and reports. Live in 12 weeks.\n\nFull case study: https://rushkar.com/freelancer-link-workforce-management-platform.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #uae #businessautomation #casestudy #saas",
+ "tags": [
+  "workforce management software",
+  "freelancer management",
+  "UAE app development",
+  "business automation",
+  "custom software",
+  "ASP.NET Core",
+  "Azure",
+  "SaaS development",
+  "app development case study",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You waste hours if you chase freelancers on WhatsApp and spreadsheets. What changed for this UAE company in 12 weeks?",
+   "head": "WhatsApp chaos to 1 platform",
+   "highlight": "1 platform",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "Finding freelancers, verifying them, assigning projects, invoices and payments. All done by phone, WhatsApp, email and spreadsheets.",
+   "head": "Before",
+   "sub": "Calls, WhatsApp, email and spreadsheets",
+   "tag": "UAE · Workforce"
+  },
+  {
+   "kind": "point",
+   "say": "We built Freelancer Link. The team verifies people and assigns work by skills, experience, availability and workload.",
+   "head": "Freelancer Link",
+   "bullets": [
+    "Verified freelancers",
+    "Smart assignment",
+    "Ops calendar"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "point",
+   "say": "Invoices, payments, notifications and reports, all in one place, with role-based access.",
+   "head": "All in one place",
+   "bullets": [
+    "Invoices & payments",
+    "Notifications",
+    "Reports"
+   ],
+   "tag": "Features"
+  },
+  {
+   "kind": "stat",
+   "big": "12 wks",
+   "say": "From the first conversation to a live platform in twelve weeks, with a demo every week.",
+   "head": "first call to live",
+   "tag": "Delivery"
+  },
+  {
+   "kind": "cta",
+   "say": "Still running on spreadsheets? Comment APP, and follow for more real builds.",
+   "head": "Comment \"APP\"",
+   "highlight": "APP",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}

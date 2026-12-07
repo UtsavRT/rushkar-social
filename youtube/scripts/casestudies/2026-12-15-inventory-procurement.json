@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-15",
+ "topic": "Case study: inventory-procurement",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "One Platform for Stock, Invoices and Shipments #shorts",
+ "description": "How we built a custom inventory and procurement platform that keeps products, purchases, invoices, payments, shipments, warehouse stock and orders in one place.\n\nLow-stock and slow-moving stock alerts, and role-based access for admins, sales and warehouse teams. Built with .NET, SQL Server and Azure.\n\nFull case study: https://rushkar.com/smart-inventory-procurement-management-platform.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #inventory #erp #casestudy #softwaredevelopment",
+ "tags": [
+  "inventory management software",
+  "procurement software",
+  "warehouse management",
+  "stock management",
+  "ERP development",
+  "custom software development",
+  ".NET development",
+  "Azure",
+  "software case study",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You lose sales every time your stock runs out without warning. How does 1 platform warn you before it happens?",
+   "head": "Stock alerts before you run out",
+   "highlight": "before",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "Products, purchases, invoices, shipments and orders were spread across separate systems.",
+   "head": "The problem",
+   "sub": "Too many separate systems",
+   "tag": "Enterprise operations"
+  },
+  {
+   "kind": "point",
+   "say": "We built one platform for all of it. Purchasing and invoices, shipments and warehouse, stock counts and orders.",
+   "head": "1 platform",
+   "bullets": [
+    "Purchasing & invoices",
+    "Shipments & warehouse",
+    "Stock & orders"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "point",
+   "say": "It flags low stock and slow-moving stock, so the team can act early.",
+   "head": "Low-stock alerts",
+   "sub": "Plus slow-moving stock monitoring",
+   "tag": "Key feature"
+  },
+  {
+   "kind": "point",
+   "say": "Admins, sales and warehouse teams each see only what they need. Built on dot net, SQL Server and Azure.",
+   "head": "Role-based access",
+   "code": "roles:\n  admin\n  sales\n  warehouse\nstack:\n  .NET + SQL Server\n  Azure",
+   "tag": "Under the hood"
+  },
+  {
+   "kind": "cta",
+   "say": "Still juggling spreadsheets? Comment STOCK, and follow for more real builds.",
+   "head": "Comment \"STOCK\"",
+   "highlight": "STOCK",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}

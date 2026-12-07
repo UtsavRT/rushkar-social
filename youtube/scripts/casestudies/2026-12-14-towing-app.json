@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-14",
+ "topic": "Case study: towing-app",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "How We Built an On-Demand Towing App #shorts",
+ "description": "How we built an on-demand towing platform: customers book a tow and track the driver live, drivers receive and accept jobs, and admins manage bookings, payments and commissions.\n\nA customer app, a driver app and a web admin panel on one backend, with Flutter, .NET, AWS, Stripe Connect, Google Maps and real-time MQTT.\n\nFull case study: https://rushkar.com/on-demand-towing-app-development.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #appdevelopment #ondemand #casestudy #flutter",
+ "tags": [
+  "towing app",
+  "on-demand app development",
+  "roadside assistance app",
+  "driver app",
+  "live tracking app",
+  "Flutter app",
+  "Stripe Connect",
+  "marketplace app",
+  "app development case study",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "If your car breaks down at 2 AM, you waste time calling around. What if 1 tap fixed that?",
+   "head": "Tow truck in 1 tap",
+   "highlight": "1 tap",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "Customers had to call several towing companies. And businesses struggled to track jobs, match drivers and handle payments.",
+   "head": "The problem",
+   "sub": "Calling around, manual dispatch, messy payments",
+   "tag": "Towing"
+  },
+  {
+   "kind": "point",
+   "say": "We built a customer app to book and track the truck live, a driver app to accept jobs, and an admin panel.",
+   "head": "What we built",
+   "bullets": [
+    "Book + live tracking",
+    "Driver job app",
+    "Admin panel"
+   ],
+   "tag": "3 apps"
+  },
+  {
+   "kind": "point",
+   "say": "It runs as a marketplace. Payments go through Stripe Connect, and the business earns a commission on every job.",
+   "head": "Marketplace model",
+   "sub": "Stripe Connect payments with commission",
+   "tag": "Business model"
+  },
+  {
+   "kind": "point",
+   "say": "Real-time updates with MQTT, maps from Google, and a dot net backend on AWS.",
+   "head": "The stack",
+   "code": "apps:     Flutter\nbackend:  .NET\ncloud:    AWS\nrealtime: MQTT\nmaps:     Google Maps\npay:      Stripe Connect",
+   "tag": "Under the hood"
+  },
+  {
+   "kind": "cta",
+   "say": "Need an on-demand app? Comment TOW, and follow for more real builds.",
+   "head": "Comment \"TOW\"",
+   "highlight": "TOW",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-10",
+ "topic": "Case study: insurance-lead-matching",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "How We Built an Insurance Lead Matching Platform #shorts",
+ "description": "How we built a lead matching and quote management platform for the US auto insurance market: customers create one structured profile, and it is matched to the criteria each insurance firm sets.\n\nFour roles (customer, agent, firm, admin), shared or exclusive leads, and agent quote workflows. Built in 20 weeks by a team of eight.\n\nFull case study: https://rushkar.com/ai-powered-insurance-lead-matching-platform.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #insurtech #saas #casestudy #webdevelopment",
+ "tags": [
+  "insurance software",
+  "lead matching",
+  "insurtech",
+  "insurance lead generation",
+  "auto insurance platform",
+  "Angular",
+  ".NET development",
+  "SaaS development",
+  "app development case study",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You lose leads if your customers retype their car details for every quote. What if 1 profile did it?",
+   "head": "1 profile. Every quote.",
+   "highlight": "1 profile.",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "In US auto insurance, customers repeat their driver, vehicle and coverage details to every provider. And firms struggle to find the right leads.",
+   "head": "The problem",
+   "sub": "Same details, typed again and again",
+   "tag": "US auto insurance"
+  },
+  {
+   "kind": "point",
+   "say": "We built one platform with four roles. Customers, agents, firms and admins.",
+   "head": "4 roles, 1 platform",
+   "bullets": [
+    "Customer",
+    "Agent",
+    "Firm",
+    "Admin"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "point",
+   "say": "Each firm sets its sweet spot. The platform matches customer profiles to it, and sends them as shared or exclusive leads.",
+   "head": "Smart matching",
+   "sub": "Profiles matched to each firm's \"sweet spot\"",
+   "tag": "How it works"
+  },
+  {
+   "kind": "point",
+   "say": "Built with Angular, dot net and SQL Server, with Stripe, Twilio and RingCentral. Twenty weeks, a team of eight.",
+   "head": "20 weeks, team of 8",
+   "code": "frontend: Angular\nbackend:  .NET\ndb:       SQL Server\npay:      Stripe\ncalls:    Twilio, RingCentral",
+   "tag": "Under the hood"
+  },
+  {
+   "kind": "cta",
+   "say": "Building a lead platform? Comment LEADS, and follow for more real builds.",
+   "head": "Comment \"LEADS\"",
+   "highlight": "LEADS",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}

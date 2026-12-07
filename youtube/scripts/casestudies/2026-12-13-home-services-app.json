@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-13",
+ "topic": "Case study: home-services-app",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "What It Takes to Build a Home Services App #shorts",
+ "description": "How we built an on-demand home services platform: a customer app to browse services, pick a slot and pay, a service provider app for assigned jobs, and a web admin panel, all on one shared backend.\n\nBuilt with Flutter, .NET, SQL Server and AWS, with Razorpay payments, OTP login and push notifications.\n\nFull case study: https://rushkar.com/on-demand-home-services-marketplace.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #appdevelopment #ondemand #casestudy #flutter",
+ "tags": [
+  "home services app",
+  "on-demand app development",
+  "booking app",
+  "service marketplace",
+  "Flutter app",
+  ".NET backend",
+  "AWS",
+  "Razorpay integration",
+  "app development case study",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You lose customers if your booking takes 10 phone calls. What does a 3-tap booking app need?",
+   "head": "What a 3-tap booking app needs",
+   "highlight": "3-tap",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "The answer is three apps on one shared backend.",
+   "head": "3 apps, 1 backend",
+   "bullets": [
+    "Customer app",
+    "Provider app",
+    "Admin panel"
+   ],
+   "tag": "Home services"
+  },
+  {
+   "kind": "point",
+   "say": "Customers browse services, pick a time slot and pay inside the app, with OTP login and booking history.",
+   "head": "Customer app",
+   "bullets": [
+    "Browse services",
+    "Pick a slot",
+    "Pay in-app"
+   ],
+   "tag": "For customers"
+  },
+  {
+   "kind": "point",
+   "say": "Providers see their assigned jobs and update the status. The admin manages pricing, slots and assignments.",
+   "head": "Provider + admin",
+   "sub": "Jobs, status, pricing, slots and assignments",
+   "tag": "For the business"
+  },
+  {
+   "kind": "point",
+   "say": "The stack: Flutter, dot net, SQL Server and AWS, with Razorpay, Twilio and Firebase.",
+   "head": "The stack",
+   "code": "apps:    Flutter\nbackend: .NET\ndb:      SQL Server\ncloud:   AWS\npay:     Razorpay\nOTP:     Twilio\npush:    Firebase",
+   "tag": "Under the hood"
+  },
+  {
+   "kind": "cta",
+   "say": "Want an app like this? Comment BOOK, and follow for more real builds.",
+   "head": "Comment \"BOOK\"",
+   "highlight": "BOOK",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}

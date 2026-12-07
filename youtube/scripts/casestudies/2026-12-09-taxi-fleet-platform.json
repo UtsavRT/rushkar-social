@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-09",
+ "topic": "Case study: taxi-fleet-platform",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "600,000 Rides in 6 Months: Our Taxi App Build #shorts",
+ "description": "How we built a taxi booking and fleet management platform for a mobility operator in the GCC: a customer app, a driver app and an admin web platform with live fleet tracking.\n\nIn its first six months: 600,000 rides, a 90% completion rate, 1.75 minutes average driver assignment and a 96% payment success rate. Built in 20 weeks.\n\nFull case study: https://rushkar.com/taxi-booking-fleet-management-platform-mobility-platform-case-study.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #appdevelopment #taxiapp #casestudy #flutter",
+ "tags": [
+  "taxi app development",
+  "fleet management software",
+  "ride hailing app",
+  "mobility platform",
+  "Flutter app",
+  "app development case study",
+  "GCC app development",
+  "real-time tracking",
+  "MQTT",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You lose riders every minute your app waits for a driver. So how did this one average 1.75 minutes over 600,000 rides?",
+   "head": "1.75 min to assign a driver",
+   "highlight": "1.75 min",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "A mobility company in the Gulf needed customers, drivers and dispatch in sync, in real time.",
+   "head": "The challenge",
+   "sub": "Customers, drivers and dispatch, live and in sync",
+   "tag": "GCC mobility"
+  },
+  {
+   "kind": "point",
+   "say": "We built three connected apps. A customer app for on-demand, scheduled and hourly rides. A driver app. And an admin platform with live fleet tracking.",
+   "head": "3 connected apps",
+   "bullets": [
+    "Customer app",
+    "Driver app",
+    "Admin + live tracking"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "stat",
+   "big": "600K",
+   "say": "In the first six months: six hundred thousand rides, with a ninety percent completion rate.",
+   "head": "rides in 6 months",
+   "tag": "Results"
+  },
+  {
+   "kind": "stat",
+   "big": "96%",
+   "say": "Ninety six percent of payments succeed. And it was built in just twenty weeks.",
+   "head": "payment success",
+   "tag": "Built in 20 weeks"
+  },
+  {
+   "kind": "cta",
+   "say": "Planning a mobility app? Comment RIDE, and follow for more real builds.",
+   "head": "Comment \"RIDE\"",
+   "highlight": "RIDE",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}
