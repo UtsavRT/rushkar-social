@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-07",
+  "topic": "Google INP: website responsiveness",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "title": "Is Your Website Failing Google's 200ms Test? #shorts",
+  "description": "Google measures how fast your website reacts to every tap and click. It's called INP (Interaction to Next Paint), and a good score is under 200 milliseconds.\n\nIn this short: what INP is, the 3 most common fixes, and how to check your own site for free with PageSpeed Insights (pagespeed.web.dev).\n\nWant a second opinion on your website's speed? Rushkar Technology builds and optimises web and mobile apps: https://rushkar.com\n\n#shorts #webdevelopment #seo #corewebvitals #websitespeed",
+  "tags": ["INP", "Interaction to Next Paint", "Core Web Vitals", "website speed", "Google ranking", "PageSpeed Insights", "web development", "website optimization", "SEO tips", "JavaScript performance", "Rushkar Technology"],
+  "scenes": [
+    {"kind": "hook", "stat": true, "say": "You have 200 milliseconds before a customer gives up on your website. Does yours pass?", "head": "Does your website pass the 200ms test?", "highlight": "200ms", "tag": "Website speed"},
+    {"kind": "point", "say": "Since March 2024, Google measures INP. Interaction to Next Paint. It's how fast your site reacts when someone taps a button.", "head": "Google's INP score", "sub": "Interaction to Next Paint: how fast your site reacts to a tap or click", "tag": "Core Web Vitals"},
+    {"kind": "stat", "big": "200ms", "say": "Under 200 milliseconds is good. Over half a second is poor, and your visitors feel that lag.", "head": "Good. Over 500ms is poor.", "tag": "The target"},
+    {"kind": "point", "say": "Three fixes. Break up long JavaScript tasks. Load chat widgets and trackers later. And show feedback the moment a button is tapped.", "head": "3 quick fixes", "bullets": ["Split long JS tasks", "Delay 3rd-party scripts", "Instant tap feedback"], "tag": "Fix it"},
+    {"kind": "point", "say": "Check yours for free. Open PageSpeed Insights, paste your link, and look for INP.", "head": "Check yours free", "code": "pagespeed.web.dev\n> paste your URL\n> find: INP\n  good  <= 200 ms\n  poor  >  500 ms", "tag": "Try it"},
+    {"kind": "cta", "say": "Comment INP and we'll tell you what to fix first. Follow for a new tech tip every day.", "head": "Comment \"INP\" for a free tip", "highlight": "INP", "tag": "Rushkar Technology"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+ "videos": [
+  {
+   "date": "2026-12-07",
+   "topic": "Google INP: website responsiveness",
+   "script": "scripts/2026-12-07-inp.json",
+   "video": "videos/2026-12-07-inp.mp4",
+   "youtube_id": null,
+   "status": "rendered"
+  }
+ ]
+}
