@@ -1,14 +1,14 @@
 {
- "videos": [
-  {
-   "date": "2026-12-07",
-   "topic": "Google INP: website responsiveness",
-   "script": "scripts/2026-12-07-inp.json",
-   "video": "videos/2026-12-07-inp.mp4",
-   "youtube_id": "ErtZtvcDgcY",
-   "status": "uploaded_private",
-   "title": "Is Your Website Failing Google's 200ms Test? #shorts"
-  }
- ],
- "replied_comments": []
+  "videos": [
+    {
+      "date": "2026-12-07",
+      "topic": "Google INP: website responsiveness",
+      "script": "scripts/2026-12-07-inp.json",
+      "video": "videos/2026-12-07-inp.mp4",
+      "youtube_id": "ErtZtvcDgcY",
+      "status": "published",
+      "title": "Is Your Website Failing Google's 200ms Test? #shorts"
+    }
+  ],
+  "replied_comments": []
 }

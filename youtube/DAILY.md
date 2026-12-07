@@ -1,6 +1,6 @@
 # Rushkar Technology – daily YouTube Short (procedure)
 
-This is the checklist the daily scheduled Claude run follows. The owner approves every publish.
+This is the checklist the daily scheduled Claude run follows. Standing approval from the owner (2026-12-07, "publish kri dejo daily tmari rite"): publish daily without waiting.
 
 ## Channel
 - YouTube channel: **Rushkar Technology** (connected through the Windsor.ai connector, connector id `youtube`, account `165562`).
@@ -8,7 +8,7 @@ This is the checklist the daily scheduled Claude run follows. The owner approves
 - Goal: one useful, trending IT Short a day that people search for and share, with a soft link to rushkar.com.
 
 ## Rules that never change
-1. **Nothing goes public without the owner's "yes" in chat.** Upload as `private`. Comment replies are drafts until approved.
+1. **Auto-publish is approved by the owner.** Upload as `public` only after every quality check passes (facts verified by 2 sources, frames checked, title lint OK). If any check fails or a fact can't be verified, upload `private` instead and ask the owner. Routine comment replies (thanks, simple tech questions) are posted directly; anything about prices, quotes, hiring, complaints, criticism of Rushkar, legal, or a sales lead is NOT replied to - list it for the owner.
 2. **No invented facts or numbers.** Every claim comes from a source found today (search) or is common, checkable knowledge. Name versions/dates exactly. If unsure, leave it out.
 3. **No claims about Rushkar** (years, project counts, client results) unless the owner confirmed them in chat.
 4. No other company's logo, no copyrighted music, no faces of real people.
@@ -29,8 +29,8 @@ This is the checklist the daily scheduled Claude run follows. The owner approves
 5. **Render**: `cd youtube && python3 engine/make_short.py scripts/X.json videos/X.mp4` (≈3 min). Pull 6 frames with ffmpeg and look at them: text must not overflow, no empty scene, captions readable.
 6. **Host**: commit the script + video + history update, push branch `youtube`. Video URL:
    `https://raw.githubusercontent.com/UtsavRT/rushkar-social/youtube/youtube/videos/X.mp4`
-7. **Upload private**: Windsor `execute_action` → connector `youtube`, action `upload_video`, params: video_url, title, description, tags, `category_id` "28" (Science & Technology), `made_for_kids` false, `privacy_status` "private". Save the returned video id in `history.json`.
+7. **Upload public**: Windsor `execute_action` → connector `youtube`, action `upload_video`, params: video_url, title, description, tags, `category_id` "28" (Science & Technology), `made_for_kids` false, `privacy_status` "public" (or "private" if a check failed). Save the returned video id in `history.json`.
 8. **Comments**: Windsor `get_data` (youtube, fields comment_id, comment_text, comment_author, comment_video_id, comment_published_at, comment_reply_count, last 7 days). Skip ids in `history.json → replied_comments`. Draft replies with the `yt-comment` rules: triage (questions, corrections, praise, bait = no reply), under 30 words, answer first, no promises of videos, no emoji.
-9. **Ask the owner** (SendUserMessage + push notification), in this order: the YouTube Studio link of the private video, title, first 2 description lines, tags, and the comment drafts numbered. End with: **"Reply 'publish' to make it public and post the replies, or tell me what to change."**
-10. **Only after the owner says yes in this chat**: `update_video_details` with `privacy_status` "public"; post each approved reply with `reply_to_comment`; add the comment ids to `replied_comments`; set the video's `status` to "published"; push.
+9. **Post routine replies** with `reply_to_comment`; add ids to `replied_comments`; set the video's `status` to "published"; commit and push.
+10. **Report to the owner** (SendUserMessage + push notification, romanized Gujarati): the live link, topic + sources, title, replies posted, comments held for them, and on Mondays the weekly insight. If they ask for a change, use `update_video_details` (or set it private).
 11. **Mondays**: before step 2, read the last 7 days of views, average_view_percentage, likes, subscribers_gained per video (Windsor). Name the best and worst Short and one change to try this week (yt-audit / yt-retention approach). Include it in the message.
