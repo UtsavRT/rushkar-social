@@ -9,7 +9,23 @@
       "status": "published",
       "title": "Is Your Website Failing Google's 200ms Test? #shorts",
       "kind": "trending"
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Case study: AI medication refill forecasting",
+      "script": "scripts/casestudies/2026-12-08-ai-medication-refill.json",
+      "video": "videos/casestudies/2026-12-08-ai-medication-refill.mp4",
+      "youtube_id": "CFl2SpnOqnk",
+      "status": "published",
+      "title": "We Built AI That Reads Prescriptions #shorts",
+      "kind": "casestudy",
+      "playlist": "PLOea7tzm8yC4",
+      "instagram_video": "videos/casestudies/2026-12-08-ai-medication-refill-ig.mp4",
+      "instagram_buffer_post_id": "6b17bcb42e4578a540393d69",
+      "instagram_scheduled": "2026-12-08T19:10:00+05:30",
+      "instagram_caption": "AI automation case study: we built AI that reads prescriptions and predicts every refill 💊\n\nA pharmacy supply business in the UK, Europe and the USA had staff reading free-text dosage notes by hand.\nOur live AI platform reads the dosage, forecasts the next refill date and sends SMS reminders.\nAnd when the data isn't clear, it never guesses: a person reviews the record.\nBuilt with .NET, SQL Server and the OpenAI API.\n\nSend this to a founder friend still doing this by hand 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#aiautomation #healthtech #aitools #softwaredevelopment"
     }
   ],
-  "replied_comments": []
+  "replied_comments": [],
+  "replied_ig_comments": []
 }
