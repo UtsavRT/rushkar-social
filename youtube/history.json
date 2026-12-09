@@ -31,14 +31,21 @@
       "script": "scripts/2026-12-09-pqc-encryption.json",
       "video": "videos/2026-12-09-pqc-encryption.mp4",
       "instagram_video": "videos/2026-12-09-pqc-encryption-ig.mp4",
-      "youtube_id": null,
-      "status": "rendered - waiting for Windsor daily upload limit reset (08:00 UTC)",
+      "youtube_id": "piROo9XPu1M",
+      "status": "published",
       "title": "8 Tech Giants Say Upgrade Your Encryption Now #shorts",
       "kind": "trending",
       "sources": [
         "https://www.foley.com/insights/publications/2026/12/what-the-new-federal-joint-statement-on-ai-driven-cryptographic-advances-means-for-your-business/",
         "https://www.eweek.com/news/nsa-post-quantum-cryptography-migration/"
-      ]
+      ],
+      "playlist": "PLVbGba1UuNYU",
+      "instagram_buffer_post_id": "6b190e34a36ac38d49b5ccaa",
+      "instagram_scheduled": "2026-12-09T19:10:00+05:30",
+      "instagram_caption": "Is your website encryption ready? 8 tech giants just said: upgrade now 🔐\n\nOn Dec 2, the NSA, CISA and the White House cyber office said AI advances in cryptography are no immediate, widespread threat, but urged everyone to upgrade fast.\nAmazon, Apple, Google, Microsoft and Cloudflare backed the move to post-quantum cryptography.\nStart here: check your site supports TLS 1.3, then plan post-quantum key exchange and ask vendors for their roadmap.\n\nSend this to a developer friend who runs your servers 📩\nFollow @rushkartechnology for a daily tech tip\n\n#cybersecurity #postquantum #webdevelopment #technology",
+      "instagram_trial_media_id": "18135992918485939",
+      "instagram_trial_caption": "Post-quantum encryption: 3 steps to start before old encryption costs you 🔐 (full caption in Windsor post)",
+      "note": "Windsor daily limit was still active at 04:14 UTC; uploaded after the 08:00 UTC reset. Second upload (case study) skipped: 1/day limit."
     }
   ],
   "replied_comments": [],
