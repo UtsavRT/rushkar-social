@@ -24,6 +24,21 @@
       "instagram_buffer_post_id": "6b17bcb42e4578a540393d69",
       "instagram_scheduled": "2026-12-08T19:10:00+05:30",
       "instagram_caption": "AI automation case study: we built AI that reads prescriptions and predicts every refill 💊\n\nA pharmacy supply business in the UK, Europe and the USA had staff reading free-text dosage notes by hand.\nOur live AI platform reads the dosage, forecasts the next refill date and sends SMS reminders.\nAnd when the data isn't clear, it never guesses: a person reviews the record.\nBuilt with .NET, SQL Server and the OpenAI API.\n\nSend this to a founder friend still doing this by hand 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#aiautomation #healthtech #aitools #softwaredevelopment"
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Post-quantum encryption upgrade call (NSA/CISA/ONCD + 8 tech companies, Dec 2 2026)",
+      "script": "scripts/2026-12-09-pqc-encryption.json",
+      "video": "videos/2026-12-09-pqc-encryption.mp4",
+      "instagram_video": "videos/2026-12-09-pqc-encryption-ig.mp4",
+      "youtube_id": null,
+      "status": "rendered - waiting for Windsor daily upload limit reset (08:00 UTC)",
+      "title": "8 Tech Giants Say Upgrade Your Encryption Now #shorts",
+      "kind": "trending",
+      "sources": [
+        "https://www.foley.com/insights/publications/2026/12/what-the-new-federal-joint-statement-on-ai-driven-cryptographic-advances-means-for-your-business/",
+        "https://www.eweek.com/news/nsa-post-quantum-cryptography-migration/"
+      ]
     }
   ],
   "replied_comments": [],
