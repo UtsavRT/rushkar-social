@@ -1,0 +1,79 @@
+{
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "date": "2026-12-09",
+ "topic": "Post-quantum encryption upgrade call (NSA/CISA + 8 tech companies, Dec 2 2026)",
+ "title": "8 Tech Giants Say Upgrade Your Encryption Now #shorts",
+ "description": "On December 2, 2026, the NSA, CISA and the White House Office of the National Cyber Director said recent AI advances in cryptography are not an immediate, widespread threat, but urged organisations to upgrade their encryption fast. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call to move to post-quantum cryptography.\n\nIn this short: what was announced, the 3 steps to start (list where you use encryption, move servers to TLS 1.3 with post-quantum key exchange, ask vendors for their upgrade plan), and a one-line command to check whether your website already supports TLS 1.3.\n\nRushkar Technology builds and secures web, mobile and AI apps: https://rushkar.com\n\n#shorts #cybersecurity #postquantum #encryption #webdevelopment",
+ "tags": [
+  "post-quantum cryptography",
+  "PQC migration",
+  "encryption upgrade",
+  "TLS 1.3",
+  "NSA post-quantum",
+  "CISA joint statement",
+  "quantum safe encryption",
+  "website security",
+  "cybersecurity tips",
+  "openssl tls 1.3 check",
+  "ML-KEM",
+  "web development",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "8 tech giants just told you to upgrade your encryption. But how do you check yours before it costs you?",
+   "head": "8 tech giants: upgrade your encryption",
+   "highlight": "8",
+   "tag": "Cybersecurity"
+  },
+  {
+   "kind": "point",
+   "say": "On December 2nd, the NSA, CISA and the White House cyber office said AI advances in cryptography are no immediate, widespread threat. But upgrade fast.",
+   "head": "The December 2 warning",
+   "sub": "No immediate threat, but upgrade fast",
+   "tag": "What happened"
+  },
+  {
+   "kind": "point",
+   "say": "Amazon, Apple, Google, Microsoft, Cloudflare and three more backed it. The fix is post-quantum cryptography.",
+   "head": "Big Tech agrees",
+   "bullets": [
+    "Amazon, Apple, Google",
+    "Microsoft, Cloudflare",
+    "Oracle, OpenAI, Anthropic"
+   ],
+   "tag": "Who backed it"
+  },
+  {
+   "kind": "point",
+   "say": "Three steps. List every place you use encryption. Move your servers to TLS 1.3 with post-quantum key exchange. And ask your vendors for their upgrade plan.",
+   "head": "3 steps to start",
+   "bullets": [
+    "List where you encrypt",
+    "TLS 1.3 + post-quantum",
+    "Ask vendors for a plan"
+   ],
+   "tag": "Do this"
+  },
+  {
+   "kind": "point",
+   "say": "Check your site in ten seconds. Run this command. If you see TLS 1.3, step two has a head start.",
+   "head": "Check yours now",
+   "code": "openssl s_client \\\n  -connect yoursite.com:443 \\\n  -tls1_3\n> look for: TLSv1.3",
+   "tag": "Try it"
+  },
+  {
+   "kind": "cta",
+   "say": "Send this to whoever runs your servers, and follow for a new tech tip every day.",
+   "head": "Send this to your IT team",
+   "highlight": "Send",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}
