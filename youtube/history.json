@@ -46,6 +46,22 @@
       "instagram_trial_media_id": "18135992918485939",
       "instagram_trial_caption": "Post-quantum encryption: 3 steps to start before old encryption costs you 🔐 (full caption in Windsor post)",
       "note": "Windsor daily limit was still active at 04:14 UTC; uploaded after the 08:00 UTC reset. Second upload (case study) skipped: 1/day limit."
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "Case study: taxi booking & fleet management platform (GCC)",
+      "script": "scripts/casestudies/2026-12-09-taxi-fleet-platform.json",
+      "video": "videos/casestudies/2026-12-09-taxi-fleet-platform.mp4",
+      "youtube_id": "-J2dcVuplnk",
+      "status": "published",
+      "title": "600,000 Rides in 6 Months: Our Taxi App Build #shorts",
+      "kind": "casestudy",
+      "playlist": "PLOea7tzm8yC4",
+      "instagram_video": "videos/casestudies/2026-12-09-taxi-fleet-platform-ig.mp4",
+      "instagram_buffer_post_id": "6b1a5d96eaf8fcd7acb1dbaa",
+      "instagram_scheduled": "2026-12-10T19:10:00+05:30",
+      "instagram_caption": "Taxi app development case study: 600,000 rides in 6 months, 1.75 min to assign a driver 🚕\n\nA mobility company in the GCC needed customers, drivers and dispatch in sync, in real time.\nWe built 3 connected apps: a customer app, a driver app and an admin platform with live fleet tracking.\nFirst 6 months: 600,000 rides, 90% completion rate, 96% payment success. Built in 20 weeks.\n\nSend this to a founder friend planning a ride-hailing app 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#taxiapp #fleetmanagement #appdevelopment #softwaredevelopment",
+      "note": "Windsor limit active at 04:07 UTC; uploaded after 08:00 UTC reset. No second (trending) upload: 1/day limit. No trial reel (case-study day)."
     }
   ],
   "replied_comments": [
