@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-11",
+ "topic": "NemesIIS: critical classic ASP.NET / .NET Framework flaw (CVE-2026-142748), patched Dec 8 2026, exploited (Instagram cut)",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "1 Web Request Can Hack Your ASP.NET Server: NemesIIS Fix #shorts",
+ "description": "NemesIIS (CVE-2026-142748) is a critical 9.8 flaw in classic ASP.NET on .NET Framework 3.5 and 4.x running on IIS: one web request, with no login, can run an attacker's code on your server. Microsoft fixed it on December 8, 2026, attacks started within a day, and CISA added it to its Known Exploited Vulnerabilities list on December 9. ASP.NET Core and .NET 5 or later are not affected.\n\nIn this short: who is affected, why it is urgent, and the fix: install the December 2026 .NET Framework update and the Windows cumulative update, then restart, internet-facing servers first.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\n#shorts #cybersecurity #dotnet #aspnet #iis",
+ "tags": [
+  "NemesIIS",
+  "CVE-2026-142748",
+  "ASP.NET vulnerability",
+  "IIS vulnerability",
+  ".NET Framework security update",
+  "December 2026 Patch Tuesday",
+  "CISA KEV",
+  "ASP.NET Core",
+  "Windows Server patch",
+  "remote code execution",
+  "website security",
+  "cybersecurity tips",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "stat": true,
+   "say": "You could lose your IIS server to 1 web request. Which .NET version are you on?",
+   "head": "Your IIS server vs 1 web request",
+   "highlight": "1 web request",
+   "tag": "Patch alert"
+  },
+  {
+   "kind": "stat",
+   "big": "< 1 day",
+   "say": "NemesIIS. Microsoft fixed it on December 8, and attacks started less than a day later.",
+   "head": "From the fix to real attacks",
+   "tag": "Already exploited"
+  },
+  {
+   "kind": "point",
+   "say": "Install the December .NET Framework and Windows updates, then restart. ASP.NET Core is safe.",
+   "head": "Fix it today",
+   "code": "Windows Update\n> Dec 2026 .NET Framework\n> Dec 2026 cumulative\n> restart the server",
+   "tag": "Do this"
+  },
+  {
+   "kind": "cta",
+   "say": "Because skip it, and",
+   "head": "Send this to your server admin",
+   "highlight": "Send",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}
