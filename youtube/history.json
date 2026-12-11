@@ -62,6 +62,29 @@
       "instagram_scheduled": "2026-12-10T19:10:00+05:30",
       "instagram_caption": "Taxi app development case study: 600,000 rides in 6 months, 1.75 min to assign a driver 🚕\n\nA mobility company in the GCC needed customers, drivers and dispatch in sync, in real time.\nWe built 3 connected apps: a customer app, a driver app and an admin platform with live fleet tracking.\nFirst 6 months: 600,000 rides, 90% completion rate, 96% payment success. Built in 20 weeks.\n\nSend this to a founder friend planning a ride-hailing app 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#taxiapp #fleetmanagement #appdevelopment #softwaredevelopment",
       "note": "Windsor limit active at 04:07 UTC; uploaded after 08:00 UTC reset. No second (trending) upload: 1/day limit. No trial reel (case-study day)."
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "NemesIIS: critical classic ASP.NET / .NET Framework flaw (CVE-2026-142748)",
+      "script": "scripts/2026-12-11-nemesiis-aspnet.json",
+      "video": "videos/2026-12-11-nemesiis-aspnet.mp4",
+      "youtube_id": "LDytrHh8vVw",
+      "status": "published",
+      "title": "1 Web Request Can Hack Your ASP.NET Server: NemesIIS Fix #shorts",
+      "kind": "trending",
+      "sources": [
+        "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+        "https://www.acronis.com/en/blog/posts/critical-nemesiis-vulnerability-in-iis-and-aspnet-what-you-need-to-know/",
+        "https://www.armis.com/blog/nemesiis-patch-the-actively-exploited-net-framework-flaw-now/"
+      ],
+      "playlist": "PLVbGba1UuNYU",
+      "instagram_video": "videos/2026-12-11-nemesiis-aspnet-ig.mp4",
+      "instagram_buffer_post_id": "6b1c22d1f0acc85badcf2940",
+      "instagram_scheduled": "shareNow 2026-12-11T16:20Z (19:10 IST had passed)",
+      "instagram_caption": "ASP.NET on IIS? One web request can hack your server. Patch NemesIIS today ⚠️ ... #aspnet #cybersecurity #dotnet #technology",
+      "instagram_trial_media_id": "18145889797725252",
+      "instagram_trial_caption": "NemesIIS: the .NET Framework flaw hackers used within 1 day of the patch. Is your IIS server safe? 🚨 ... #nemesiis #aspnet #webdevelopment #technology",
+      "note": "Run started 16:15 UTC. No second (case-study) upload this run; insurance-lead-matching is next. Buffer upload_asset needs reconnect permission; create_post with video URL worked. No new YT/IG comments."
     }
   ],
   "replied_comments": [
