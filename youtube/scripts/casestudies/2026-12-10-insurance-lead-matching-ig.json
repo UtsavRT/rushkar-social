@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-10",
+ "topic": "Case study: insurance-lead-matching (Instagram cut)",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "How We Built an Insurance Lead Matching Platform #shorts",
+ "description": "How we built a lead matching and quote management platform for the US auto insurance market: customers create one structured profile, and it is matched to the criteria each insurance firm sets.\n\nFour roles (customer, agent, firm, admin), shared or exclusive leads, and agent quote workflows. Built in 20 weeks by a team of eight.\n\nFull case study: https://rushkar.com/ai-powered-insurance-lead-matching-platform.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\n#shorts #insurtech #saas #casestudy #webdevelopment",
+ "tags": [
+  "insurance software",
+  "lead matching",
+  "insurtech",
+  "insurance lead generation",
+  "auto insurance platform",
+  "Angular",
+  ".NET development",
+  "SaaS development",
+  "app development case study",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "say": "You lose leads every time a customer retypes their car details for a new quote. What if one profile did it all?",
+   "head": "1 profile. Every quote.",
+   "highlight": "1 profile.",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "say": "Each insurance firm sets its sweet spot, and the platform matches customer profiles to it as shared or exclusive leads.",
+   "head": "Leads matched to each firm",
+   "bullets": [
+    "Firm sets its criteria",
+    "Profiles matched",
+    "Shared or exclusive"
+   ],
+   "tag": "How it works"
+  },
+  {
+   "kind": "stat",
+   "big": "20",
+   "say": "Four roles, one platform, built in twenty weeks by a team of eight.",
+   "head": "weeks, 4 roles, team of 8",
+   "tag": "What we built"
+  },
+  {
+   "kind": "cta",
+   "say": "Follow for real builds. Because remember:",
+   "head": "Follow for real builds",
+   "highlight": "Follow",
+   "tag": "Rushkar Technology"
+  }
+ ]
+}
