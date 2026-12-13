@@ -23,7 +23,7 @@
    "instagram_video": "videos/casestudies/2026-12-08-ai-medication-refill-ig.mp4",
    "instagram_buffer_post_id": "6b17bcb42e4578a540393d69",
    "instagram_scheduled": "2026-12-08T19:10:00+05:30",
-   "instagram_caption": "AI automation case study: we built AI that reads prescriptions and predicts every refill \ud83d\udc8a\n\nA pharmacy supply business in the UK, Europe and the USA had staff reading free-text dosage notes by hand.\nOur live AI platform reads the dosage, forecasts the next refill date and sends SMS reminders.\nAnd when the data isn't clear, it never guesses: a person reviews the record.\nBuilt with .NET, SQL Server and the OpenAI API.\n\nSend this to a founder friend still doing this by hand \ud83d\udce9\nNeed an app like this? Link in bio \u2192 rushkar.com\n\n#aiautomation #healthtech #aitools #softwaredevelopment"
+   "instagram_caption": "AI automation case study: we built AI that reads prescriptions and predicts every refill 💊\n\nA pharmacy supply business in the UK, Europe and the USA had staff reading free-text dosage notes by hand.\nOur live AI platform reads the dosage, forecasts the next refill date and sends SMS reminders.\nAnd when the data isn't clear, it never guesses: a person reviews the record.\nBuilt with .NET, SQL Server and the OpenAI API.\n\nSend this to a founder friend still doing this by hand 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#aiautomation #healthtech #aitools #softwaredevelopment"
   },
   {
    "date": "2026-12-09",
@@ -42,9 +42,9 @@
    "playlist": "PLVbGba1UuNYU",
    "instagram_buffer_post_id": "6b190e34a36ac38d49b5ccaa",
    "instagram_scheduled": "2026-12-09T19:10:00+05:30",
-   "instagram_caption": "Is your website encryption ready? 8 tech giants just said: upgrade now \ud83d\udd10\n\nOn Dec 2, the NSA, CISA and the White House cyber office said AI advances in cryptography are no immediate, widespread threat, but urged everyone to upgrade fast.\nAmazon, Apple, Google, Microsoft and Cloudflare backed the move to post-quantum cryptography.\nStart here: check your site supports TLS 1.3, then plan post-quantum key exchange and ask vendors for their roadmap.\n\nSend this to a developer friend who runs your servers \ud83d\udce9\nFollow @rushkartechnology for a daily tech tip\n\n#cybersecurity #postquantum #webdevelopment #technology",
+   "instagram_caption": "Is your website encryption ready? 8 tech giants just said: upgrade now 🔐\n\nOn Dec 2, the NSA, CISA and the White House cyber office said AI advances in cryptography are no immediate, widespread threat, but urged everyone to upgrade fast.\nAmazon, Apple, Google, Microsoft and Cloudflare backed the move to post-quantum cryptography.\nStart here: check your site supports TLS 1.3, then plan post-quantum key exchange and ask vendors for their roadmap.\n\nSend this to a developer friend who runs your servers 📩\nFollow @rushkartechnology for a daily tech tip\n\n#cybersecurity #postquantum #webdevelopment #technology",
    "instagram_trial_media_id": "18135992918485939",
-   "instagram_trial_caption": "Post-quantum encryption: 3 steps to start before old encryption costs you \ud83d\udd10 (full caption in Windsor post)",
+   "instagram_trial_caption": "Post-quantum encryption: 3 steps to start before old encryption costs you 🔐 (full caption in Windsor post)",
    "note": "Windsor daily limit was still active at 04:14 UTC; uploaded after the 08:00 UTC reset. Second upload (case study) skipped: 1/day limit."
   },
   {
@@ -60,7 +60,7 @@
    "instagram_video": "videos/casestudies/2026-12-09-taxi-fleet-platform-ig.mp4",
    "instagram_buffer_post_id": "6b1a5d96eaf8fcd7acb1dbaa",
    "instagram_scheduled": "2026-12-10T19:10:00+05:30",
-   "instagram_caption": "Taxi app development case study: 600,000 rides in 6 months, 1.75 min to assign a driver \ud83d\ude95\n\nA mobility company in the GCC needed customers, drivers and dispatch in sync, in real time.\nWe built 3 connected apps: a customer app, a driver app and an admin platform with live fleet tracking.\nFirst 6 months: 600,000 rides, 90% completion rate, 96% payment success. Built in 20 weeks.\n\nSend this to a founder friend planning a ride-hailing app \ud83d\udce9\nNeed an app like this? Link in bio \u2192 rushkar.com\n\n#taxiapp #fleetmanagement #appdevelopment #softwaredevelopment",
+   "instagram_caption": "Taxi app development case study: 600,000 rides in 6 months, 1.75 min to assign a driver 🚕\n\nA mobility company in the GCC needed customers, drivers and dispatch in sync, in real time.\nWe built 3 connected apps: a customer app, a driver app and an admin platform with live fleet tracking.\nFirst 6 months: 600,000 rides, 90% completion rate, 96% payment success. Built in 20 weeks.\n\nSend this to a founder friend planning a ride-hailing app 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#taxiapp #fleetmanagement #appdevelopment #softwaredevelopment",
    "note": "Windsor limit active at 04:07 UTC; uploaded after 08:00 UTC reset. No second (trending) upload: 1/day limit. No trial reel (case-study day)."
   },
   {
@@ -81,9 +81,9 @@
    "instagram_video": "videos/2026-12-11-nemesiis-aspnet-ig.mp4",
    "instagram_buffer_post_id": "6b1c22d1f0acc85badcf2940",
    "instagram_scheduled": "shareNow 2026-12-11T16:20Z (19:10 IST had passed)",
-   "instagram_caption": "ASP.NET on IIS? One web request can hack your server. Patch NemesIIS today \u26a0\ufe0f ... #aspnet #cybersecurity #dotnet #technology",
+   "instagram_caption": "ASP.NET on IIS? One web request can hack your server. Patch NemesIIS today ⚠️ ... #aspnet #cybersecurity #dotnet #technology",
    "instagram_trial_media_id": "18145889797725252",
-   "instagram_trial_caption": "NemesIIS: the .NET Framework flaw hackers used within 1 day of the patch. Is your IIS server safe? \ud83d\udea8 ... #nemesiis #aspnet #webdevelopment #technology",
+   "instagram_trial_caption": "NemesIIS: the .NET Framework flaw hackers used within 1 day of the patch. Is your IIS server safe? 🚨 ... #nemesiis #aspnet #webdevelopment #technology",
    "note": "Run started 16:15 UTC. No second (case-study) upload this run; insurance-lead-matching is next. Buffer upload_asset needs reconnect permission; create_post with video URL worked. No new YT/IG comments."
   },
   {
@@ -99,8 +99,31 @@
    "instagram_video": "videos/casestudies/2026-12-10-insurance-lead-matching-ig.mp4",
    "instagram_buffer_post_id": "6b1d0078bc9ba00e32542ef0",
    "instagram_scheduled": "2026-12-12T19:10:00+05:30",
-   "instagram_caption": "Insurance lead generation case study: 1 customer profile, matched to every insurance firm \ud83d\ude97 ... Need an app like this? Link in bio \u2192 rushkar.com #insurtech #leadgeneration #webdevelopment #softwaredevelopment",
+   "instagram_caption": "Insurance lead generation case study: 1 customer profile, matched to every insurance firm 🚗 ... Need an app like this? Link in bio → rushkar.com #insurtech #leadgeneration #webdevelopment #softwaredevelopment",
    "note": "Windsor limit active at 04:06 UTC; uploaded after the 08:00 UTC reset. No second (trending) upload: 1/day limit. No trial reel (case-study day). No new YT/IG comments (IG data cached ~15h)."
+  },
+  {
+   "date": "2026-12-13",
+   "topic": "Chrome/Edge distrust ECDSA P-256 CA keys in TLS chains from March 15, 2027 (announced Dec 3, 2026)",
+   "script": "scripts/2026-12-13-chrome-p256-ssl.json",
+   "video": "videos/2026-12-13-chrome-p256-ssl.mp4",
+   "instagram_video": "videos/2026-12-13-chrome-p256-ssl-ig.mp4",
+   "youtube_id": "RhO0DQroGyA",
+   "status": "published",
+   "title": "Is Your SSL Certificate on Chrome's March 15 Block List? #shorts",
+   "kind": "trending",
+   "sources": [
+    "https://www.encryptionconsulting.com/chrome-p256-ca-distrust-march-2027/",
+    "https://ctlogs.dev/blog/post-quantum-tls-certificates",
+    "https://tin.computer/blog/chrome-edge-ecdsa-p256-ca-march-2027"
+   ],
+   "playlist": "PLVbGba1UuNYU",
+   "instagram_buffer_post_id": "6b1e51af5764005428641047",
+   "instagram_scheduled": "2026-12-13T19:10:00+05:30",
+   "instagram_caption": "Is your SSL certificate on Chrome's March 15 block list? 🔐\n\nFrom March 15, 2027, Chrome and Edge stop trusting HTTPS certificates signed by CA keys that use ECDSA P-256. Google announced it on Dec 3.\nWhen announced, that was roughly 1 in 4 certificates. Visitors see a full-page security warning instead of your website.\nYour own key isn't the issue, the certificate chain is. Let's Encrypt is not affected.\nCheck: openssl s_client -showcerts -connect yoursite.com:443, then look for prime256v1 in the CA certificates. Found it? Ask your host for a P-384 or RSA chain.\n\nSend this to a developer friend who manages your website 📩\nFollow @rushkartechnology for a daily tech tip\n\n#sslcertificate #websitesecurity #webdevelopment #technology",
+   "instagram_trial_media_id": "17924891556242221",
+   "instagram_trial_caption": "Website owners: Chrome will show a full-page warning on some HTTPS sites from March 15, 2027 ⚠️\n\nThe new Chrome and Edge rule distrusts SSL/TLS certificates that chain to ECDSA P-256 CA keys, part of the move to post-quantum security.\nIt's not your key, it's the chain. Let's Encrypt is safe.\nCheck yours in 1 minute with openssl and switch to a P-384 or RSA chain before the deadline.\n\nSend this to a founder friend whose website runs on HTTPS 📩\nFollow @rushkartechnology for a daily tech tip\n\n#chrome #cybersecurity #ssl #softwaredevelopment",
+   "note": "Windsor limit active at 04:13 UTC; uploaded after the 08:00 UTC reset. No second (case-study) upload: 1/day limit; freelancer-link is next. No new YT/IG comments."
   }
  ],
  "replied_comments": [
