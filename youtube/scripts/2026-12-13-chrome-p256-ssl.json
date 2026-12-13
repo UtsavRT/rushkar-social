@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-13",
+  "topic": "Chrome and Edge distrust ECDSA P-256 CA keys in TLS certificate chains from March 15, 2027 (announced Dec 3, 2026)",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "title": "Is Your SSL Certificate on Chrome's March 15 Block List? #shorts",
+  "description": "From March 15, 2027, Chrome will stop trusting HTTPS certificates that chain to a certificate authority (CA) key using ECDSA P-256, and Microsoft Edge is doing the same. Google announced it on December 3, 2026 as part of its move to post-quantum security. At announcement this covered roughly 1 in 4 TLS certificates, and visitors to an affected site see a full-page security warning.\n\nIn this short: what changes, why your own site key is not the problem (the CA chain is), why Let's Encrypt is not affected, and the openssl command to check your chain. Fix: get a certificate on a P-384 or RSA chain before March 15.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\n#shorts #ssl #cybersecurity #webdevelopment #chrome",
+  "tags": ["Chrome P-256 distrust", "SSL certificate", "TLS certificate", "Chrome March 15 2027", "ECDSA P-256", "P-384 certificate", "certificate chain", "Chrome security warning", "Microsoft Edge certificates", "Let's Encrypt", "post-quantum", "HTTPS", "website security", "Rushkar Technology"],
+  "scenes": [
+    {"kind": "hook", "stat": true, "say": "You could lose customers to 1 Chrome warning before March 15. How do you know if your site fails?", "head": "1 Chrome warning could cost you customers", "highlight": "1 Chrome warning", "tag": "March 15, 2027"},
+    {"kind": "point", "say": "On December 3, Google said Chrome will stop trusting certificates from CA keys that use P-256, starting March 15, 2027. Edge too.", "head": "Chrome's new HTTPS rule", "sub": "From March 15, 2027: no trust for certificate authority keys on ECDSA P-256", "tag": "Announced Dec 3"},
+    {"kind": "stat", "big": "1 in 4", "say": "That was roughly 1 in 4 HTTPS certificates. Visitors see a full-page security warning instead of your site.", "head": "HTTPS certificates were affected", "tag": "The scale"},
+    {"kind": "point", "say": "It's about who signed your certificate, not your own key. And Let's Encrypt is safe. It already uses P-384.", "head": "Check the chain, not your key", "bullets": ["Your site key: OK for now", "CA key on P-256: blocked", "Let's Encrypt: safe"], "tag": "Who is hit"},
+    {"kind": "point", "say": "Check yours. Run this command and look for P-256 above your own certificate. If it's there, ask your host for a new chain before March.", "head": "Check yours in 1 minute", "code": "openssl s_client -showcerts\n  -connect yoursite.com:443\n> find: prime256v1\n  in the CA certificates\n> fix: P-384 or RSA chain", "tag": "Try it"},
+    {"kind": "cta", "say": "Send this to whoever runs your website. Follow for a new tech tip every day.", "head": "Send this to your web admin", "highlight": "Send", "tag": "Rushkar Technology"}
+  ]
+}
