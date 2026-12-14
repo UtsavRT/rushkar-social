@@ -124,6 +124,23 @@
    "instagram_trial_media_id": "17924891556242221",
    "instagram_trial_caption": "Website owners: Chrome will show a full-page warning on some HTTPS sites from March 15, 2027 ⚠️\n\nThe new Chrome and Edge rule distrusts SSL/TLS certificates that chain to ECDSA P-256 CA keys, part of the move to post-quantum security.\nIt's not your key, it's the chain. Let's Encrypt is safe.\nCheck yours in 1 minute with openssl and switch to a P-384 or RSA chain before the deadline.\n\nSend this to a founder friend whose website runs on HTTPS 📩\nFollow @rushkartechnology for a daily tech tip\n\n#chrome #cybersecurity #ssl #softwaredevelopment",
    "note": "Windsor limit active at 04:13 UTC; uploaded after the 08:00 UTC reset. No second (case-study) upload: 1/day limit; freelancer-link is next. No new YT/IG comments."
+  },
+  {
+   "date": "2026-12-14",
+   "topic": "Case study: Freelancer Link workforce management platform (UAE)",
+   "script": "scripts/casestudies/2026-12-11-freelancer-link.json",
+   "video": "videos/casestudies/2026-12-11-freelancer-link.mp4",
+   "youtube_id": "e4GcPDXlb6w",
+   "status": "published",
+   "title": "From WhatsApp Chaos to One Platform in 12 Weeks #shorts",
+   "kind": "casestudy",
+   "playlist": "PLOea7tzm8yC4",
+   "instagram_video": "videos/casestudies/2026-12-11-freelancer-link-ig.mp4",
+   "instagram_buffer_post_id": "6b1fa310cc218f1d97f675ba",
+   "instagram_scheduled": "2026-12-14T19:10:00+05:30",
+   "instagram_caption": "Workforce management software case study: from WhatsApp chaos to one platform in 12 weeks 📲\n\nA professional services company in the UAE ran freelancers on phone calls, WhatsApp, email and spreadsheets.\nWe built Freelancer Link: the team verifies freelancers and assigns work by skills, experience, availability and workload.\nOperations calendar, invoices, payments and reports in one place. Live in 12 weeks, with a demo every week.\n\nSend this to a founder friend still managing freelancers on WhatsApp 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#workforcemanagement #freelancers #appdevelopment #softwaredevelopment",
+   "instagram_trial_media_id": null,
+   "note": "Windsor limit active at 04:06 UTC; uploaded after the 08:00 UTC reset. No trial reel (case-study day). No new YT/IG comments. Weekly insight: trending security Shorts retain best (NemesIIS 58.7% AVP), case studies 17-20% AVP and lower IG reach; IG 3s skip rate 76-84%; +7 IG followers (319)."
   }
  ],
  "replied_comments": [
