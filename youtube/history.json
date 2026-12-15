@@ -141,6 +141,28 @@
    "instagram_caption": "Workforce management software case study: from WhatsApp chaos to one platform in 12 weeks 📲\n\nA professional services company in the UAE ran freelancers on phone calls, WhatsApp, email and spreadsheets.\nWe built Freelancer Link: the team verifies freelancers and assigns work by skills, experience, availability and workload.\nOperations calendar, invoices, payments and reports in one place. Live in 12 weeks, with a demo every week.\n\nSend this to a founder friend still managing freelancers on WhatsApp 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#workforcemanagement #freelancers #appdevelopment #softwaredevelopment",
    "instagram_trial_media_id": null,
    "note": "Windsor limit active at 04:06 UTC; uploaded after the 08:00 UTC reset. No trial reel (case-study day). No new YT/IG comments. Weekly insight: trending security Shorts retain best (NemesIIS 58.7% AVP), case studies 17-20% AVP and lower IG reach; IG 3s skip rate 76-84%; +7 IG followers (319)."
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "Next.js December 15, 2026 security release: 8 high, 1 medium, 1 low severity fixes, patch on the 16.5.x line",
+   "script": "scripts/2026-12-15-nextjs-security-release.json",
+   "video": "videos/2026-12-15-nextjs-security-release.mp4",
+   "instagram_video": "videos/2026-12-15-nextjs-security-release-ig.mp4",
+   "youtube_id": "4-tcJH8NNa8",
+   "status": "published",
+   "title": "Next.js Security Release: 8 High-Severity Bugs, Get on 16.5 #shorts",
+   "kind": "trending",
+   "sources": [
+    "https://nextjs.org/blog/upcoming-nextjs-security-release-december-2026",
+    "https://dev.to/eric_culus/nextjs-security-release-on-15-december-2026-get-on-165-first-1ehm"
+   ],
+   "playlist": "PLVbGba1UuNYU",
+   "instagram_buffer_post_id": "6b20f522c9b6d3500d939f75",
+   "instagram_scheduled": "2026-12-15T19:10:00+05:30",
+   "instagram_caption": "Next.js security release today: 8 high-severity bugs fixed. Is your app on 16.5? 🔐\n\nNext.js ships a security release on Dec 15 with 8 high, 1 medium and 1 low severity fixes.\nThe catch: the patch lands on the Next.js 16.5.x line. Still on 15 or 14? Plan that upgrade first.\nCheck with npm ls next, move to 16.5 on a branch, and test a production build (npm run build && npm start).\nThen install the patched 16.5.x release and retest sign-in, API routes and middleware.\n\nSend this to a developer friend who runs a Next.js app 📩\nFollow @rushkartechnology for a daily tech tip\n\n#nextjs #react #webdevelopment #technology",
+   "instagram_trial_media_id": "18089409416562344",
+   "instagram_trial_caption": "Still on Next.js 15 or 14? Today's Next.js security patch lands on the 16.5 line ⚠️\n\nThe December 15 Next.js security release fixes 8 high-severity vulnerabilities, plus 1 medium and 1 low.\nUpgrade to Next.js 16.5 on a branch, test a production build, then install the patched release the same day.\nRead the official Next.js advisories for affected versions.\n\nSend this to a founder friend whose website runs on Next.js 📩\nFollow @rushkartechnology for a daily tech tip\n\n#nextjs #websecurity #javascript #softwaredevelopment",
+   "note": "Windsor limit active at 04:10 UTC; uploaded after the 08:00 UTC reset. Second (case-study) upload refused by 1/day limit; talent-discovery is next. No new YT/IG comments."
   }
  ],
  "replied_comments": [
