@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "topic": "Next.js December 15, 2026 security release: 8 high, 1 medium, 1 low severity fixes, patch on the 16.5.x line",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "title": "Next.js Security Release: 8 High-Severity Bugs, Get on 16.5 #shorts",
+  "description": "Next.js ships a scheduled security release today, December 15, 2026. It fixes eight high, one medium and one low severity vulnerabilities in Next.js, plus one medium issue in Vercel's Next.js integration, and the patch lands on the Next.js 16.5.x line.\n\nIn this short: what the release fixes, why apps still on Next.js 15 or 14 need to plan the move to 16.5 first, how to check your version, and how to test the upgrade with a production build before you ship the patch. Read the official advisories for affected versions.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\n#shorts #nextjs #webdevelopment #cybersecurity #react",
+  "tags": ["Next.js security release", "Next.js December 2026", "Next.js 16.5", "Next.js vulnerability", "Next.js update", "Next.js patch", "upgrade Next.js", "npm install next", "React security", "Vercel", "web app security", "JavaScript security", "Rushkar Technology"],
+  "scenes": [
+    {"kind": "hook", "stat": true, "say": "You could lose your Next.js app before you install today's 8 high-severity fixes. Why is 16.5 the catch?", "head": "8 high-severity Next.js fixes land today", "highlight": "8 high-severity", "tag": "December 15"},
+    {"kind": "point", "say": "On December 1, Next.js announced a security release for today. It fixes 8 high, 1 medium and 1 low severity vulnerabilities.", "head": "Today's Next.js security release", "bullets": ["8 high severity", "1 medium + 1 low", "+1 in Vercel's integration"], "tag": "Announced Dec 1"},
+    {"kind": "stat", "big": "16.5", "say": "Here's the catch. Next.js says the patch ships on the 16.5 line. Still on version 15 or 14? Plan that upgrade first.", "head": "The patch ships on this line", "tag": "The catch"},
+    {"kind": "point", "say": "Check your version, move to 16.5 on a branch, and test a production build, not just dev mode.", "head": "Check and test in 3 steps", "code": "npm ls next\nnpm install next@16.5\nnpm run build\nnpm start\n> test login, API, middleware", "tag": "Try it"},
+    {"kind": "point", "say": "Then read the official advisories when they go live, and install the patched 16.5 release the same day.", "head": "Then patch the same day", "bullets": ["Read the advisories", "Install patched 16.5.x", "Retest sign-in + APIs"], "tag": "Ship it"},
+    {"kind": "cta", "say": "Send this to the developer who runs your Next.js site. Follow for a new tech tip every day.", "head": "Send this to your developer", "highlight": "Send", "tag": "Rushkar Technology"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-15",
+  "topic": "Next.js December 15, 2026 security release: 8 high, 1 medium, 1 low severity fixes, patch on the 16.5.x line (Instagram cut)",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "title": "Next.js Security Release: 8 High-Severity Bugs, Get on 16.5 #shorts",
+  "description": "Next.js ships a scheduled security release on December 15, 2026, fixing eight high, one medium and one low severity vulnerabilities. The patch lands on the 16.5.x line.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com",
+  "tags": ["Next.js security release", "Next.js 16.5"],
+  "scenes": [
+    {"kind": "hook", "stat": true, "say": "You could lose your Next.js app before you install today's 8 high-severity fixes. Why is 16.5 the catch?", "head": "8 high-severity Next.js fixes land today", "highlight": "8 high-severity", "tag": "December 15"},
+    {"kind": "stat", "big": "16.5", "say": "Next.js says the patch ships on the 16.5 line. Still on version 15 or 14? Plan that upgrade first.", "head": "The patch ships on this line", "tag": "The catch"},
+    {"kind": "point", "say": "Check your version, move to 16.5 on a branch, and test a production build.", "head": "Check and test in 3 steps", "code": "npm ls next\nnpm install next@16.5\nnpm run build\nnpm start", "tag": "Try it"},
+    {"kind": "cta", "say": "Because if you skip this today,", "head": "Send this to your developer", "highlight": "Send", "tag": "Rushkar Technology"}
+  ]
+}
