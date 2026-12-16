@@ -163,6 +163,23 @@
    "instagram_trial_media_id": "18089409416562344",
    "instagram_trial_caption": "Still on Next.js 15 or 14? Today's Next.js security patch lands on the 16.5 line ⚠️\n\nThe December 15 Next.js security release fixes 8 high-severity vulnerabilities, plus 1 medium and 1 low.\nUpgrade to Next.js 16.5 on a branch, test a production build, then install the patched release the same day.\nRead the official Next.js advisories for affected versions.\n\nSend this to a founder friend whose website runs on Next.js 📩\nFollow @rushkartechnology for a daily tech tip\n\n#nextjs #websecurity #javascript #softwaredevelopment",
    "note": "Windsor limit active at 04:10 UTC; uploaded after the 08:00 UTC reset. Second (case-study) upload refused by 1/day limit; talent-discovery is next. No new YT/IG comments."
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "Case study: talent discovery marketplace for the entertainment industry",
+   "script": "scripts/casestudies/2026-12-12-talent-discovery-platform.json",
+   "video": "videos/casestudies/2026-12-12-talent-discovery-platform.mp4",
+   "youtube_id": "gbMi_KkoDR8",
+   "status": "published",
+   "title": "We Built a Talent App for Showbiz in 4 Months #shorts",
+   "kind": "casestudy",
+   "playlist": "PLOea7tzm8yC4",
+   "instagram_video": "videos/casestudies/2026-12-12-talent-discovery-platform-ig.mp4",
+   "instagram_buffer_post_id": "6b224951c59c0f0fa90edfba",
+   "instagram_scheduled": "2026-12-16T19:10:00+05:30",
+   "instagram_caption": "Talent marketplace app case study: showbiz talent and auditions in 1 app, built in 4 months 🎬\n\nTalent, portfolios, employers and auditions were scattered across separate platforms.\nWe built one platform: a website, Android and iOS apps and an admin panel.\nTalent profiles, jobs and auditions, direct messaging and subscriptions. Built with Flutter, .NET and Azure, live for over a year.\n\nSend this to a founder friend with a marketplace idea 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#talentapp #marketplace #appdevelopment #softwaredevelopment",
+   "instagram_trial_media_id": null,
+   "note": "Case-study day. No trial reel (case-study day). No second upload attempted (Windsor plan: 1 YouTube upload/day)."
   }
  ],
  "replied_comments": [
