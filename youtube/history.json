@@ -193,10 +193,10 @@
    "presenter": true,
    "playlist": "PLVbGba1UuNYU",
    "instagram_video": "videos/2026-12-17-bots-60-percent-ig.mp4",
-   "instagram_buffer_post_id": "6b239e36965f1ed12f1fb53a",
-   "instagram_trial_media_id": "18120330200158738",
-   "linkedin_buffer_post_id": "6b239e46c4459fce7ece7d24",
-   "gmb_buffer_post_id": "6b239e5117587b5e7fabc07e",
+   "instagram_buffer_post_id": "6b23a30139c237793f9d343e",
+   "instagram_trial_media_id": "18007833795008856",
+   "linkedin_buffer_post_id": "6b23a30f39c237793f9d34bf",
+   "gmb_buffer_post_id": "6b23a333965f1ed12f211a02",
    "higgsfield": {
     "presenter_job": "ce49a5ad-8805-49a1-a499-c2ab9a27ed6b",
     "credits_used_approx": 40,
@@ -207,13 +207,14 @@
     "https://technode.global/2026/12/17/bots-sent-60-of-html-requests-on-cloudflare-in-2026/",
     "https://letsdatascience.com/news/cloudflare-radar-2026-review-finds-bots-outnumber-humans-onl-6671bd35"
    ],
-   "note": "First presenter (Devansh AI avatar) video: uploaded PRIVATE per DAILY.md Presenter mode step 6; Instagram, trial reel, LinkedIn and GMB skipped until owner approves. Second upload (home services case study) refused: Windsor daily limit 1/day. No new YouTube or Instagram comments in last 7 days. Owner approved later the same day: made public, IG reel + trial reel + LinkedIn + GMB posted.",
-   "owner_approved_presenter": "2026-12-17 (owner replied 'Publish kribdo')",
+   "note": "First presenter (Devansh AI avatar) video: uploaded PRIVATE per DAILY.md Presenter mode step 6; Instagram, trial reel, LinkedIn and GMB skipped until owner approves. Second upload (home services case study) refused: Windsor daily limit 1/day. No new YouTube or Instagram comments in last 7 days. Owner approved later the same day: made public, IG reel + trial reel + LinkedIn + GMB posted. Owner approved later the same day: made public, IG reel 19:10, LinkedIn 19:20, GMB 19:30 (image: Google Business rejects video via Buffer), trial reel published.",
+   "owner_approved_presenter": "2026-12-17 (chat: 'Publish kribdo')",
    "instagram_scheduled": "2026-12-17T19:10:00+05:30",
-   "instagram_caption": "Bot traffic in 2026: 3 in 5 web page requests weren't human 🤖\n\nCloudflare's 2026 Radar review: bots sent about 60% of HTML page requests on its network.\nHuman requests grew 27%. Bot requests grew 94%.\nAI training crawlers made about 18% of verified bot traffic by November.\nQuick website check: compare your analytics with your server logs.\n\nSend this to whoever runs your website 📩\nFollow @rushkartechnology for a daily tech tip\nComment AUDIT for a free website speed check.\n\n#bottraffic #aicrawlers #webdevelopment #cybersecurity #technology",
+   "instagram_caption": "Bot traffic on websites: 3 in 5 page requests in 2026 weren't human 🤖\n\nCloudflare's 2026 Radar Year in Review: bots sent about 60% of HTML page requests on its network.\nHuman requests grew 27%. Bot requests grew 94%.\nQuick check: compare your website analytics with your server logs today.\n\nSend this to a founder or developer friend who runs a website 📩\nFollow @rushkartechnology for a daily tech tip\n\nAI avatar of our CTO Devansh Desai.\n\n#bottraffic #websitesecurity #webdevelopment #technology",
    "linkedin_scheduled": "2026-12-17T19:20:00+05:30",
    "gmb_scheduled": "2026-12-17T19:30:00+05:30",
-   "gmb_media": "image videos/2026-12-17-bots-60-percent-cover.jpg (GMB refuses video)"
+   "gmb_media": "image videos/2026-12-17-bots-60-percent-cover.jpg (GMB refuses video)",
+   "gmb_image": "videos/2026-12-17-bots-60-percent-cover.jpg"
   }
  ],
  "replied_comments": [
