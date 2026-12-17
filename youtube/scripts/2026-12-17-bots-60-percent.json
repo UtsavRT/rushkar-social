@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-17",
+  "topic": "Cloudflare Radar 2026 Year in Review: bots sent about 60% of HTML page requests on Cloudflare's network (released Dec 16, 2026)",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "title": "Bots Made 60% of Web Page Requests in 2026 #shorts",
+  "description": "Bots sent about 60% of HTML page requests on Cloudflare's network in 2026, according to Cloudflare's 2026 Radar Year in Review, released December 16. Human requests grew 27% while automated requests grew 94%, so bots became the majority.\n\nIn this short: what Cloudflare found, how big AI crawlers have become (about 18% of verified bot requests by November), and three checks for your own website: compare analytics with server logs, set robots.txt rules for AI crawlers, and turn on bot protection at your CDN. Comment AUDIT for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #webdevelopment #cybersecurity #seo #websitetraffic",
+  "tags": ["bot traffic", "website bot traffic", "Cloudflare Radar 2026", "Cloudflare Year in Review", "AI crawlers", "AI bots website", "block AI crawlers", "robots.txt AI", "fake website traffic", "bot protection", "web analytics bots", "website security", "Rushkar Technology"],
+  "scenes": [
+    {"kind": "hook", "video": "../videos/2026-12-17-bots-60-percent-presenter.mp4", "say": "You could be wasting money on 3 in 5 web page requests that aren't human. Do you know which ones?", "head": "3 in 5 aren't human", "highlight": "3 in 5", "name": "Devansh Desai", "role": "CTO, Rushkar Technology", "tag": "Cloudflare Radar 2026"},
+    {"kind": "stat", "big": "60%", "audio": "../videos/2026-12-17-bots-60-percent-s2.wav", "say": "Cloudflare's 2026 Radar review says bots sent about 60 percent of HTML page requests on its network this year.", "head": "of page requests came from bots", "tag": "Cloudflare, Dec 16"},
+    {"kind": "point", "audio": "../videos/2026-12-17-bots-60-percent-s3.wav", "say": "Why? On sites with steady traffic, human requests grew 27 percent. Automated requests grew 94 percent.", "head": "Bots grew much faster", "bullets": ["Human requests: +27%", "Bot requests: +94%"], "tag": "The reason"},
+    {"kind": "point", "audio": "../videos/2026-12-17-bots-60-percent-s4.wav", "say": "AI is a big part of it. By November, AI training crawlers made about 18 percent of verified bot requests.", "head": "AI crawlers are rising", "bullets": ["AI training: ~18%", "Search crawlers: ~19%", "of verified bot traffic"], "tag": "By November"},
+    {"kind": "point", "audio": "../videos/2026-12-17-bots-60-percent-s5.wav", "say": "So check your site this week. Compare analytics with server logs, set robots.txt rules for AI crawlers, and turn on bot protection at your CDN.", "head": "3 checks this week", "bullets": ["Compare analytics + logs", "Set robots.txt rules", "Turn on CDN bot control"], "tag": "Try it"},
+    {"kind": "cta", "audio": "../videos/2026-12-17-bots-60-percent-s6.wav", "say": "Comment AUDIT and we'll check your website speed for free. Send this to whoever runs your website.", "head": "Comment AUDIT", "highlight": "AUDIT", "tag": "Rushkar Technology"}
+  ]
+}

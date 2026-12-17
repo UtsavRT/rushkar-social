@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-17",
+  "topic": "Instagram cut: Cloudflare Radar 2026, bots sent about 60% of HTML page requests",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "scenes": [
+    {"kind": "hook", "video": "../videos/2026-12-17-bots-60-percent-presenter.mp4", "say": "You could be wasting money on 3 in 5 web page requests that aren't human. Do you know which ones?", "head": "3 in 5 aren't human", "highlight": "3 in 5", "name": "Devansh Desai", "role": "CTO, Rushkar Technology", "tag": "Cloudflare Radar 2026"},
+    {"kind": "stat", "big": "60%", "audio": "../videos/2026-12-17-bots-60-percent-s2.wav", "say": "Cloudflare's 2026 Radar review says bots sent about 60 percent of HTML page requests on its network this year.", "head": "of page requests came from bots", "tag": "Cloudflare, Dec 16"},
+    {"kind": "point", "audio": "../videos/2026-12-17-bots-60-percent-ig-loop.wav", "say": "Compare your analytics with your server logs today, because...", "head": "Check your logs today", "bullets": ["Analytics vs server logs", "Bots vs real people"], "tag": "Try it"}
+  ]
+}
