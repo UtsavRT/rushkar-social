@@ -237,26 +237,33 @@ class ClipFrames:
         return self.last
 
 def draw_presenter(img, d, sc, lt):
-    """Lower third over the presenter: name/role card, plus the scene headline at the top."""
+    """Presenter scene: face stays clear in the top half; headline sits over the chest,
+    name card below it, captions in their usual place."""
     a = ease(lt / 0.45)
     shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
-    for y in range(0, 520):
-        sd.line([(0, y), (W, y)], fill=(5, 6, 20, int(170 * (1 - y / 520))))
+    for y in range(780, H):
+        sd.line([(0, y), (W, y)], fill=(5, 6, 20, int(200 * min(1, (y - 780) / 260))))
     img.alpha_composite(shade)
+    if sc.get('tag'):
+        tf = F('Inter-Bold.otf', 34); tw = d.textlength(sc['tag'].upper(), font=tf)
+        d.rounded_rectangle([80, 840, 80 + tw + 40, 900], 30, fill=BLUE + (int(255 * a),))
+        d.text((100, 850), sc['tag'].upper(), font=tf, fill=WHITE + (int(255 * a),))
     if sc.get('head'):
-        f, lines = fit_font(d, sc['head'], 'InterDisplay-Black.otf', W - 160, 260, 96)
-        y = 150 + (1 - a) * 40
+        f, lines = fit_font(d, sc['head'], 'InterDisplay-Black.otf', W - 160, 230, 104)
+        y = 925 + (1 - a) * 40
+        hl = sc.get('highlight', '')
         for i, l in enumerate(lines):
-            d.text((80, y + i * f.size * 1.08), l, font=f, fill=(YELLOW if i else WHITE) + (int(255 * a),))
+            col = YELLOW if (hl and hl.lower() in l.lower()) or (not hl and i) else WHITE
+            d.text((80, y + i * f.size * 1.06), l, font=f, fill=col + (int(255 * a),))
     name, role = sc.get('name'), sc.get('role')
     if name:
-        fn, fr = F('Inter-Bold.otf', 46), F('Inter-SemiBold.otf', 34)
-        x0, y0 = 60 + (1 - a) * -80, 1110
-        wbox = max(d.textlength(name, font=fn), d.textlength(role or '', font=fr)) + 70
-        d.rounded_rectangle([x0, y0, x0 + wbox, y0 + 130], 22, fill=NAVY + (int(225 * a),))
-        d.rectangle([x0, y0 + 18, x0 + 8, y0 + 112], fill=CYAN + (int(255 * a),))
-        d.text((x0 + 35, y0 + 18), name, font=fn, fill=WHITE + (int(255 * a),))
-        if role: d.text((x0 + 35, y0 + 75), role, font=fr, fill=MUTED + (int(255 * a),))
+        fn, fr = F('Inter-Bold.otf', 42), F('Inter-SemiBold.otf', 32)
+        x0, y0 = 80 + (1 - a) * -80, 1190
+        wbox = max(d.textlength(name, font=fn), d.textlength(role or '', font=fr)) + 64
+        d.rounded_rectangle([x0, y0, x0 + wbox, y0 + 120], 20, fill=NAVY + (int(230 * a),))
+        d.rectangle([x0, y0 + 16, x0 + 8, y0 + 104], fill=CYAN + (int(255 * a),))
+        d.text((x0 + 32, y0 + 14), name, font=fn, fill=WHITE + (int(255 * a),))
+        if role: d.text((x0 + 32, y0 + 68), role, font=fr, fill=MUTED + (int(255 * a),))
 
 # ------------------------------------------------------------------ main
 def main(src, out):
