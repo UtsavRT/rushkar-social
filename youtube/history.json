@@ -180,6 +180,34 @@
    "instagram_caption": "Talent marketplace app case study: showbiz talent and auditions in 1 app, built in 4 months 🎬\n\nTalent, portfolios, employers and auditions were scattered across separate platforms.\nWe built one platform: a website, Android and iOS apps and an admin panel.\nTalent profiles, jobs and auditions, direct messaging and subscriptions. Built with Flutter, .NET and Azure, live for over a year.\n\nSend this to a founder friend with a marketplace idea 📩\nNeed an app like this? Link in bio → rushkar.com\n\n#talentapp #marketplace #appdevelopment #softwaredevelopment",
    "instagram_trial_media_id": null,
    "note": "Case-study day. No trial reel (case-study day). No second upload attempted (Windsor plan: 1 YouTube upload/day)."
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "Cloudflare Radar 2026 Year in Review: bots sent about 60% of HTML page requests on Cloudflare's network (released Dec 16, 2026)",
+   "script": "scripts/2026-12-17-bots-60-percent.json",
+   "video": "videos/2026-12-17-bots-60-percent.mp4",
+   "youtube_id": "374B0QwWsWM",
+   "status": "private_awaiting_owner_approval",
+   "title": "Bots Made 60% of Web Page Requests in 2026 #shorts",
+   "kind": "trending",
+   "presenter": true,
+   "playlist": "PLVbGba1UuNYU",
+   "instagram_video": "videos/2026-12-17-bots-60-percent-ig.mp4",
+   "instagram_buffer_post_id": null,
+   "instagram_trial_media_id": null,
+   "linkedin_buffer_post_id": null,
+   "gmb_buffer_post_id": null,
+   "higgsfield": {
+    "presenter_job": "ce49a5ad-8805-49a1-a499-c2ab9a27ed6b",
+    "credits_used_approx": 40,
+    "balance_before": 920.1
+   },
+   "sources": [
+    "https://blog.cloudflare.com/radar-2026-year-in-review/",
+    "https://technode.global/2026/12/17/bots-sent-60-of-html-requests-on-cloudflare-in-2026/",
+    "https://letsdatascience.com/news/cloudflare-radar-2026-review-finds-bots-outnumber-humans-onl-6671bd35"
+   ],
+   "note": "First presenter (Devansh AI avatar) video: uploaded PRIVATE per DAILY.md Presenter mode step 6; Instagram, trial reel, LinkedIn and GMB skipped until owner approves. Second upload (home services case study) refused: Windsor daily limit 1/day. No new YouTube or Instagram comments in last 7 days."
   }
  ],
  "replied_comments": [
