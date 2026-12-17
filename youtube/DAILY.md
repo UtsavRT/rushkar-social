@@ -2,6 +2,35 @@
 
 This is the checklist the daily scheduled Claude run follows. Standing approval from the owner (2026-12-07, "publish kri dejo daily tmari rite"): publish daily without waiting.
 
+## OWNER RULES 2026-12-17 - read first; these override every section below and the scheduled task prompt
+Owner (chat, 2026-12-17): "make sure no duplicate, keep it unique", "fix today's mistakes, make each new video better than the last, do it yourself like an expert", "daily latest trend in AI, software and digital marketing".
+
+### A. Never post anything twice
+1. Start of run: `git pull`, read history.json. If a video for today's date (IST) already exists, do NOT make or upload another one. Only finish the steps of that entry whose id field is still null; never redo a step whose id is set.
+2. Right before EVERY external post (YouTube upload, playlist add, Buffer post, trial reel, comment reply): `git pull` again and re-check history.json; for Buffer also `list_posts` on that channel for today and skip if a post with the same video or YouTube link exists.
+3. Write each returned id into history.json and commit + push IMMEDIATELY after each post (not at the end of the run), so a repeated run or a second session sees it.
+4. When the owner approves something in chat, first `git pull` and check what is already done before acting.
+5. Trial reels cannot be deleted from here (the Instagram account uses Instagram Login, Windsor cannot delete media), so a duplicate trial reel cannot be undone: check twice.
+6. Unique content: no topic, title, hook or headline stat may repeat anything in history.json from the last 60 days; compare titles and topics, not just slugs.
+
+### B. Every video must be better than the last one (lessons log)
+Apply every lesson below before rendering. At the end of each run add 1-3 new lessons (what to do better next time) to this list, with the date.
+- 2026-12-17: Full video ran 54 s; Devansh's cloned voice is slower than Kokoro (~2.3 words/s). Write 85-100 words in total so the full video is 40-50 s.
+- 2026-12-17: Keep Devansh's presenter line at 20 words or fewer (his 19-word line became an 11 s clip). The engine now trims the clip's trailing silence automatically.
+- 2026-12-17: The IG cut ran 27 s and ended on the "Follow" card, which broke the loop. Every -ig script now sets `"end_card": false` and uses the hook, 1-2 scenes and a loop line that ends mid-sentence and leads into the hook ("...because"), 18-25 s in total.
+- 2026-12-17: Title and on-screen hook repeated the same words (title.py duplicate warning). Title = the search phrase; hook text on screen = the stake/emotion in other words.
+- 2026-12-17: The CTA scene was nearly empty. The CTA scene needs head + `sub` ("Free website speed check") + 2 short bullets.
+- 2026-12-17: The brand header was hard to read over the bright office background. Fixed in the engine (dark band at the top of presenter scenes).
+- 2026-12-17: Always fetch the primary source (company blog, official advisory, release notes) yourself, not only news coverage of it.
+- Pre-upload checklist (fix anything that fails and re-render): hook readable on screen within 1.5 s with sound off; full video 40-50 s; every scene has big text and nothing overflows; captions readable; CTA scene complete; -ig cut 18-25 s and loops; title lint has no "x" except mobile length.
+
+### C. Topics: latest trends in AI, software and digital marketing
+Rotate three pillars; never use the same pillar on two trending days in a row. Record `"pillar"` in history.json.
+- **AI**: new models and AI tools for business and developers, AI agents, AI in search (AI Overviews, ChatGPT search).
+- **Software**: web and mobile frameworks, cloud, security releases, developer tools, website speed.
+- **Digital marketing**: Google Search and core updates, SEO/GEO, Google Ads and Meta ads changes, social platform algorithm/feature changes, email deliverability, analytics (GA4).
+Search the last 7 days; prefer news a business owner can act on and would send to a colleague; verify with 2 sources (one primary). Comment keyword by pillar: AI -> "AI", software -> "AUDIT"/"APP"/"SECURE", digital marketing -> "SEO". The only approved offer is the free website speed check; do not invent other offers.
+
 ## Channel
 - YouTube channel: **Rushkar Technology** (connected through the Windsor.ai connector, connector id `youtube`, account `165562`).
 - Audience: business owners and startup founders (USA, UK, Australia, India) who buy websites, apps, AI and cloud work, plus developers. Language: **English**.

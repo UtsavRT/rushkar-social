@@ -48,6 +48,9 @@ def tts(scenes, voice, speed, base='.'):
             assert sr == SR
             audio = np.asarray(audio, dtype=np.float32)
         if sc.get('video'):
+            # presenter clip: keep the start (lip sync) but cut trailing silence so the scene ends on the last word
+            nz = np.where(np.abs(audio) > 0.01)[0]
+            if len(nz): audio = audio[: min(len(audio), nz[-1] + int(SR * 0.25))]
             clips.append(audio); continue
         # trim leading/trailing silence, keep a short breath
         nz = np.where(np.abs(audio) > 0.01)[0]
@@ -281,7 +284,8 @@ def main(src, out):
         dur = len(cl) / SR
         timeline.append((sc, t, dur, word_times(sc['say'], dur)))
         voice += [cl, np.zeros(gap, np.float32)]; t += dur + gap / SR
-    end_dur = 2.2
+    end_card = spec.get('end_card', True)   # false for Instagram loop cuts: no 'Follow' card, the video loops into the hook
+    end_dur = 2.2 if end_card else 0.25
     total = t + end_dur
     voice.append(np.zeros(int(SR * end_dur), np.float32))
     v = np.concatenate(voice)
@@ -319,10 +323,13 @@ def main(src, out):
             frame = Image.blend(bg, glow, 0.28).convert('RGBA')
         layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
         if tt >= t:
-            draw_end(d, tt - t, brand)
+            if end_card: draw_end(d, tt - t, brand)
         elif cur:
             sc, st, dur, words = cur
             if pres:
+                # dark band at the top so the brand header stays readable over bright office backgrounds
+                for yy in range(0, 220, 4):
+                    d.rectangle([0, yy, W, yy + 4], fill=(0, 0, 0, int(150 * (1 - yy / 220))))
                 draw_presenter(layer, d, sc, tt - st)
             else:
                 draw_scene(layer, d, sc, tt - st, dur)
