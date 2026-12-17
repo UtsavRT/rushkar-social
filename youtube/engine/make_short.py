@@ -24,15 +24,31 @@ F = lambda n, s: ImageFont.truetype(os.path.join(ROOT, 'fonts', n), s)
 NAVY, BLUE, CYAN, WHITE, MUTED, YELLOW = (11, 12, 36), (2, 91, 198), (25, 181, 217), (255, 255, 255), (170, 176, 210), (255, 214, 64)
 
 # ------------------------------------------------------------------ voice
-def tts(scenes, voice, speed):
-    from kokoro_onnx import Kokoro
-    k = Kokoro(os.path.join(ROOT, 'models', 'kokoro-v1.0.int8.onnx'), os.path.join(ROOT, 'models', 'voices-v1.0.bin'))
+def load_audio(path, base):
+    """Decode any audio/video file's sound to mono float32 at SR with ffmpeg."""
+    path = path if os.path.isabs(path) else os.path.join(base, path)
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-vn', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'],
+                         check=True, capture_output=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).copy()
+
+def tts(scenes, voice, speed, base='.'):
+    """Per scene: the sound of 'video' (presenter clip), else 'audio' (a pre-made voice file,
+    e.g. the cloned CTO voice from Higgsfield), else offline Kokoro TTS."""
+    k = None
     clips = []
     for sc in scenes:
         txt = sc['say'].strip()
-        audio, sr = k.create(txt, voice=voice, speed=speed, lang='en-us')
-        assert sr == SR
-        audio = np.asarray(audio, dtype=np.float32)
+        if sc.get('video') or sc.get('audio'):
+            audio = load_audio(sc.get('video') or sc['audio'], base)
+        else:
+            if k is None:
+                from kokoro_onnx import Kokoro
+                k = Kokoro(os.path.join(ROOT, 'models', 'kokoro-v1.0.int8.onnx'), os.path.join(ROOT, 'models', 'voices-v1.0.bin'))
+            audio, sr = k.create(txt, voice=voice, speed=speed, lang='en-us')
+            assert sr == SR
+            audio = np.asarray(audio, dtype=np.float32)
+        if sc.get('video'):
+            clips.append(audio); continue
         # trim leading/trailing silence, keep a short breath
         nz = np.where(np.abs(audio) > 0.01)[0]
         if len(nz): audio = audio[max(0, nz[0] - 600): nz[-1] + 1200]
@@ -207,12 +223,49 @@ def draw_end(d, lt, brand):
     d.rounded_rectangle([(W - tw) / 2 - 40, 930, (W + tw) / 2 + 40, 1020], 45, fill=BLUE + (int(255 * a),))
     d.text(((W - tw) / 2, 948), brand['url'], font=f2, fill=WHITE + (int(255 * a),))
 
+# ------------------------------------------------------------------ presenter clip
+class ClipFrames:
+    """Streams a presenter video (e.g. Higgsfield talking head) as 1080x1920 RGB frames at FPS."""
+    def __init__(self, path):
+        vf = f'scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}'
+        self.p = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-i', path, '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                                  stdout=subprocess.PIPE)
+        self.last = None
+    def next(self):
+        b = self.p.stdout.read(W * H * 3)
+        if len(b) == W * H * 3: self.last = Image.frombytes('RGB', (W, H), b)
+        return self.last
+
+def draw_presenter(img, d, sc, lt):
+    """Lower third over the presenter: name/role card, plus the scene headline at the top."""
+    a = ease(lt / 0.45)
+    shade = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sd = ImageDraw.Draw(shade)
+    for y in range(0, 520):
+        sd.line([(0, y), (W, y)], fill=(5, 6, 20, int(170 * (1 - y / 520))))
+    img.alpha_composite(shade)
+    if sc.get('head'):
+        f, lines = fit_font(d, sc['head'], 'InterDisplay-Black.otf', W - 160, 260, 96)
+        y = 150 + (1 - a) * 40
+        for i, l in enumerate(lines):
+            d.text((80, y + i * f.size * 1.08), l, font=f, fill=(YELLOW if i else WHITE) + (int(255 * a),))
+    name, role = sc.get('name'), sc.get('role')
+    if name:
+        fn, fr = F('Inter-Bold.otf', 46), F('Inter-SemiBold.otf', 34)
+        x0, y0 = 60 + (1 - a) * -80, 1110
+        wbox = max(d.textlength(name, font=fn), d.textlength(role or '', font=fr)) + 70
+        d.rounded_rectangle([x0, y0, x0 + wbox, y0 + 130], 22, fill=NAVY + (int(225 * a),))
+        d.rectangle([x0, y0 + 18, x0 + 8, y0 + 112], fill=CYAN + (int(255 * a),))
+        d.text((x0 + 35, y0 + 18), name, font=fn, fill=WHITE + (int(255 * a),))
+        if role: d.text((x0 + 35, y0 + 75), role, font=fr, fill=MUTED + (int(255 * a),))
+
 # ------------------------------------------------------------------ main
 def main(src, out):
     spec = json.load(open(src))
     brand = spec.get('brand', {'name': 'Rushkar Technology', 'url': 'rushkar.com'})
     scenes = spec['scenes']
-    clips = tts(scenes, spec.get('voice', 'am_michael'), float(spec.get('speed', 1.07)))
+    base = os.path.dirname(os.path.abspath(src))
+    clips = tts(scenes, spec.get('voice', 'am_michael'), float(spec.get('speed', 1.07)), base)
+    readers = {}
     gap = int(SR * 0.18)
     timeline, voice = [], []
     t = 0.35
@@ -242,22 +295,36 @@ def main(src, out):
     for fi in range(nframes):
         tt = fi / FPS
         if fi % 3 == 0: glow = glow_layer(tt)
-        frame = Image.blend(bg, glow, 0.28).convert('RGBA')
-        layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
         cur = None
         for item in timeline:
             if item[1] - 0.12 <= tt < item[1] + item[2] + 0.18: cur = item
         if cur is None and tt < timeline[0][1]: cur = timeline[0]
+        pres = cur is not None and tt < t and cur[0].get('video')
+        if pres:
+            key = id(cur[0])
+            if key not in readers:
+                vp = cur[0]['video']; readers[key] = ClipFrames(vp if os.path.isabs(vp) else os.path.join(base, vp))
+            pf = readers[key].next() if tt >= cur[1] else None
+            if pf is None:
+                pf = readers[key].last or readers[key].next()
+            frame = pf.convert('RGBA')
+        else:
+            frame = Image.blend(bg, glow, 0.28).convert('RGBA')
+        layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(layer)
         if tt >= t:
             draw_end(d, tt - t, brand)
         elif cur:
             sc, st, dur, words = cur
-            draw_scene(layer, d, sc, tt - st, dur)
+            if pres:
+                draw_presenter(layer, d, sc, tt - st)
+            else:
+                draw_scene(layer, d, sc, tt - st, dur)
             draw_captions(d, words, tt - st)
         draw_brand(d, tt, total, brand)
         frame.alpha_composite(layer)
         p.stdin.write(frame.convert('RGB').tobytes())
     p.stdin.close(); p.wait()
+    for r in readers.values(): r.p.kill()
     os.remove(wav)
     print(json.dumps({'out': out, 'seconds': round(total, 2), 'mb': round(os.path.getsize(out) / 1e6, 2)}))
 

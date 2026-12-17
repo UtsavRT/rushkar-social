@@ -47,3 +47,27 @@ This is the checklist the daily scheduled Claude run follows. Standing approval 
 After every upload, Windsor `add_video_to_playlist`:
 - trending Short → `PLVbGba1UuNYU` ("Daily Tech Tips (Shorts)")
 - case study → `PLOea7tzm8yC4` ("Project Case Studies: How We Built It")
+
+## Presenter mode: Devansh Desai (CTO) on camera (added 2026-12-17)
+The owner asked (2026-12-17) for the daily videos to feature **Devansh Desai, CTO of Rushkar Technology Pvt Ltd**: his AI avatar opens the video on camera, then the usual big-text scenes follow, all in his cloned voice, with word-by-word captions. Owner chose the "mix" format (about 40 Higgsfield credits a day). This section overrides the summary in the scheduled task prompt where they differ.
+
+Higgsfield assets (account connected through the Higgsfield MCP):
+- Portrait media_id `3fd89e22-4006-4015-8164-4ad6836c8a07`
+- Cloned voice: voice_id `22d1c3c9-8fdb-4cd4-9e08-e9d479e232ce`, voice_type `element` (name "Devansh Desai")
+- Approved look/prompt (job 8e7f3f37-0a6b-4002-bd62-9eb1e0353541): model `intone`, aspect_ratio `9:16`, resolution `480p`, bitrate_mode `standard`, prompt "A confident Indian tech executive in glasses and a navy blazer speaks warmly straight to the camera in a bright modern office with a blurred glass wall behind him, natural head movement and gentle hand gestures, vertical framing from chest up."
+
+Steps on every day (trending and case study):
+1. **Gate.** `curl -s -o /dev/null -w '%{http_code}' https://d8j0ntlcm91z4.cloudfront.net/` must not fail with a proxy 403 (the owner must allow `upload.higgsfield.ai`, `d8j0ntlcm91z4.cloudfront.net`, `d2ol7oe51mr4n9.cloudfront.net` in claude.ai Settings > Capabilities). Higgsfield `balance` must be ≥ 60 credits. If either fails: make the normal Kokoro video exactly as before, and tell the owner why (no Devansh today / credits low).
+2. **Script.** Scene 1 is the presenter scene: `"video": "../videos/<slug>-presenter.mp4"` (path relative to the script file), `say` = what Devansh says, `head` = the hook as on-screen text (2-6 words), `"name": "Devansh Desai"`, `"role": "CTO, Rushkar Technology"`, `tag`. His line, 6-10 seconds: first sentence states the hook; the first time in a video he may say "I'm Devansh, CTO at Rushkar Technology" only if it still fits in 10 seconds (the name card already shows it). Every other scene gets `"audio": "../videos/<slug>-sN.wav"`.
+   - Devansh never says prices, client names or results, project counts, years in business, or any claim about Rushkar the owner has not confirmed. Facts follow the same 2-source rule. No promises ("we will…"), no politics.
+3. **Voice.** Higgsfield `generate_audio_batch` (or one `generate_audio` per line), model `seed_audio`, voice_id/voice_type above, prompt = each scene's `say` text exactly (about 1 credit each). `jobs_wait`, download each result_url with curl into videos/ (`.wav`).
+4. **Presenter clip.** `estimate_video_cost` then `generate_video` with the approved settings above, medias `[{role:"character_images", value: portrait}, {role:"audio_references", value: <scene-1 audio job_id>}]` (about 39 credits). Skip the run's video if the quote is over 60 credits. `jobs_wait` until done (can take 5-10 minutes), curl the mp4 to `videos/<slug>-presenter.mp4`.
+5. **Render** with `engine/make_short.py` as usual; check frames: face visible, mouth moving, headline and name card not covering the face, captions readable. Instagram cut (-ig) re-uses the same presenter clip and wav files.
+6. **First presenter video only** (history.json has no video with `"presenter": true`): upload YouTube as **private**, skip Instagram/LinkedIn/GMB, and ask the owner to approve it. After the owner approves in chat, later runs publish public as normal. Mark such videos `"presenter": true` in history.json.
+7. Case-study days: the pre-rendered case-study video stays as is (no re-render); presenter mode applies only to newly made videos until the owner asks otherwise.
+
+## LinkedIn + Google Business Profile (added 2026-12-17)
+Owner asked (2026-12-17) for the daily video on LinkedIn and GMB too. Buffer org `6b0d16027b9177bd6d11ff78`:
+- **LinkedIn** page "Rushkar Technology Pvt. Ltd. - Hire Dot Net Developers", channelId `6b0d169d8541f09ecbf2456f`. Post the FULL video (videos/X.mp4 or the case-study video) with `create_post`, schedulingType automatic, mode customScheduled, dueAt today 19:20 Asia/Kolkata (shareNow if passed). Text: professional tone, 1 hook line, 3-5 short lines of takeaway, "Full Short: https://www.youtube.com/watch?v=ID", "rushkar.com", 3 hashtags. No emoji spam (max 2).
+- **Google Business Profile** "Rushkar Technology Pvt. Ltd - App Developers India", channelId `6b0d1b6d8541f09ecbf1e91f`. metadata.google `{type:"whats_new", detailsWhatsNew:{button:"learn_more", link:"https://www.youtube.com/watch?v=ID"}}`, text under 1,500 characters, no hashtags, no phone numbers, dueAt 19:30 Asia/Kolkata. Try the video first; if Buffer/Google rejects video, post one frame from the video (ffmpeg at ~1.5 s, jpg, pushed to the repo, raw URL) as the image instead.
+- Record `linkedin_buffer_post_id` and `gmb_buffer_post_id` in history.json. Only post when YouTube went up public. Same fact rules.
