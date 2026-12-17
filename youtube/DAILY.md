@@ -31,6 +31,47 @@ Rotate three pillars; never use the same pillar on two trending days in a row. R
 - **Digital marketing**: Google Search and core updates, SEO/GEO, Google Ads and Meta ads changes, social platform algorithm/feature changes, email deliverability, analytics (GA4).
 Search the last 7 days; prefer news a business owner can act on and would send to a colleague; verify with 2 sources (one primary). Comment keyword by pillar: AI -> "AI", software -> "AUDIT"/"APP"/"SECURE", digital marketing -> "SEO". The only approved offer is the free website speed check; do not invent other offers.
 
+### D. Expert playbook (owner asked 2026-12-17: "add your expertise, give 100%")
+Use this on every video, on top of parts A-C. Where a rule here conflicts with the lessons log, the newer lesson wins.
+
+**Pick the topic like an editor**
+- Pass the "would a busy founder forward this?" test: it must change what someone does this week (save money, avoid a risk, use a new tool). Pure news with no action = skip.
+- One video = one idea. If you need "and also", cut it.
+- Prefer a concrete number from the primary source over an adjective ("94% growth", not "huge growth").
+- Angle for the audience: business owners first (cost, risk, customers), developers second (how to fix). The three action steps must be doable by a non-expert or handed to their developer.
+
+**Hook (0-2 s): decides everything**
+- First frame = Devansh's face + a 2-5 word headline with one yellow highlight word. No logo intro, no "Hi guys", no "In this video".
+- The spoken hook opens a loop (a question or a stake) that only the video closes. Keep the answer for scene 3 or later.
+- Use one of these hook types and rotate them: cost/loss ("You could be paying for..."), surprising number ("3 in 5..."), deadline ("By March 15..."), mistake ("Most sites still do X wrong" only if a source says so), new tool ("This free Google tool...").
+
+**Retention (2-45 s)**
+- Something changes on screen every 2-3 seconds: new scene, new bullet popping in, number reveal, highlight word. Never a static screen longer than ~4 s.
+- Scenes in this order: hook -> proof (number + source on screen) -> why it matters to you -> what to do (3 steps max) -> CTA. Put the most useful step in the middle so viewers stay.
+- On-screen text says what the voice does not, in fewer words (headline = the key point, captions = the words). Max 6 words per headline, max 3 bullets.
+- Show the source name on screen (tag like "Cloudflare, Dec 16"): it builds trust and stops "fake news" comments.
+- End fast: the CTA scene is the last spoken line, then at most 2 s of end card. Shorts that end abruptly get more replays.
+
+**CTA**
+- One ask only. Trending days: comment keyword (lead capture). Case studies: "link in bio / rushkar.com". Never "like, share and subscribe" all at once.
+- The keyword must be one short word in capitals on screen in yellow.
+
+**Packaging and search**
+- Title: the exact phrase people search + a number or year, under 50 characters before " #shorts" so it fits on mobile. Don't repeat the on-screen hook.
+- Description line 1 answers the search query in one sentence with the main keyword; line 2 adds the key number and source.
+- Tags: main keyword, 2-3 variations people really type, tool/brand names, "how to" form.
+- Instagram caption line 1 = keyword-rich hook (Instagram search reads captions); 3-5 hashtags, no more.
+- LinkedIn: write for decision makers. First line is a business insight, not a question. No hashtag walls.
+
+**Quality bar before upload (100% means all of these)**
+- Watch the full video once mentally frame by frame (8+ frames): no typos, no text over the face, numbers on screen match the source exactly, captions in sync.
+- Audio: Devansh's voice clear, no clipping, music bed quiet under voice, no silence gap longer than 0.5 s.
+- Facts: every number traced to the primary source URL saved in history.json "sources".
+- If anything is below this bar and can't be fixed in this run, upload PRIVATE and tell the owner, instead of publishing a weaker video.
+
+**Learn from data (Mondays)**
+- Compare the best and worst video of the week on: views in the first 48 h, average_view_percentage, shares, comments with the keyword. Write down which hook type, pillar and length won, and use more of it next week (add it as a lesson).
+
 ## Channel
 - YouTube channel: **Rushkar Technology** (connected through the Windsor.ai connector, connector id `youtube`, account `165562`).
 - Audience: business owners and startup founders (USA, UK, Australia, India) who buy websites, apps, AI and cloud work, plus developers. Language: **English**.
