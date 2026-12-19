@@ -217,6 +217,34 @@
    "duplicate_trial_media_id": "18007833795008856",
    "pillar": "software",
    "duplicate_trial_media_id_note": "Windsor cannot delete IG media (Instagram Login); owner must delete trial reel 18007833795008856 in the Instagram app."
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "Case study: on-demand home services booking platform (customer app, provider app, admin panel)",
+   "script": "scripts/casestudies/2026-12-19-home-services-app.json",
+   "video": "videos/casestudies/2026-12-19-home-services-app.mp4",
+   "youtube_id": "HFjTESvlLMc",
+   "status": "published",
+   "title": "How We Built a Home Services Booking App #shorts",
+   "kind": "casestudy",
+   "pillar": "casestudy",
+   "presenter": true,
+   "queue_item": "scripts/casestudies/2026-12-13-home-services-app.json",
+   "playlist": null,
+   "instagram_video": "videos/casestudies/2026-12-19-home-services-app-ig.mp4",
+   "instagram_buffer_post_id": null,
+   "instagram_trial_media_id": null,
+   "linkedin_buffer_post_id": null,
+   "gmb_buffer_post_id": null,
+   "higgsfield": {
+    "presenter_job": "be732c50-8137-4e7e-ac2a-02c84bde9d05",
+    "credits_presenter": 27,
+    "audio_jobs": 7,
+    "balance_before": 882
+   },
+   "sources": [
+    "https://rushkar.com/on-demand-home-services-marketplace.aspx (facts checked 2026-12-07 per casestudy_queue.json)"
+   ]
   }
  ],
  "replied_comments": [

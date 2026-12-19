@@ -34,8 +34,9 @@
   {
    "script": "scripts/casestudies/2026-12-13-home-services-app.json",
    "video": "videos/casestudies/2026-12-13-home-services-app.mp4",
-   "status": "queued",
-   "youtube_id": null
+   "status": "published",
+   "youtube_id": "HFjTESvlLMc",
+   "note": "Re-rendered with Devansh intro as scripts/casestudies/2026-12-19-home-services-app.json"
   },
   {
    "script": "scripts/casestudies/2026-12-14-towing-app.json",
