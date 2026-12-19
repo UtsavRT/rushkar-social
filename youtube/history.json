@@ -235,19 +235,22 @@
    "instagram_buffer_post_id": "6b25fd18d0c4ec9f2a34665c",
    "instagram_trial_media_id": null,
    "linkedin_buffer_post_id": "6b25fd28b69b913abb9c952c",
-   "gmb_buffer_post_id": null,
+   "gmb_buffer_post_id": "6b25fd35d0c4ec9f2a3468f8",
    "higgsfield": {
     "presenter_job": "be732c50-8137-4e7e-ac2a-02c84bde9d05",
-    "credits_presenter": 27,
-    "audio_jobs": 7,
-    "balance_before": 882
+    "credits_used": 31.4,
+    "balance_before": 882,
+    "balance_after": 850.6
    },
    "sources": [
     "https://rushkar.com/on-demand-home-services-marketplace.aspx (facts checked 2026-12-07 per casestudy_queue.json)"
    ],
    "instagram_scheduled": "2026-12-19T19:10:00+05:30",
    "instagram_caption": "Home services booking app case study: no more 10 phone calls to book a job ... Need an app like this? Link in bio → rushkar.com / Presented by an AI avatar of our CTO, Devansh Desai. #homeservices #bookingapp #appdevelopment #flutter",
-   "linkedin_scheduled": "2026-12-19T19:20:00+05:30"
+   "linkedin_scheduled": "2026-12-19T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-19T19:30:00+05:30",
+   "gmb_media": "image videos/casestudies/2026-12-19-home-services-app-cover.jpg",
+   "note": "First case study re-rendered with Devansh intro (DAILY.md extras 5); facts only from the pre-checked case-study script (rushkar.com unreachable from this run). No trial reel (case-study day). No second (trending) upload attempted: Windsor plan allows 1 YouTube upload/day. No 2026-12-18 entry exists (that day was missed). 8 routine YouTube replies on 374B0QwWsWM; no Instagram comments."
   }
  ],
  "replied_comments": [
