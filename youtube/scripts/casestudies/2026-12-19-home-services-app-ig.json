@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-19",
+ "topic": "Instagram cut: home services booking app case study",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "presenter": true,
+ "end_card": false,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "scenes": [
+  {
+   "kind": "hook",
+   "video": "../../videos/casestudies/2026-12-19-home-services-app-presenter.mp4",
+   "say": "Booking a home service shouldn't take ten phone calls. Here's the platform we built to fix that.",
+   "head": "10 phone calls to book?",
+   "highlight": "10 phone calls",
+   "name": "Devansh Desai",
+   "role": "CTO, Rushkar Technology",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-19-home-services-app-s3.wav",
+   "say": "Customers browse services, pick a time slot and pay inside the app, with OTP login and booking history.",
+   "head": "Book in the app",
+   "bullets": [
+    "Browse services",
+    "Pick a time slot",
+    "Pay in-app"
+   ],
+   "tag": "For customers"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-19-home-services-app-ig-loop.wav",
+   "say": "One shared backend runs all three apps, because...",
+   "head": "1 backend, 3 apps",
+   "bullets": [
+    "Customers",
+    "Providers",
+    "Admin"
+   ],
+   "tag": "Home services"
+  }
+ ]
+}

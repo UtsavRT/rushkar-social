@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-19",
+ "topic": "Case study: on-demand home services booking platform (customer app, provider app, admin panel)",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "presenter": true,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "How We Built a Home Services Booking App #shorts",
+ "description": "How we built an on-demand home services booking app: a customer app to browse services, pick a time slot and pay, a service provider app for assigned jobs, and a web admin panel, all on one shared backend.\n\nBuilt with Flutter, .NET, SQL Server and AWS, with Razorpay payments, Twilio OTP login and Firebase push notifications.\n\nFull case study: https://rushkar.com/on-demand-home-services-marketplace.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #appdevelopment #ondemandapp #casestudy #flutter",
+ "tags": [
+  "home services app",
+  "home services booking app",
+  "on-demand app development",
+  "booking app development",
+  "service marketplace app",
+  "Flutter app",
+  "Flutter .NET app",
+  "Razorpay integration",
+  "app development case study",
+  "how to build a booking app",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "video": "../../videos/casestudies/2026-12-19-home-services-app-presenter.mp4",
+   "say": "Booking a home service shouldn't take ten phone calls. Here's the platform we built to fix that.",
+   "head": "10 phone calls to book?",
+   "highlight": "10 phone calls",
+   "name": "Devansh Desai",
+   "role": "CTO, Rushkar Technology",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-19-home-services-app-s2.wav",
+   "say": "It's three apps on one shared backend: customer, provider and admin.",
+   "head": "3 apps, 1 backend",
+   "bullets": [
+    "Customer app",
+    "Provider app",
+    "Admin panel"
+   ],
+   "tag": "Home services"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-19-home-services-app-s3.wav",
+   "say": "Customers browse services, pick a time slot and pay inside the app, with OTP login and booking history.",
+   "head": "Book in the app",
+   "bullets": [
+    "Browse services",
+    "Pick a time slot",
+    "Pay in-app"
+   ],
+   "tag": "For customers"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-19-home-services-app-s4.wav",
+   "say": "Providers see their assigned jobs and update the status. The admin controls pricing, slots and assignments.",
+   "head": "Provider + admin",
+   "bullets": [
+    "Assigned jobs + status",
+    "Pricing and slots",
+    "Job assignments"
+   ],
+   "tag": "For the business"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-19-home-services-app-s5.wav",
+   "say": "Under the hood: Flutter, dot net, SQL Server and AWS, with Razorpay, Twilio and Firebase.",
+   "head": "The stack",
+   "code": "apps:    Flutter\nbackend: .NET\ndb:      SQL Server\ncloud:   AWS\npay/OTP: Razorpay, Twilio\npush:    Firebase",
+   "tag": "Under the hood"
+  },
+  {
+   "kind": "cta",
+   "audio": "../../videos/casestudies/2026-12-19-home-services-app-s6.wav",
+   "say": "Planning a booking app for your business? See the full case study at rushkar.com. Link in bio.",
+   "head": "Need an app like this?",
+   "highlight": "this",
+   "sub": "rushkar.com",
+   "bullets": [
+    "Full case study",
+    "Link in bio"
+   ],
+   "tag": "Rushkar Technology"
+  }
+ ]
+}
