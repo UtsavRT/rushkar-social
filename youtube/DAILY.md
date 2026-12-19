@@ -22,6 +22,9 @@ Apply every lesson below before rendering. At the end of each run add 1-3 new le
 - 2026-12-17: The CTA scene was nearly empty. The CTA scene needs head + `sub` ("Free website speed check") + 2 short bullets.
 - 2026-12-17: The brand header was hard to read over the bright office background. Fixed in the engine (dark band at the top of presenter scenes).
 - 2026-12-17: Always fetch the primary source (company blog, official advisory, release notes) yourself, not only news coverage of it.
+- 2026-12-19: Scripts in scripts/casestudies/ sit one folder deeper: media paths must start with "../../videos/casestudies/", not "../videos/" (first render failed on this).
+- 2026-12-19: The yellow highlight colours a whole headline LINE that contains the highlight text. Put the highlight words at the start of the headline so line 1 carries them and it does not wrap across lines ("10 phone calls to book?", not "No more 10 phone calls").
+- 2026-12-19: Devansh's cloned voice runs ~2.6 s per scene longer than planned on 15-18 word lines; for the -ig cut plan hook + ONE scene + loop line (3 scenes = 30 s, too long; 2 + loop = 23 s).
 - Pre-upload checklist (fix anything that fails and re-render): hook readable on screen within 1.5 s with sound off; full video 40-50 s; every scene has big text and nothing overflows; captions readable; CTA scene complete; -ig cut 18-25 s and loops; title lint has no "x" except mobile length.
 
 ### C. Topics: latest trends in AI, software and digital marketing
