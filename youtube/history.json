@@ -271,11 +271,13 @@
    "instagram_buffer_post_id": "6b27964a544619e160f5082b",
    "instagram_trial_media_id": "18112248127958453",
    "linkedin_buffer_post_id": "6b279688cdca2b4c2a700bd1",
-   "gmb_buffer_post_id": null,
+   "gmb_buffer_post_id": "6b279693544619e160f51cc3",
    "higgsfield": {
     "presenter_job": "44396968-4ce4-4d55-bf98-dae1308381a2",
     "credits_used_approx": 40,
-    "balance_before": 850.6
+    "balance_before": 850.6,
+    "balance_after": 813.3,
+    "credits_used": 37.3
    },
    "sources": [
     "https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history",
@@ -288,7 +290,10 @@
    "instagram_scheduled": "2026-12-20T19:10:00+05:30",
    "instagram_caption": "Google January 2027 core update: your old pages could cost you traffic ... Comment SEO for a free website speed check. Presented by an AI avatar of our CTO, Devansh Desai. #seo #googleupdate #digitalmarketing #websitetips",
    "instagram_trial_caption": "3 Google core updates in 3 months. The January one checks content freshness ... AI avatar of our CTO Devansh Desai.",
-   "linkedin_scheduled": "2026-12-20T19:20:00+05:30"
+   "linkedin_scheduled": "2026-12-20T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-20T19:30:00+05:30",
+   "gmb_media": "image videos/2026-12-20-google-january-core-update-cover.jpg (GMB refuses video)",
+   "note": "Digital marketing pillar (last trending day 12-17 was software). Facts from Google Search Status Dashboard ranking history + Google core-updates guide; Dec 18 completion date from SEJ (dashboard shows 23d19h span from Nov 24). No new YouTube/Instagram comments to reply to (8 YouTube comments on 374B0QwWsWM already replied). No second upload attempted (Windsor 1/day). One voice line timed out at Higgsfield and was regenerated."
   }
  ],
  "replied_comments": [
