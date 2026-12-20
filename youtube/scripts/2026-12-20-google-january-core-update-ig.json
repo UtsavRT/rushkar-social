@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-20",
+  "topic": "Instagram cut: Google pre-announced the January 2027 core update on Dec 16, 2026 (focus: how content is evaluated, including freshness,",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "end_card": false,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-20-google-january-core-update-presenter.mp4",
+      "say": "Your stale pages could cost you Google traffic in 2027. Which ones would you fix before January?",
+      "head": "Old pages = risk",
+      "highlight": "Old pages",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Google Jan 2027 update"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-20-google-january-core-update-s2.wav",
+      "say": "On December 16, Google announced its January core update. It changes how content is judged, including freshness.",
+      "head": "January update checks freshness",
+      "highlight": "January update",
+      "bullets": [
+        "Content freshness",
+        "Longer, complex questions"
+      ],
+      "tag": "Google, Dec 16"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-20-google-january-core-update-ig-loop.wav",
+      "say": "So check your oldest pages this week, because...",
+      "head": "Check old pages this week",
+      "highlight": "Check old pages",
+      "bullets": [
+        "Old facts & prices",
+        "Outdated answers"
+      ],
+      "tag": "Try it"
+    }
+  ]
+}

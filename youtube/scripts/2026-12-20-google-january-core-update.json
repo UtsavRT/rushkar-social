@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-20",
+  "topic": "Google pre-announced the January 2027 core update on Dec 16, 2026 (focus: how content is evaluated, including freshness, for longer complex questions); third core update in three months after November (Nov 10-24) and December (Dec 2-18)",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "title": "Google January 2027 Core Update: What to Change #shorts",
+  "description": "Google's January 2027 core update will change how Google Search evaluates content, including freshness, especially for longer, more complex questions. Google pre-announced it on its Search Status Dashboard on December 16, 2026.\n\nIt is the third core update in three months: the November 2026 core update finished on November 24 and the December 2026 core update finished on December 18. In this short: what Google said, and three things to do before January: update old facts and prices, answer the longer questions your customers ask, and wait a full week after an update before judging your rankings in Search Console (Google's own advice). Comment SEO for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #seo #googleupdate #digitalmarketing",
+  "tags": [
+    "google core update",
+    "google january 2027 core update",
+    "january 2027 core update",
+    "google core update 2027",
+    "google december 2026 core update",
+    "google algorithm update",
+    "content freshness seo",
+    "seo update",
+    "google search update",
+    "how to recover from google core update",
+    "search console",
+    "seo tips 2027",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-20-google-january-core-update-presenter.mp4",
+      "say": "Your stale pages could cost you Google traffic in 2027. Which ones would you fix before January?",
+      "head": "Old pages = risk",
+      "highlight": "Old pages",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Google Jan 2027 update"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-20-google-january-core-update-s2.wav",
+      "say": "On December 16, Google announced its January core update. It changes how content is judged, including freshness.",
+      "head": "January update checks freshness",
+      "highlight": "January update",
+      "bullets": [
+        "Content freshness",
+        "Longer, complex questions"
+      ],
+      "tag": "Google, Dec 16"
+    },
+    {
+      "kind": "stat",
+      "big": "3",
+      "audio": "../videos/2026-12-20-google-january-core-update-s3.wav",
+      "say": "That makes three core updates in three months. November's finished, and December's wrapped up on December 18.",
+      "head": "core updates in 3 months",
+      "tag": "Nov, Dec, Jan"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-20-google-january-core-update-s4.wav",
+      "say": "So update old facts and prices, answer longer customer questions, and wait a full week after an update before judging rankings.",
+      "head": "Do this before January",
+      "bullets": [
+        "Update old facts & prices",
+        "Answer longer questions",
+        "Wait a week to judge"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-20-google-january-core-update-s5.wav",
+      "say": "Comment SEO and we'll check your website speed for free. Send this to whoever runs your website.",
+      "head": "Comment SEO",
+      "highlight": "SEO",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment SEO below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}
