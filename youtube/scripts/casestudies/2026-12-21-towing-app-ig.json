@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-21",
+ "topic": "Instagram cut: on-demand towing app case study",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "presenter": true,
+ "end_card": false,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "scenes": [
+  {
+   "kind": "hook",
+   "video": "../../videos/casestudies/2026-12-21-towing-app-presenter.mp4",
+   "say": "Car broke down at 2 AM? You shouldn't have to call around for a tow. Here's the app we built.",
+   "head": "2 AM breakdown?",
+   "highlight": "2 AM",
+   "name": "Devansh Desai",
+   "role": "CTO, Rushkar Technology",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-21-towing-app-s3.wav",
+   "say": "We built three apps. Customers book and track the truck live, drivers accept jobs, admins run it all.",
+   "head": "Book, track, tow",
+   "highlight": "Book",
+   "bullets": [
+    "Customer: live tracking",
+    "Driver: accept jobs",
+    "Admin: bookings + pay"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-21-towing-app-ig-loop.wav",
+   "say": "One tap replaces all those calls. Built for the moment your...",
+   "head": "1 tap, no calling around",
+   "highlight": "1 tap",
+   "bullets": [
+    "Live truck tracking",
+    "Stripe Connect pay"
+   ],
+   "tag": "Towing app"
+  }
+ ]
+}

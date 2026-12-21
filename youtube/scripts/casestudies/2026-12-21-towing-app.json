@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-21",
+ "topic": "Case study: on-demand towing platform (customer app, driver app, admin panel)",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "presenter": true,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "How We Built a Towing App: 3 Apps, 1 Backend #shorts",
+ "description": "How we built an on-demand towing app: customers book a tow and track the driver live, drivers receive and accept jobs, and admins manage bookings, payments and commissions.\n\nA customer app, a driver app and a web admin panel on one backend, built with Flutter, .NET, AWS, Stripe Connect, Google Maps and real-time MQTT.\n\nFull case study: https://rushkar.com/on-demand-towing-app-development.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #appdevelopment #towingapp #casestudy #flutter",
+ "tags": [
+  "towing app",
+  "on-demand towing app",
+  "tow truck app development",
+  "roadside assistance app",
+  "on-demand app development",
+  "driver app with live tracking",
+  "Flutter app",
+  "Stripe Connect marketplace",
+  "MQTT real-time app",
+  "app development case study",
+  "how to build an on-demand app",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "video": "../../videos/casestudies/2026-12-21-towing-app-presenter.mp4",
+   "say": "Car broke down at 2 AM? You shouldn't have to call around for a tow. Here's the app we built.",
+   "head": "2 AM breakdown?",
+   "highlight": "2 AM",
+   "name": "Devansh Desai",
+   "role": "CTO, Rushkar Technology",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-21-towing-app-s2.wav",
+   "say": "Customers called around for a tow, while businesses struggled to track jobs, match drivers and handle payments.",
+   "head": "The old way",
+   "bullets": [
+    "Calling around",
+    "Manual dispatch",
+    "Messy payments"
+   ],
+   "tag": "The problem"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-21-towing-app-s3.wav",
+   "say": "We built three apps. Customers book and track the truck live, drivers accept jobs, admins run it all.",
+   "head": "Book, track, tow",
+   "highlight": "Book",
+   "bullets": [
+    "Customer: live tracking",
+    "Driver: accept jobs",
+    "Admin: bookings + pay"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-21-towing-app-s4.wav",
+   "say": "It's a marketplace: payments run through Stripe Connect, and the business earns a commission on every job.",
+   "head": "Commission on every job",
+   "highlight": "Commission",
+   "sub": "Stripe Connect marketplace payments",
+   "tag": "Business model"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-21-towing-app-s5.wav",
+   "say": "The stack: Flutter, dot net on AWS, Google Maps, and MQTT for real-time updates.",
+   "head": "The stack",
+   "code": "apps:     Flutter\nbackend:  .NET\ncloud:    AWS\nrealtime: MQTT\nmaps:     Google Maps\npay:      Stripe Connect",
+   "tag": "Under the hood"
+  },
+  {
+   "kind": "cta",
+   "audio": "../../videos/casestudies/2026-12-21-towing-app-s6.wav",
+   "say": "Planning an on-demand app? See the full case study at rushkar.com. Link in bio.",
+   "head": "On-demand app next?",
+   "highlight": "On-demand",
+   "sub": "rushkar.com",
+   "bullets": [
+    "Full case study",
+    "Link in bio"
+   ],
+   "tag": "Rushkar Technology"
+  }
+ ]
+}
