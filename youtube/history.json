@@ -309,7 +309,7 @@
    "queue_item": "scripts/casestudies/2026-12-14-towing-app.json",
    "hook": "Car broke down at 2 AM? You shouldn't have to call around for a tow. Here's the app we built.",
    "onscreen_hook": "2 AM breakdown?",
-   "playlist": null,
+   "playlist": "PLOea7tzm8yC4",
    "instagram_video": "videos/casestudies/2026-12-21-towing-app-ig.mp4",
    "instagram_buffer_post_id": null,
    "instagram_trial_media_id": null,
@@ -321,7 +321,8 @@
    },
    "sources": [
     "https://rushkar.com/on-demand-towing-app-development.aspx (facts checked 2026-12-07 per casestudy_queue.json)"
-   ]
+   ],
+   "playlist_item_id": "UExPZWE3dHptOHlDNC41MzJCQjBCNDIyRkJDN0VD"
   }
  ],
  "replied_comments": [
