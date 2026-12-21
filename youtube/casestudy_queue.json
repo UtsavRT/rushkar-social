@@ -41,8 +41,9 @@
   {
    "script": "scripts/casestudies/2026-12-14-towing-app.json",
    "video": "videos/casestudies/2026-12-14-towing-app.mp4",
-   "status": "queued",
-   "youtube_id": null
+   "status": "published",
+   "youtube_id": "N64N5EJ1sBY",
+   "note": "Re-rendered with Devansh intro as scripts/casestudies/2026-12-21-towing-app.json"
   },
   {
    "script": "scripts/casestudies/2026-12-15-inventory-procurement.json",

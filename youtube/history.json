@@ -294,6 +294,34 @@
    "gmb_scheduled": "2026-12-20T19:30:00+05:30",
    "gmb_media": "image videos/2026-12-20-google-january-core-update-cover.jpg (GMB refuses video)",
    "note": "Digital marketing pillar (last trending day 12-17 was software). Facts from Google Search Status Dashboard ranking history + Google core-updates guide; Dec 18 completion date from SEJ (dashboard shows 23d19h span from Nov 24). No new YouTube/Instagram comments to reply to (8 YouTube comments on 374B0QwWsWM already replied). No second upload attempted (Windsor 1/day). One voice line timed out at Higgsfield and was regenerated."
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "Case study: on-demand towing platform (customer app, driver app, admin panel)",
+   "script": "scripts/casestudies/2026-12-21-towing-app.json",
+   "video": "videos/casestudies/2026-12-21-towing-app.mp4",
+   "youtube_id": "N64N5EJ1sBY",
+   "status": "published",
+   "title": "How We Built a Towing App: 3 Apps, 1 Backend #shorts",
+   "kind": "casestudy",
+   "pillar": "casestudy",
+   "presenter": true,
+   "queue_item": "scripts/casestudies/2026-12-14-towing-app.json",
+   "hook": "Car broke down at 2 AM? You shouldn't have to call around for a tow. Here's the app we built.",
+   "onscreen_hook": "2 AM breakdown?",
+   "playlist": null,
+   "instagram_video": "videos/casestudies/2026-12-21-towing-app-ig.mp4",
+   "instagram_buffer_post_id": null,
+   "instagram_trial_media_id": null,
+   "linkedin_buffer_post_id": null,
+   "gmb_buffer_post_id": null,
+   "higgsfield": {
+    "presenter_job": "4eafe35f-05b3-4e5e-9472-def11360ac7d",
+    "balance_before": 813.3
+   },
+   "sources": [
+    "https://rushkar.com/on-demand-towing-app-development.aspx (facts checked 2026-12-07 per casestudy_queue.json)"
+   ]
   }
  ],
  "replied_comments": [
