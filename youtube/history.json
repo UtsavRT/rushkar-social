@@ -314,10 +314,12 @@
    "instagram_buffer_post_id": "6b28e48430e66d73ec7e7586",
    "instagram_trial_media_id": null,
    "linkedin_buffer_post_id": "6b28e490a4df03cada681390",
-   "gmb_buffer_post_id": null,
+   "gmb_buffer_post_id": "6b28e499a4df03cada681438",
    "higgsfield": {
     "presenter_job": "4eafe35f-05b3-4e5e-9472-def11360ac7d",
-    "balance_before": 813.3
+    "balance_before": 813.3,
+    "balance_after": 778.6,
+    "credits_used": 34.7
    },
    "sources": [
     "https://rushkar.com/on-demand-towing-app-development.aspx (facts checked 2026-12-07 per casestudy_queue.json)"
@@ -325,7 +327,10 @@
    "playlist_item_id": "UExPZWE3dHptOHlDNC41MzJCQjBCNDIyRkJDN0VD",
    "instagram_scheduled": "2026-12-21T19:10:00+05:30",
    "instagram_caption": "Towing app case study: car broke down at 2 AM? Book a tow in the app and track the truck live 🚛 ... Need an app like this? Link in bio → rushkar.com / Presented by an AI avatar of our CTO, Devansh Desai. #towingapp #ondemandapp #appdevelopment #flutter",
-   "linkedin_scheduled": "2026-12-21T19:20:00+05:30"
+   "linkedin_scheduled": "2026-12-21T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-21T19:30:00+05:30",
+   "gmb_media": "image videos/casestudies/2026-12-21-towing-app-cover.jpg (GMB refuses video)",
+   "note": "Case-study day (last video 12-20 was trending). Towing case study re-rendered with Devansh intro; facts only from the pre-checked queue script. Title changed from queue version to add a number (title.py no-number fail). Full 49.3 s, IG cut 24.4 s. No trial reel (case-study day). No second upload attempted (Windsor 1/day). No new YouTube comments; 1 Instagram comment (18060219014588288, @stopfakeclicks) is self-promotion with its own hashtag: not replied, reported to owner. No personal LinkedIn channel for Devansh in Buffer. Monday review done (see DAILY.md lessons 2026-12-21)."
   }
  ],
  "replied_comments": [
