@@ -346,7 +346,7 @@
       "hook": "You could lose your API keys to one GitHub reply. Why do these fakes show up in 38 seconds?",
       "onscreen_hook": "Don't paste this fix",
       "comment_keyword": "AI",
-      "playlist": null,
+      "playlist": "PLVbGba1UuNYU",
       "instagram_video": "videos/2026-12-22-fake-github-fixes-ig.mp4",
       "instagram_buffer_post_id": null,
       "instagram_trial_media_id": null,
@@ -361,7 +361,8 @@
         "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
         "https://shiftdelete.net/en/fake-github-fixes-codex-claude-code-issues-powershell-malware",
         "https://letsdatascience.com/news/fake-github-fixes-on-codex-and-claude-code-bug-reports-push-07c95df8"
-      ]
+      ],
+      "playlist_item_id": "UExWYkdiYTFVdU5ZVS5DQUNERDQ2NkIzRUQxNTY1"
     }
   ],
   "replied_comments": [
