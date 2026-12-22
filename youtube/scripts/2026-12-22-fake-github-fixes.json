@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-22",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Fake 'fix' comments on GitHub issues (OpenAI Codex, Claude Code and others) push PowerShell malware: 50 comments, 36 accounts, 45 repos (BleepingComputer Dec 19, 2026); fake reply 38 s after a Codex bug report (ShiftDelete via GitHub API)",
+  "title": "Fake GitHub Fix Malware: 50 Comments, 45 Repos #shorts",
+  "description": "Fake GitHub fixes are spreading malware: attackers reply to new bug reports on projects like OpenAI Codex and Claude Code with a one-line PowerShell \"fix\" that downloads a malware loader.\nA researcher found 50 malicious comments from 36 accounts across 45 repositories (BleepingComputer, Dec 19, 2026); on one Codex issue the fake reply came 38 seconds after the bug report (ShiftDelete, from GitHub's public API).\n\nIn this short: how the fake fix works and what to do: never paste commands from strangers, and if you ran one, treat that computer as compromised and rotate your tokens and passwords from a clean device. Comment AI for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #cybersecurity #github #aicoding",
+  "tags": [
+    "fake github fix malware",
+    "github malware comments",
+    "github issues malware",
+    "fake fix powershell malware",
+    "codex github malware",
+    "claude code github malware",
+    "ai coding tools security",
+    "powershell malware",
+    "github scam",
+    "developer security tips",
+    "how to spot fake github fix",
+    "rotate api keys",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-22-fake-github-fixes-presenter.mp4",
+      "say": "You could lose your API keys to one GitHub reply. Why do these fakes show up in 38 seconds?",
+      "head": "Don't paste this fix",
+      "highlight": "Don't paste",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "GitHub malware alert"
+    },
+    {
+      "kind": "stat",
+      "big": "38s",
+      "audio": "../videos/2026-12-22-fake-github-fixes-s2.wav",
+      "say": "Bots reply to bug reports for AI tools like Codex and Claude Code. One fake landed 38 seconds after the report.",
+      "head": "from bug report to fake fix",
+      "tag": "GitHub API data, Dec 19"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-22-fake-github-fixes-s3.wav",
+      "say": "The reply copies your exact error, then gives a one-line PowerShell command that pulls in malware.",
+      "head": "One-line fix, real malware",
+      "highlight": "One-line fix",
+      "bullets": [
+        "Copies your exact error",
+        "Hidden PowerShell loader"
+      ],
+      "tag": "BleepingComputer, Dec 19"
+    },
+    {
+      "kind": "stat",
+      "big": "50",
+      "audio": "../videos/2026-12-22-fake-github-fixes-s4.wav",
+      "say": "A researcher counted fifty of these comments, from thirty-six accounts, across forty-five projects.",
+      "head": "fake-fix comments found",
+      "tag": "36 accounts, 45 repos"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-22-fake-github-fixes-s5.wav",
+      "say": "Never paste commands from strangers. Already did? Treat that computer as hacked, and rotate your keys from another device.",
+      "head": "Do this today",
+      "bullets": [
+        "Never paste stranger code",
+        "Ran it? Assume hacked",
+        "Rotate keys on clean PC"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-22-fake-github-fixes-s6.wav",
+      "say": "Comment AI for a free website speed check. And send this to a developer friend.",
+      "head": "Comment AI",
+      "highlight": "AI",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment AI below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}

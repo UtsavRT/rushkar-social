@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-22",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Instagram cut: fake GitHub fixes push malware",
+  "end_card": false,
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-22-fake-github-fixes-presenter.mp4",
+      "say": "You could lose your API keys to one GitHub reply. Why do these fakes show up in 38 seconds?",
+      "head": "Don't paste this fix",
+      "highlight": "Don't paste",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "GitHub malware alert"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-22-fake-github-fixes-s3.wav",
+      "say": "The reply copies your exact error, then gives a one-line PowerShell command that pulls in malware.",
+      "head": "One-line fix, real malware",
+      "highlight": "One-line fix",
+      "bullets": [
+        "Copies your exact error",
+        "Hidden PowerShell loader"
+      ],
+      "tag": "BleepingComputer, Dec 19"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-22-fake-github-fixes-ig-loop.wav",
+      "say": "So before you paste any fix from a stranger, remember",
+      "head": "Check before you paste",
+      "highlight": "Check",
+      "bullets": [
+        "Unknown account?",
+        "One-line command?"
+      ],
+      "tag": "Stay safe"
+    }
+  ]
+}
