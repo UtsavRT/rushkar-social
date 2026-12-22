@@ -351,11 +351,13 @@
       "instagram_buffer_post_id": "6b2a3a692d3c6270e2bb1fc1",
       "instagram_trial_media_id": "17928220347225005",
       "linkedin_buffer_post_id": "6b2a3aac83d86b2a4aedc7f1",
-      "gmb_buffer_post_id": null,
+      "gmb_buffer_post_id": "6b2a3ab7daea0103b5221c9d",
       "higgsfield": {
         "presenter_job": "20015ffb-1b36-4972-8fbd-8a2755a961b0",
         "resolution": "720p",
-        "balance_before": 778.6
+        "balance_before": 778.6,
+        "balance_after": 703.8,
+        "credits_used": 74.8
       },
       "sources": [
         "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
@@ -366,7 +368,10 @@
       "instagram_scheduled": "2026-12-22T19:10:00+05:30",
       "instagram_caption": "Fake GitHub fixes are pushing malware to developers who use AI coding tools ... Comment AI for a free website speed check. Presented by an AI avatar of our CTO, Devansh Desai. #cybersecurity #github #aicoding #developers",
       "instagram_trial_caption": "50 fake \"fix\" comments on GitHub bug reports were found pushing malware, from 36 accounts across 45 repos ... AI avatar of our CTO Devansh Desai.",
-      "linkedin_scheduled": "2026-12-22T19:20:00+05:30"
+      "linkedin_scheduled": "2026-12-22T19:20:00+05:30",
+      "gmb_scheduled": "2026-12-22T19:30:00+05:30",
+      "gmb_media": "image videos/2026-12-22-fake-github-fixes-cover.jpg (GMB refuses video)",
+      "note": "AI pillar (last trending days: 12-17 software, 12-20 digital marketing). Hook type: cost/loss + surprising number (38 s), hookscore 71. Facts: BleepingComputer (Dec 19, original reporting, reviewed the comments; researcher count 50/36/45) + ShiftDelete (pulled the threads via GitHub API: Codex fake reply 38 s after report). Presenter clip at 720p (70 credits) per the 12-21 Monday lesson. Full 49.9 s, IG cut 21.3 s. No new YouTube comments; the only IG comment (@stopfakeclicks self-promo) was already held on 12-21. No second upload attempted (Windsor 1/day). Tuesday: no Devansh personal LinkedIn post (Mon/Wed/Fri only, and no such channel)."
     }
   ],
   "replied_comments": [
