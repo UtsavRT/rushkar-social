@@ -48,8 +48,9 @@
   {
    "script": "scripts/casestudies/2026-12-15-inventory-procurement.json",
    "video": "videos/casestudies/2026-12-15-inventory-procurement.mp4",
-   "status": "queued",
-   "youtube_id": null
+   "status": "published",
+   "youtube_id": "bRRZzx8f-P8",
+   "note": "Re-rendered with Devansh intro as scripts/casestudies/2026-12-23-inventory-procurement.json"
   }
  ]
 }
