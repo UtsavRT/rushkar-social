@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-23",
+ "topic": "Case study: inventory and procurement platform (purchasing, invoices, payments, shipments, warehouse stock, orders; low-stock alerts; role-based access)",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "presenter": true,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "title": "Inventory Software Case Study: 1 Platform, 3 Teams #shorts",
+ "description": "How we built a custom inventory and procurement platform that keeps products, purchases, invoices, payments, shipments, warehouse stock and orders in one place.\n\nLow-stock and slow-moving stock alerts, and role-based access for admin, sales and warehouse teams. Built with .NET, SQL Server and Azure.\n\nFull case study: https://rushkar.com/smart-inventory-procurement-management-platform.aspx\n\nRushkar Technology designs and builds web, mobile and AI software for businesses: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #inventorymanagement #erp #casestudy #dotnet",
+ "tags": [
+  "inventory management software",
+  "inventory software case study",
+  "procurement software",
+  "low stock alerts",
+  "warehouse management system",
+  "stock management software",
+  "custom ERP development",
+  "how to build inventory software",
+  ".NET development",
+  "SQL Server",
+  "Azure",
+  "Rushkar Technology"
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "video": "../../videos/casestudies/2026-12-23-inventory-procurement-presenter.mp4",
+   "say": "Out of stock again? You could lose sales. How does 1 platform warn your team before it happens?",
+   "head": "Out of stock again?",
+   "highlight": "Out of stock",
+   "name": "Devansh Desai",
+   "role": "CTO, Rushkar Technology",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-23-inventory-procurement-s2.wav",
+   "say": "Products, purchases, invoices, shipments and orders sat in separate systems.",
+   "head": "The old way",
+   "bullets": [
+    "Purchases & invoices",
+    "Shipments & orders",
+    "All in separate systems"
+   ],
+   "tag": "The problem"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-23-inventory-procurement-s3.wav",
+   "say": "We built one platform for it all: purchasing, invoices, payments, shipments, warehouse stock and orders.",
+   "head": "1 platform for it all",
+   "highlight": "1 platform",
+   "bullets": [
+    "Purchasing & payments",
+    "Shipments & warehouse",
+    "Stock & orders"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-23-inventory-procurement-s4.wav",
+   "say": "It flags low and slow-moving stock, so your team acts before shelves run empty.",
+   "head": "Low-stock alerts",
+   "highlight": "Low-stock",
+   "sub": "Plus slow-moving stock monitoring",
+   "tag": "Key feature"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-23-inventory-procurement-s5.wav",
+   "say": "Admins, sales and warehouse each see only what they need. Built on dot net and Azure.",
+   "head": "3 roles, 1 system",
+   "highlight": "3 roles",
+   "code": "roles:\n  admin\n  sales\n  warehouse\nstack:\n  .NET + SQL Server\n  Azure",
+   "tag": "Under the hood"
+  },
+  {
+   "kind": "cta",
+   "audio": "../../videos/casestudies/2026-12-23-inventory-procurement-s6.wav",
+   "say": "Still tracking stock in spreadsheets? See the full case study at rushkar.com. Link in bio.",
+   "head": "Stock chaos?",
+   "highlight": "Stock chaos?",
+   "sub": "rushkar.com",
+   "bullets": [
+    "Full case study",
+    "Link in bio"
+   ],
+   "tag": "Rushkar Technology"
+  }
+ ]
+}

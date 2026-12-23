@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-23",
+ "topic": "Instagram cut: inventory and procurement platform case study",
+ "voice": "am_michael",
+ "speed": 1.07,
+ "presenter": true,
+ "brand": {
+  "name": "Rushkar Technology",
+  "url": "rushkar.com"
+ },
+ "end_card": false,
+ "scenes": [
+  {
+   "kind": "hook",
+   "video": "../../videos/casestudies/2026-12-23-inventory-procurement-presenter.mp4",
+   "say": "Out of stock again? You could lose sales. How does 1 platform warn your team before it happens?",
+   "head": "Out of stock again?",
+   "highlight": "Out of stock",
+   "name": "Devansh Desai",
+   "role": "CTO, Rushkar Technology",
+   "tag": "Case study"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-23-inventory-procurement-s3.wav",
+   "say": "We built one platform for it all: purchasing, invoices, payments, shipments, warehouse stock and orders.",
+   "head": "1 platform for it all",
+   "highlight": "1 platform",
+   "bullets": [
+    "Purchasing & payments",
+    "Shipments & warehouse",
+    "Stock & orders"
+   ],
+   "tag": "What we built"
+  },
+  {
+   "kind": "point",
+   "audio": "../../videos/casestudies/2026-12-23-inventory-procurement-ig-loop.wav",
+   "say": "Low-stock alerts reach your team first, so nobody has to ask...",
+   "head": "Alerts before it's gone",
+   "highlight": "Alerts",
+   "bullets": [
+    "Low-stock alerts",
+    "Slow-moving stock"
+   ],
+   "tag": "Inventory software"
+  }
+ ]
+}
