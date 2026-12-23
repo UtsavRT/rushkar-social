@@ -34,6 +34,9 @@ Apply every lesson below before rendering. At the end of each run add 1-3 new le
 - 2026-12-22: The 720p presenter clip took ~20 minutes at Higgsfield (480p took ~5-10). Start the presenter clip right after the scene-1 voice line finishes and do the comment checks/caption drafting while it renders; never block on it with sleeps > 5 min.
 - 2026-12-22: Six voice lines of 14-21 words plus the presenter scene landed at 50.0 s (just over). Trimming leading silence only saved 0.1 s because the engine pads scenes; keep the total at 90-95 words for six scenes (or 5 scenes at ~100 words).
 - 2026-12-22: When no official advisory exists (e.g. a GitHub abuse campaign), use the outlet that did the original reporting plus one that independently checked raw data (here ShiftDelete via the GitHub API) and put the exact on-screen number on the source tag ("GitHub API data, Dec 19").
+- 2026-12-23: The Higgsfield presenter clip can come back longer than its audio (12.05 s for a 9.5 s line) with a 1.6 s pause between sentences. Always print the clip's audio envelope before rendering and cut any silence > 0.5 s with an ffmpeg trim/concat jump cut (no new credits needed).
+- 2026-12-23: Seven voice lines totalling 90 words still rendered 52 s because of the presenter pause and an 18-word scene (10.3 s). Keep every non-presenter line at 15 words or fewer; check per-line wav lengths (sum + 1 s gaps + 2.2 s end card must be <= 49 s) before rendering.
+- 2026-12-23: A 4-word CTA headline wrapped to a lone word ('Fix / it'). Keep CTA heads at 3 words or under ~16 characters so they fit on one line.
 - Pre-upload checklist (fix anything that fails and re-render): hook readable on screen within 1.5 s with sound off; full video 40-50 s; every scene has big text and nothing overflows; captions readable; CTA scene complete; -ig cut 18-25 s and loops; title lint has no "x" except mobile length.
 
 ### C. Topics: latest trends in AI, software and digital marketing

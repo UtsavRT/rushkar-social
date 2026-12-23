@@ -393,18 +393,23 @@
    "instagram_buffer_post_id": "6b2b87e217fd51e0afc545cc",
    "instagram_trial_media_id": null,
    "linkedin_buffer_post_id": "6b2b87ed17fd51e0afc5475a",
-   "gmb_buffer_post_id": null,
+   "gmb_buffer_post_id": "6b2b87f7b205fc5c2e2cd163",
    "higgsfield": {
     "presenter_job": "811e1690-8b5f-425a-b3c3-6886143ab263",
     "resolution": "480p",
-    "balance_before": 649.05
+    "balance_before": 649.05,
+    "balance_after": 608.05,
+    "credits_used": 41.0
    },
    "sources": [
     "https://rushkar.com/smart-inventory-procurement-management-platform.aspx (facts from the pre-checked queue script, checked 2026-12-07 per casestudy_queue.json; page not reachable from this run)"
    ],
    "instagram_scheduled": "2026-12-23T19:10:00+05:30",
    "instagram_caption": "Inventory software case study: out of stock again? Get low-stock alerts before your shelves run empty ... Need an app like this? Link in bio -> rushkar.com / Presented by an AI avatar of our CTO, Devansh Desai. #inventorymanagement #erp #softwaredevelopment #casestudy",
-   "linkedin_scheduled": "2026-12-23T19:20:00+05:30"
+   "linkedin_scheduled": "2026-12-23T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-23T19:30:00+05:30",
+   "gmb_media": "image videos/casestudies/2026-12-23-inventory-procurement-cover.jpg (GMB refuses video)",
+   "note": "Case-study day (last video 12-22 was trending); last queued case study, queue now empty -> trending every day from 12-24. Re-rendered with Devansh intro (480p, 36 credits) + 7 voice lines. Facts only from the pre-checked queue script (rushkar.com page blocked from this run). Queue CTA 'Comment STOCK' replaced with case-study CTA (link in bio). Title re-linted with a number. Presenter clip came back 12.05 s with a 1.6 s mid-sentence pause; cut 4.75-6.05 s with ffmpeg (jump cut). Scene 5 shortened (dropped 'SQL Server' from speech; still on screen). Full 46.7 s, IG cut 23.3 s. No trial reel (case-study day). No second upload attempted (Windsor 1/day). No new YouTube comments; the only IG comment (@stopfakeclicks) already held on 12-21. No personal LinkedIn channel for Devansh in Buffer (Wednesday)."
   }
  ],
  "replied_comments": [
