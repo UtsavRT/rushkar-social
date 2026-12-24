@@ -429,7 +429,7 @@
       "playlist": "PLVbGba1UuNYU",
       "instagram_video": "videos/2026-12-24-php-82-end-of-life-ig.mp4",
       "instagram_buffer_post_id": "6b2cd8f9a67e7d5caa7e4b4d",
-      "instagram_trial_media_id": null,
+      "instagram_trial_media_id": "17984304791934003",
       "linkedin_buffer_post_id": "6b2cd905a67e7d5caa7e4c17",
       "gmb_buffer_post_id": "6b2cd90fb187c1e57cab63e3",
       "sources": [
@@ -444,7 +444,15 @@
       "instagram_caption": "PHP 8.2 end of life is December 31: your WordPress site stops getting PHP security fixes ... Comment AUDIT for a free website speed check. Presented by an AI avatar of our CTO, Devansh Desai. #wordpress #php #websecurity #webdevelopment",
       "linkedin_scheduled": "2026-12-24T19:20:00+05:30",
       "gmb_scheduled": "2026-12-24T19:30:00+05:30",
-      "gmb_media": "image videos/2026-12-24-php-82-end-of-life-cover.jpg (GMB refuses video)"
+      "gmb_media": "image videos/2026-12-24-php-82-end-of-life-cover.jpg (GMB refuses video)",
+      "instagram_trial_caption": "52% of WordPress sites run PHP 8.2 or older, and PHP 8.2 security fixes end December 31. ... AI avatar of our CTO Devansh Desai.",
+      "higgsfield": {
+        "presenter_job": "e79920bd-3cc1-4eb0-81b5-7587a5c08cbf",
+        "resolution": "720p",
+        "balance_before": 608.05,
+        "credits_used_est": 77,
+        "audio_jobs": 7
+      }
     }
   ],
   "replied_comments": [
