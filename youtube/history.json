@@ -431,7 +431,7 @@
       "instagram_buffer_post_id": "6b2cd8f9a67e7d5caa7e4b4d",
       "instagram_trial_media_id": null,
       "linkedin_buffer_post_id": "6b2cd905a67e7d5caa7e4c17",
-      "gmb_buffer_post_id": null,
+      "gmb_buffer_post_id": "6b2cd90fb187c1e57cab63e3",
       "sources": [
         "https://www.php.net/supported-versions.php",
         "https://news-web.php.net/php.announce/521",
@@ -442,7 +442,9 @@
       "playlist_item_id": "UExWYkdiYTFVdU5ZVS45NDk1REZENzhEMzU5MDQz",
       "instagram_scheduled": "2026-12-24T19:10:00+05:30",
       "instagram_caption": "PHP 8.2 end of life is December 31: your WordPress site stops getting PHP security fixes ... Comment AUDIT for a free website speed check. Presented by an AI avatar of our CTO, Devansh Desai. #wordpress #php #websecurity #webdevelopment",
-      "linkedin_scheduled": "2026-12-24T19:20:00+05:30"
+      "linkedin_scheduled": "2026-12-24T19:20:00+05:30",
+      "gmb_scheduled": "2026-12-24T19:30:00+05:30",
+      "gmb_media": "image videos/2026-12-24-php-82-end-of-life-cover.jpg (GMB refuses video)"
     }
   ],
   "replied_comments": [
