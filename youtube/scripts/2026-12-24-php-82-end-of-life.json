@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-24",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "PHP 8.2 reaches end of life Dec 31, 2026 (php.net); about 52% of WordPress sites run PHP 8.2 or older (WordPress.org stats as read by NTX Ventures Dec 11 and WebHosting.Today Dec 14)",
+  "title": "PHP 8.2 End of Life: Half of WordPress Sites #shorts",
+  "description": "PHP 8.2 end of life: PHP 8.2 stops getting security fixes on December 31, 2026, so WordPress sites still on it should upgrade to PHP 8.3 or 8.4.\nAbout half of WordPress sites (about 52%) run PHP 8.2 or older, per WordPress.org's version stats (Dec 2026); php.net lists 8.2 security support until 31 Dec 2026.\n\nIn this short: what changes on January 1 (your site keeps running, but new security holes stay unpatched) and what to do: check the PHP version in your hosting panel, upgrade to 8.3 or 8.4, and test on staging first. Comment AUDIT for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #php #wordpress #websecurity",
+  "tags": [
+    "php 8.2 end of life",
+    "php 8.2 eol",
+    "php 8.2 end of support",
+    "php 8.2 december 31 2026",
+    "wordpress php version",
+    "upgrade php wordpress",
+    "how to check php version wordpress",
+    "php 8.3 upgrade",
+    "php 8.4 wordpress",
+    "wordpress security",
+    "php security updates",
+    "website security 2027",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-24-php-82-end-of-life-presenter.mp4",
+      "say": "Your website could lose its security fixes before 2027. Why are half of WordPress sites at risk?",
+      "head": "Fixes stop Dec 31",
+      "highlight": "Fixes stop",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "PHP 8.2 end of life"
+    },
+    {
+      "kind": "stat",
+      "big": "52%",
+      "audio": "../videos/2026-12-24-php-82-end-of-life-s2.wav",
+      "say": "About half of WordPress sites still run PHP 8.2 or older, by WordPress.org's own stats.",
+      "head": "of WordPress sites on PHP 8.2 or older",
+      "tag": "WordPress.org stats, Dec 2026"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-24-php-82-end-of-life-s3.wav",
+      "say": "After December 31, PHP 8.2 gets no security fixes. 8.1 and older already get none.",
+      "head": "No fixes in 2027",
+      "highlight": "No fixes",
+      "bullets": [
+        "Latest: 8.2.37, Dec 17",
+        "8.1 and older: none now"
+      ],
+      "tag": "php.net, Dec 2026"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-24-php-82-end-of-life-s4.wav",
+      "say": "Your site won't break on January 1. But new security holes won't get patched.",
+      "head": "Holes stay open",
+      "highlight": "Holes",
+      "bullets": [
+        "Site still loads Jan 1",
+        "No new official fixes"
+      ],
+      "tag": "eSecurity Planet, Dec 21"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-24-php-82-end-of-life-s5.wav",
+      "say": "Check PHP in your hosting panel. Upgrade to 8.3 or 8.4, and test on staging first.",
+      "head": "Do this today",
+      "bullets": [
+        "Check PHP in host panel",
+        "Upgrade to 8.3 or 8.4",
+        "Test on staging first"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-24-php-82-end-of-life-s6.wav",
+      "say": "Comment AUDIT for a free speed check. Send this to a WordPress site owner.",
+      "head": "Comment AUDIT",
+      "highlight": "AUDIT",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment AUDIT below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}

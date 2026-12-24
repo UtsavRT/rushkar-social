@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-24",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Instagram cut: PHP 8.2 end of life",
+  "end_card": false,
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-24-php-82-end-of-life-presenter.mp4",
+      "say": "Your website could lose its security fixes before 2027. Why are half of WordPress sites at risk?",
+      "head": "Fixes stop Dec 31",
+      "highlight": "Fixes stop",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "PHP 8.2 end of life"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-24-php-82-end-of-life-s3.wav",
+      "say": "After December 31, PHP 8.2 gets no security fixes. 8.1 and older already get none.",
+      "head": "No fixes in 2027",
+      "highlight": "No fixes",
+      "bullets": [
+        "Latest: 8.2.37, Dec 17",
+        "8.1 and older: none now"
+      ],
+      "tag": "php.net, Dec 2026"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-24-php-82-end-of-life-ig-loop.wav",
+      "say": "So before December 31, check one number on your site, because",
+      "head": "Check your PHP",
+      "highlight": "Check",
+      "bullets": [
+        "8.2 or older?",
+        "Plan the 8.3+ upgrade"
+      ],
+      "tag": "Stay safe"
+    }
+  ]
+}
