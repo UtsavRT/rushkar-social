@@ -474,7 +474,7 @@
       "playlist_item_id": "UExWYkdiYTFVdU5ZVS5GNjNDRDREMDQxOThCMDQ2",
       "instagram_video": "videos/2026-12-25-google-llms-txt-ig.mp4",
       "instagram_buffer_post_id": "6b2e2ec53b7750b7ea7ae73c",
-      "instagram_trial_media_id": null,
+      "instagram_trial_media_id": "18083672546765484",
       "linkedin_buffer_post_id": "6b2e2ecf1190b2fe84840aff",
       "gmb_buffer_post_id": "6b2e2eda1190b2fe84840b83",
       "sources": [
@@ -492,7 +492,8 @@
       "instagram_scheduled": "2026-12-25T19:10:00+05:30",
       "linkedin_scheduled": "2026-12-25T19:20:00+05:30",
       "gmb_scheduled": "2026-12-25T19:30:00+05:30",
-      "gmb_media": "image videos/2026-12-25-google-llms-txt-cover.jpg (GMB refuses video)"
+      "gmb_media": "image videos/2026-12-25-google-llms-txt-cover.jpg (GMB refuses video)",
+      "instagram_trial_caption": "Google's own Cloud blog told websites to add an llms.txt file. 5 days later Google deleted the post ... AI avatar of our CTO Devansh Desai."
     }
   ],
   "replied_comments": [
