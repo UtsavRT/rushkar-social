@@ -454,6 +454,41 @@
         "credits_used": 74.1
       },
       "note": "Software pillar (last trending: 12-17 software, 12-20 digital marketing, 12-22 AI). Hook type: deadline + surprising number, hookscore 78. Facts: php.net supported versions (8.2 security until 31 Dec 2026) + php.announce Dec 17 (8.2.37) + eSecurity Planet Dec 21; 52% share = WordPress.org stats as read by NTX Ventures (Dec 11, 52.3%) and WebHosting.Today (Dec 14, 21.7%+30.4%). Full 48.1 s, IG cut 24.8 s. Presenter 720p took ~6 min. Two headlines wrapped (Dec / 31) and were shortened before upload. No new YouTube/IG comments. Case-study queue empty, so no second upload. Thursday: no Devansh personal LinkedIn post."
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "Google Search ignores llms.txt (Google AI features guide: won't help or hurt rankings); a Dec 15 Google Cloud blog post advising llms.txt/Markdown was pulled Dec 20",
+      "script": "scripts/2026-12-25-google-llms-txt.json",
+      "video": "videos/2026-12-25-google-llms-txt.mp4",
+      "youtube_id": "xkMjvzYI83g",
+      "status": "published",
+      "title": "Does Google Use llms.txt? 0 Ranking Effect #shorts",
+      "kind": "trending",
+      "pillar": "digital marketing",
+      "presenter": true,
+      "hook": "You could lose money on llms.txt before 2027. Why did Google delete its own advice?",
+      "onscreen_hook": "Wasted SEO file?",
+      "headline_stat": "0 ranking effect from llms.txt (Google AI features guide)",
+      "comment_keyword": "SEO",
+      "playlist": null,
+      "playlist_item_id": null,
+      "instagram_video": "videos/2026-12-25-google-llms-txt-ig.mp4",
+      "instagram_buffer_post_id": null,
+      "instagram_trial_media_id": null,
+      "linkedin_buffer_post_id": null,
+      "gmb_buffer_post_id": null,
+      "sources": [
+        "https://developers.google.com/search/docs/appearance/ai-features",
+        "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html",
+        "https://www.androidheadlines.com/2026/12/google-admits-ai-search-fewer-clicks-deletes-post.html",
+        "https://www.seroundtable.com/recap-12-22-2026-42820.html"
+      ],
+      "higgsfield": {
+        "presenter_job": "bdeaf427-996d-487e-8381-47020a9f6528",
+        "resolution": "720p",
+        "balance_before": 533.95,
+        "credits_used_approx": 91
+      }
     }
   ],
   "replied_comments": [
