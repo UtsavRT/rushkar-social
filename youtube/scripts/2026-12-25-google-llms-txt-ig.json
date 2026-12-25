@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Instagram cut: Google ignores llms.txt",
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-25-google-llms-txt-presenter.mp4",
+      "say": "You could lose money on llms.txt before 2027. Why did Google delete its own advice?",
+      "head": "Wasted SEO file?",
+      "highlight": "Wasted",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "llms.txt and Google"
+    },
+    {
+      "kind": "stat",
+      "big": "0",
+      "audio": "../videos/2026-12-25-google-llms-txt-s2.wav",
+      "say": "Google's own guide says llms.txt won't help or hurt rankings. Search doesn't use it.",
+      "head": "ranking boost from llms.txt",
+      "tag": "Google Search Central"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-25-google-llms-txt-ig-loop.wav",
+      "say": "So before you pay for that file, check one thing first, because",
+      "head": "Check first",
+      "highlight": "Check",
+      "bullets": [
+        "Paying for llms.txt?",
+        "Google Search skips it"
+      ],
+      "tag": "Save your budget"
+    }
+  ],
+  "end_card": false
+}

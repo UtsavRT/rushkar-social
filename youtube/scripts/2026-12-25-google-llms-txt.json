@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-25",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Google Search ignores llms.txt (Google AI features guide: won't help or hurt rankings); a Dec 15 Google Cloud blog post advising llms.txt/Markdown was pulled Dec 20",
+  "title": "Does Google Use llms.txt? 0 Ranking Effect #shorts",
+  "description": "Does llms.txt help SEO? No: Google's own AI features guide says Google Search doesn't use llms.txt or Markdown files, and they will neither help nor hurt your rankings.\nA Google Cloud blog post (Dec 15, 2026) told sites to add llms.txt and Markdown pages; Google pulled it on Dec 20, per Search Engine Roundtable.\n\nIn this short: what Google says actually matters for AI Overviews and AI Mode (pages indexed and allowed a snippet, original and accurate content, no special AI schema) and 3 things to do today. Comment SEO for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #seo #llmstxt #aioverviews #googlesearch",
+  "tags": [
+    "llms.txt",
+    "does google use llms.txt",
+    "llms.txt seo",
+    "llms txt google",
+    "google ai overviews seo",
+    "geo seo 2027",
+    "generative engine optimization",
+    "google ai mode seo",
+    "how to rank in ai overviews",
+    "google search console generative ai report",
+    "google cloud llms.txt",
+    "seo 2027",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-25-google-llms-txt-presenter.mp4",
+      "say": "You could lose money on llms.txt before 2027. Why did Google delete its own advice?",
+      "head": "Wasted SEO file?",
+      "highlight": "Wasted",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "llms.txt and Google"
+    },
+    {
+      "kind": "stat",
+      "big": "0",
+      "audio": "../videos/2026-12-25-google-llms-txt-s2.wav",
+      "say": "Google's own guide says llms.txt won't help or hurt rankings. Search doesn't use it.",
+      "head": "ranking boost from llms.txt",
+      "tag": "Google Search Central"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-25-google-llms-txt-s3.wav",
+      "say": "On December 15, a Google Cloud blog said add one. Google pulled it December 20.",
+      "head": "Advice deleted",
+      "highlight": "deleted",
+      "bullets": [
+        "Cloud blog post: Dec 15",
+        "Pulled: Dec 20"
+      ],
+      "tag": "Search Engine Roundtable, Dec 21"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-25-google-llms-txt-s4.wav",
+      "say": "For AI Overviews, Google wants indexed pages, snippets allowed, and original, accurate content.",
+      "head": "What works",
+      "highlight": "works",
+      "bullets": [
+        "Indexed, snippet allowed",
+        "Original, current facts",
+        "No special AI schema"
+      ],
+      "tag": "Google AI features guide"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-25-google-llms-txt-s5.wav",
+      "say": "Check indexing in Search Console. Refresh your top pages. Watch the Generative AI report.",
+      "head": "Do this today",
+      "bullets": [
+        "Check Search Console",
+        "Refresh top pages",
+        "Watch the AI report"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-25-google-llms-txt-s6.wav",
+      "say": "Comment SEO for a free website speed check. Send this to your marketing team.",
+      "head": "Comment SEO",
+      "highlight": "SEO",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment SEO below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}
