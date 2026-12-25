@@ -476,7 +476,7 @@
       "instagram_buffer_post_id": "6b2e2ec53b7750b7ea7ae73c",
       "instagram_trial_media_id": null,
       "linkedin_buffer_post_id": "6b2e2ecf1190b2fe84840aff",
-      "gmb_buffer_post_id": null,
+      "gmb_buffer_post_id": "6b2e2eda1190b2fe84840b83",
       "sources": [
         "https://developers.google.com/search/docs/appearance/ai-features",
         "https://www.seroundtable.com/google-markdown-files-llms-txt-42805.html",
@@ -490,7 +490,9 @@
         "credits_used_approx": 91
       },
       "instagram_scheduled": "2026-12-25T19:10:00+05:30",
-      "linkedin_scheduled": "2026-12-25T19:20:00+05:30"
+      "linkedin_scheduled": "2026-12-25T19:20:00+05:30",
+      "gmb_scheduled": "2026-12-25T19:30:00+05:30",
+      "gmb_media": "image videos/2026-12-25-google-llms-txt-cover.jpg (GMB refuses video)"
     }
   ],
   "replied_comments": [
