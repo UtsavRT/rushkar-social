@@ -487,13 +487,16 @@
         "presenter_job": "bdeaf427-996d-487e-8381-47020a9f6528",
         "resolution": "720p",
         "balance_before": 533.95,
-        "credits_used_approx": 91
+        "credits_used_approx": 91,
+        "balance_after": 445.75,
+        "credits_used": 88.2
       },
       "instagram_scheduled": "2026-12-25T19:10:00+05:30",
       "linkedin_scheduled": "2026-12-25T19:20:00+05:30",
       "gmb_scheduled": "2026-12-25T19:30:00+05:30",
       "gmb_media": "image videos/2026-12-25-google-llms-txt-cover.jpg (GMB refuses video)",
-      "instagram_trial_caption": "Google's own Cloud blog told websites to add an llms.txt file. 5 days later Google deleted the post ... AI avatar of our CTO Devansh Desai."
+      "instagram_trial_caption": "Google's own Cloud blog told websites to add an llms.txt file. 5 days later Google deleted the post ... AI avatar of our CTO Devansh Desai.",
+      "note": "Digital marketing pillar (last trending: 12-22 AI, 12-24 software). Hook type: cost/loss + mistake, hookscore 76. Facts: Google Search Central 'AI features' guide (updated 2026-12-02: no new machine-readable files, AI text files or Markdown needed; llms.txt neither helps nor harms Google Search) + Search Engine Roundtable Dec 21 (Cloud post pulled Dec 20) + AndroidHeadlines (post dated Dec 15). Meta Pixel automatic events was considered but dropped: Meta help page not readable from the run and third-party dates disagree. Presenter 720p (84 credits) took ~15 min; 1.24 s pause cut by jump cut. Non-presenter wavs: inner pauses capped at 0.22 s and atempo 1.04 -> full 49.8 s, IG cut 24.0 s. 1 routine IG comment replied (17936603589425845 'Information'); no YouTube comments. Friday: no Devansh personal LinkedIn channel in Buffer. Queue empty, so no second upload."
     }
   ],
   "replied_comments": [
