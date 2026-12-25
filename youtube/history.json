@@ -475,7 +475,7 @@
       "instagram_video": "videos/2026-12-25-google-llms-txt-ig.mp4",
       "instagram_buffer_post_id": "6b2e2ec53b7750b7ea7ae73c",
       "instagram_trial_media_id": null,
-      "linkedin_buffer_post_id": null,
+      "linkedin_buffer_post_id": "6b2e2ecf1190b2fe84840aff",
       "gmb_buffer_post_id": null,
       "sources": [
         "https://developers.google.com/search/docs/appearance/ai-features",
@@ -489,7 +489,8 @@
         "balance_before": 533.95,
         "credits_used_approx": 91
       },
-      "instagram_scheduled": "2026-12-25T19:10:00+05:30"
+      "instagram_scheduled": "2026-12-25T19:10:00+05:30",
+      "linkedin_scheduled": "2026-12-25T19:20:00+05:30"
     }
   ],
   "replied_comments": [
