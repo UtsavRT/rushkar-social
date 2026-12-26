@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-26",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Claude Opus 5.6 migration: Anthropic lists 8 changes that can break code written for Opus 5.5; 30-day data retention required (else 400 error) unless ZDR-eligible",
+  "title": "Claude Opus 5.6 Upgrade: 8 Breaking Changes #shorts",
+  "description": "Upgrading to Claude Opus 5.6? Don't just change the model ID: Anthropic's migration guide says requests that work on your current model can return a 400 error on Opus 5.6.\nAnthropic lists 8 changes that can break code written for Claude Opus 5.5, including a 30-day data retention requirement (unless your organization is eligible for zero data retention).\n\nIn this short: the 400 errors to expect, which old settings fail (edited earlier turns, some MCP server names, fast mode) and 3 steps before you switch production traffic. Comment AI for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #claude #anthropic #aidevelopment #llm",
+  "tags": [
+    "claude opus 5.6",
+    "claude opus 5.6 migration",
+    "opus 5.6 breaking changes",
+    "claude api 400 error",
+    "anthropic api update",
+    "claude opus 5.6 vs 5.5",
+    "how to upgrade claude model",
+    "claude data retention 30 day",
+    "zero data retention claude",
+    "llm model upgrade",
+    "ai app development",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-26-claude-opus-56-upgrade-presenter.mp4",
+      "say": "Your AI app could fail on Claude Opus 5.6 and cost you users. What changed?",
+      "head": "AI app broken?",
+      "highlight": "broken",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Claude Opus 5.6 upgrade"
+    },
+    {
+      "kind": "stat",
+      "big": "8",
+      "audio": "../videos/2026-12-26-claude-opus-56-upgrade-s2.wav",
+      "say": "Anthropic's own guide lists eight changes that can break code written for Opus 5.5.",
+      "head": "changes can break 5.5 code",
+      "tag": "Anthropic migration guide"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-26-claude-opus-56-upgrade-s3.wav",
+      "say": "No 30-day data retention? Requests fail with a 400 error, unless you qualify for ZDR.",
+      "head": "400 errors",
+      "highlight": "400",
+      "bullets": [
+        "30-day retention needed",
+        "Unless ZDR-eligible"
+      ],
+      "tag": "Notebookcheck, Dec 24"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-26-claude-opus-56-upgrade-s4.wav",
+      "say": "Editing earlier turns errors by default. Some MCP names and fast mode can fail too.",
+      "head": "Old code fails",
+      "highlight": "fails",
+      "bullets": [
+        "Edited earlier turns",
+        "Some MCP server names",
+        "Fast mode requests"
+      ],
+      "tag": "Anthropic docs"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-26-claude-opus-56-upgrade-s5.wav",
+      "say": "So test in development first, read the migration guide, then switch production traffic.",
+      "head": "Do this first",
+      "bullets": [
+        "Test in dev",
+        "Read migration guide",
+        "Then switch prod"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-26-claude-opus-56-upgrade-s6.wav",
+      "say": "Comment AI for a free website speed check. Send this to your developer.",
+      "head": "Comment AI",
+      "highlight": "AI",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment AI below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}

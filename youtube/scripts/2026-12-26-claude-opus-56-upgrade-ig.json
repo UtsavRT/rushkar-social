@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-26",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Instagram cut: Claude Opus 5.6 breaking changes",
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-26-claude-opus-56-upgrade-presenter.mp4",
+      "say": "Your AI app could fail on Claude Opus 5.6 and cost you users. What changed?",
+      "head": "AI app broken?",
+      "highlight": "broken",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Claude Opus 5.6 upgrade"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-26-claude-opus-56-upgrade-s3.wav",
+      "say": "No 30-day data retention? Requests fail with a 400 error, unless you qualify for ZDR.",
+      "head": "400 errors",
+      "highlight": "400",
+      "bullets": [
+        "30-day retention needed",
+        "Unless ZDR-eligible"
+      ],
+      "tag": "Notebookcheck, Dec 24"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-26-claude-opus-56-upgrade-ig-loop.wav",
+      "say": "So before you change that one model ID line, check this first, because",
+      "head": "Check first",
+      "highlight": "Check",
+      "bullets": [
+        "Changing the model ID?",
+        "Test in dev first"
+      ],
+      "tag": "Save your launch"
+    }
+  ],
+  "end_card": false
+}
