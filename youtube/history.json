@@ -516,7 +516,7 @@
    "playlist": "PLVbGba1UuNYU",
    "instagram_video": "videos/2026-12-26-claude-opus-56-upgrade-ig.mp4",
    "instagram_buffer_post_id": "6b2f7aa13b7750b7eae78a70",
-   "instagram_trial_media_id": null,
+   "instagram_trial_media_id": "18162419371525478",
    "linkedin_buffer_post_id": "6b2f7ab21190b2fe84f16cbf",
    "gmb_buffer_post_id": "6b2f7ab220526577bbb30e4f",
    "sources": [
@@ -535,7 +535,8 @@
    "instagram_caption": "Upgrading to Claude Opus 5.6? Changing just the model ID can break your AI app ...",
    "linkedin_scheduled": "2026-12-26T19:20:00+05:30",
    "gmb_scheduled": "2026-12-26T19:30:00+05:30",
-   "gmb_media": "image videos/2026-12-26-claude-opus-56-upgrade-cover.jpg (GMB refuses video)"
+   "gmb_media": "image videos/2026-12-26-claude-opus-56-upgrade-cover.jpg (GMB refuses video)",
+   "instagram_trial_caption": "8 changes in Claude Opus 5.6 can break code that worked on Opus 5.5. Is your AI app ready? ... AI avatar of our CTO Devansh Desai."
   }
  ],
  "replied_comments": [
