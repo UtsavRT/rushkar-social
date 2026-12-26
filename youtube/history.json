@@ -515,7 +515,7 @@
    "comment_keyword": "AI",
    "playlist": "PLVbGba1UuNYU",
    "instagram_video": "videos/2026-12-26-claude-opus-56-upgrade-ig.mp4",
-   "instagram_buffer_post_id": null,
+   "instagram_buffer_post_id": "6b2f7aa13b7750b7eae78a70",
    "instagram_trial_media_id": null,
    "linkedin_buffer_post_id": null,
    "gmb_buffer_post_id": null,
@@ -530,7 +530,9 @@
     "resolution": "720p",
     "balance_before": 439
    },
-   "playlist_item_id": "UExWYkdiYTFVdU5ZVS40NzZCMERDMjVEN0RFRThB"
+   "playlist_item_id": "UExWYkdiYTFVdU5ZVS40NzZCMERDMjVEN0RFRThB",
+   "instagram_scheduled": "2026-12-26T19:10:00+05:30",
+   "instagram_caption": "Upgrading to Claude Opus 5.6? Changing just the model ID can break your AI app ..."
   }
  ],
  "replied_comments": [
