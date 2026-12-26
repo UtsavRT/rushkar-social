@@ -528,7 +528,9 @@
    "higgsfield": {
     "presenter_job": "6a66bdb7-81a9-4ee2-837a-3259e62ae1f3",
     "resolution": "720p",
-    "balance_before": 439
+    "balance_before": 439,
+    "balance_after": 365.1,
+    "credits_used": 73.9
    },
    "playlist_item_id": "UExWYkdiYTFVdU5ZVS40NzZCMERDMjVEN0RFRThB",
    "instagram_scheduled": "2026-12-26T19:10:00+05:30",
@@ -536,7 +538,8 @@
    "linkedin_scheduled": "2026-12-26T19:20:00+05:30",
    "gmb_scheduled": "2026-12-26T19:30:00+05:30",
    "gmb_media": "image videos/2026-12-26-claude-opus-56-upgrade-cover.jpg (GMB refuses video)",
-   "instagram_trial_caption": "8 changes in Claude Opus 5.6 can break code that worked on Opus 5.5. Is your AI app ready? ... AI avatar of our CTO Devansh Desai."
+   "instagram_trial_caption": "8 changes in Claude Opus 5.6 can break code that worked on Opus 5.5. Is your AI app ready? ... AI avatar of our CTO Devansh Desai.",
+   "note": "AI pillar (last trending: 12-24 software, 12-25 digital marketing). Hook type: cost/loss question, hookscore 74 (dropped an earlier 76 hook that said 'before 2027' because no 2027 deadline exists). Facts: Anthropic 'What's new in Opus 5.6' (8 changes can break Opus 5.5 code) + migration guide (400 errors, 30-day retention) + Notebookcheck Dec 24 (30-day retention, 400 on Claude API, Dec 21 changelog). Presenter 720p (70 credits) took ~6 min; clip rendered a made-up 'Rushkar Technology' wall logo, blurred with an ffmpeg box blur (no re-generation, keeps the run under 100 credits). Full 43.5 s, IG cut 23.8 s, no atempo needed. No new YouTube or Instagram comments. Queue empty, so no second upload."
   }
  ],
  "replied_comments": [
