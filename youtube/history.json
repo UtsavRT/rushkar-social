@@ -517,8 +517,8 @@
    "instagram_video": "videos/2026-12-26-claude-opus-56-upgrade-ig.mp4",
    "instagram_buffer_post_id": "6b2f7aa13b7750b7eae78a70",
    "instagram_trial_media_id": null,
-   "linkedin_buffer_post_id": null,
-   "gmb_buffer_post_id": null,
+   "linkedin_buffer_post_id": "6b2f7ab21190b2fe84f16cbf",
+   "gmb_buffer_post_id": "6b2f7ab220526577bbb30e4f",
    "sources": [
     "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
     "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide",
@@ -532,7 +532,10 @@
    },
    "playlist_item_id": "UExWYkdiYTFVdU5ZVS40NzZCMERDMjVEN0RFRThB",
    "instagram_scheduled": "2026-12-26T19:10:00+05:30",
-   "instagram_caption": "Upgrading to Claude Opus 5.6? Changing just the model ID can break your AI app ..."
+   "instagram_caption": "Upgrading to Claude Opus 5.6? Changing just the model ID can break your AI app ...",
+   "linkedin_scheduled": "2026-12-26T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-26T19:30:00+05:30",
+   "gmb_media": "image videos/2026-12-26-claude-opus-56-upgrade-cover.jpg (GMB refuses video)"
   }
  ],
  "replied_comments": [
