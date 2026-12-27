@@ -559,7 +559,7 @@
    "playlist": "PLVbGba1UuNYU",
    "instagram_video": "videos/2026-12-27-cloudflare-autonomous-waf-ig.mp4",
    "instagram_buffer_post_id": "6b30ced97c55a0d3258a0ac5",
-   "instagram_trial_media_id": null,
+   "instagram_trial_media_id": "18669197185057546",
    "linkedin_buffer_post_id": null,
    "gmb_buffer_post_id": null,
    "sources": [
@@ -573,7 +573,8 @@
    },
    "playlist_item_id": "UExWYkdiYTFVdU5ZVS5EMEEwRUY5M0RDRTU3NDJC",
    "instagram_scheduled": "2026-12-27T19:10:00+05:30",
-   "instagram_caption": "Website security: your firewall can miss an attack when every single request looks normal ..."
+   "instagram_caption": "Website security: your firewall can miss an attack when every single request looks normal ...",
+   "instagram_trial_caption": "125,000 requests in 15 minutes, and not one looked like an attack. Would your website firewall notice? ... AI avatar of our CTO Devansh Desai."
   }
  ],
  "replied_comments": [
