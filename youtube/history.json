@@ -540,6 +540,37 @@
    "gmb_media": "image videos/2026-12-26-claude-opus-56-upgrade-cover.jpg (GMB refuses video)",
    "instagram_trial_caption": "8 changes in Claude Opus 5.6 can break code that worked on Opus 5.5. Is your AI app ready? ... AI avatar of our CTO Devansh Desai.",
    "note": "AI pillar (last trending: 12-24 software, 12-25 digital marketing). Hook type: cost/loss question, hookscore 74 (dropped an earlier 76 hook that said 'before 2027' because no 2027 deadline exists). Facts: Anthropic 'What's new in Opus 5.6' (8 changes can break Opus 5.5 code) + migration guide (400 errors, 30-day retention) + Notebookcheck Dec 24 (30-day retention, 400 on Claude API, Dec 21 changelog). Presenter 720p (70 credits) took ~6 min; clip rendered a made-up 'Rushkar Technology' wall logo, blurred with an ffmpeg box blur (no re-generation, keeps the run under 100 credits). Full 43.5 s, IG cut 23.8 s, no atempo needed. No new YouTube or Instagram comments. Queue empty, so no second upload."
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Cloudflare Autonomous WAF (closed beta, Dec 22, 2026): one site got about 125,000 requests for internal documents in 15 minutes, each looked normal and was not flagged by the per-request WAF attack score; 98% from one hosting network and TLS fingerprint, 25x normal traffic",
+   "script": "scripts/2026-12-27-cloudflare-autonomous-waf.json",
+   "video": "videos/2026-12-27-cloudflare-autonomous-waf.mp4",
+   "youtube_id": "I8QtTgidDrc",
+   "status": "published",
+   "title": "Cloudflare Autonomous WAF: 125,000 Requests in 15 Min #shorts",
+   "kind": "trending",
+   "pillar": "software",
+   "presenter": true,
+   "hook": "Your website could lose data to 125,000 requests in 15 minutes. Why did your firewall see nothing wrong?",
+   "onscreen_hook": "Firewall blind?",
+   "headline_stat": "about 125,000 requests in 15 minutes on one site (Cloudflare blog, Dec 22)",
+   "comment_keyword": "SECURE",
+   "playlist": null,
+   "instagram_video": "videos/2026-12-27-cloudflare-autonomous-waf-ig.mp4",
+   "instagram_buffer_post_id": null,
+   "instagram_trial_media_id": null,
+   "linkedin_buffer_post_id": null,
+   "gmb_buffer_post_id": null,
+   "sources": [
+    "https://blog.cloudflare.com/autonomous-waf/",
+    "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns"
+   ],
+   "higgsfield": {
+    "presenter_job": "4cbd9cfe-a3d1-4f07-98a9-353dcc8f41eb",
+    "resolution": "720p",
+    "balance_before": 338.1
+   }
   }
  ],
  "replied_comments": [
