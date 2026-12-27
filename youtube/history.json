@@ -560,8 +560,8 @@
    "instagram_video": "videos/2026-12-27-cloudflare-autonomous-waf-ig.mp4",
    "instagram_buffer_post_id": "6b30ced97c55a0d3258a0ac5",
    "instagram_trial_media_id": "18669197185057546",
-   "linkedin_buffer_post_id": null,
-   "gmb_buffer_post_id": null,
+   "linkedin_buffer_post_id": "6b30cf50c0bef71c69219d83",
+   "gmb_buffer_post_id": "6b30cf50c0bef71c69219d84",
    "sources": [
     "https://blog.cloudflare.com/autonomous-waf/",
     "https://thenextweb.com/news/cloudflare-autonomous-waf-beta-ai-agent-attack-campaigns"
@@ -569,12 +569,18 @@
    "higgsfield": {
     "presenter_job": "4cbd9cfe-a3d1-4f07-98a9-353dcc8f41eb",
     "resolution": "720p",
-    "balance_before": 338.1
+    "balance_before": 338.1,
+    "balance_after": 249.8,
+    "credits_used": 88.3
    },
    "playlist_item_id": "UExWYkdiYTFVdU5ZVS5EMEEwRUY5M0RDRTU3NDJC",
    "instagram_scheduled": "2026-12-27T19:10:00+05:30",
    "instagram_caption": "Website security: your firewall can miss an attack when every single request looks normal ...",
-   "instagram_trial_caption": "125,000 requests in 15 minutes, and not one looked like an attack. Would your website firewall notice? ... AI avatar of our CTO Devansh Desai."
+   "instagram_trial_caption": "125,000 requests in 15 minutes, and not one looked like an attack. Would your website firewall notice? ... AI avatar of our CTO Devansh Desai.",
+   "linkedin_scheduled": "2026-12-27T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-27T19:30:00+05:30",
+   "gmb_media": "image videos/2026-12-27-cloudflare-autonomous-waf-cover.jpg (GMB refuses video)",
+   "note": "Software pillar (last trending: 12-25 digital marketing, 12-26 AI). Hook type: surprising number + cost/loss question, hookscore 72. Facts: Cloudflare blog 'Introducing Autonomous WAF' (Dec 22; ~125,000 requests for internal documents in 15 min, >25x normal, 98% one hosting network and TLS fingerprint, not flagged by WAF attack score) + The Next Web Dec 23 (125,000 in 15 min, Enterprise closed beta, alert-only). Presenter 720p quoted 84 credits (longer 18-word line), clip 12.05 s with a 0.78 s pause cut by jump cut; prompt added 'no text, signs or logos' and the background came back clean. First render 50.6 s and '125,000' big stat overflowed the frame; capped inner pauses at 0.22 s + atempo 1.05 on scenes 2-6 and changed big to '125K' -> 45.3 s. IG cut 23.2 s. No new YouTube or Instagram comments. Queue empty, so no second upload."
   }
  ],
  "replied_comments": [

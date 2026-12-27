@@ -46,6 +46,9 @@ Apply every lesson below before rendering. At the end of each run add 1-3 new le
 - 2026-12-26: The 720p presenter clip invented a sharp 'Rushkar Technology' logo on the wall behind Devansh. Check the background for text in the presenter frame sheet; if it is there, blur that box with ffmpeg (split, crop, boxblur=22:3, overlay at the same x/y, copy audio) instead of paying for a re-generation, and keep the box clear of the head in every frame.
 - 2026-12-26: Don't add 'before 2027' to a hook just to lift hookscore STAKES when the topic has no real deadline; use a concrete cost instead ('...and cost you users') - scored 74 honestly.
 - 2026-12-26: 83-85 words with no long pauses rendered 43.5 s (below the 49 s cap), so atempo and pause capping are only needed when the trimmed-wav estimate passes 47 s; estimate first, don't apply them by default.
+- 2026-12-27: A 6-character big stat ('125,000') overflowed both edges of the frame. Keep `big` at 5 characters or fewer ('125K', '98%'); say the full number in the voice line.
+- 2026-12-27: Adding 'Plain background with no text, signs or logos.' to the presenter prompt gave a clean wall (no invented logo, no blur fix needed). Keep it in the prompt. An 18-word presenter line made the 720p quote 84 credits and a 12 s clip; keep the hook line at 15 words or fewer so the clip stays near 9 s and the run well under 100 credits.
+- 2026-12-27: Higgsfield balance is now 249.8 (< 300), so per 'Quality step-up' use 480p for the presenter clip until the balance is back at 300+.
 - Pre-upload checklist (fix anything that fails and re-render): hook readable on screen within 1.5 s with sound off; full video 40-50 s; every scene has big text and nothing overflows; captions readable; CTA scene complete; -ig cut 18-25 s and loops; title lint has no "x" except mobile length.
 
 ### C. Topics: latest trends in AI, software and digital marketing
