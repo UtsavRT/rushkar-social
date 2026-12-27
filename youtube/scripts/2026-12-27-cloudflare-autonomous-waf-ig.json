@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-27",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Instagram cut: Cloudflare Autonomous WAF 125,000 requests",
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-27-cloudflare-autonomous-waf-presenter.mp4",
+      "say": "Your website could lose data to 125,000 requests in 15 minutes. Why did your firewall see nothing wrong?",
+      "head": "Firewall blind?",
+      "highlight": "blind",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Cloudflare blog, Dec 22"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-27-cloudflare-autonomous-waf-s3.wav",
+      "say": "Each request looked normal, so the firewall didn't flag them. The pattern was the attack.",
+      "head": "Looked normal",
+      "highlight": "normal",
+      "bullets": [
+        "Not flagged one by one",
+        "Pattern = the attack"
+      ],
+      "tag": "Cloudflare blog, Dec 22"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-27-cloudflare-autonomous-waf-ig-loop.wav",
+      "say": "So if your traffic suddenly jumps, don't just celebrate. Check where it's coming from, because",
+      "head": "Traffic spike?",
+      "highlight": "spike",
+      "bullets": [
+        "Don't just celebrate",
+        "Check the source"
+      ],
+      "tag": "Save your site"
+    }
+  ],
+  "end_card": false
+}

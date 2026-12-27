@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-27",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Cloudflare Autonomous WAF (closed beta, Dec 22, 2026): one site got about 125,000 requests for internal documents in 15 minutes, each looked normal and was not flagged by the per-request WAF attack score; 98% from one hosting network and TLS fingerprint, 25x normal traffic",
+  "title": "Cloudflare Autonomous WAF: 125,000 Requests in 15 Min #shorts",
+  "description": "Can a firewall miss an attack where every request looks normal? Cloudflare says yes: a traditional WAF checks one request at a time, so it can't see an attack that only shows up as a pattern.\nIn its Autonomous WAF post (Dec 22, 2026), Cloudflare describes one site that got about 125,000 requests for internal documents in 15 minutes, more than 25 times its normal traffic, with 98% from one hosting network.\n\nIn this short: why each request looked harmless, the pattern that gave it away, and 3 things to set up on your own website (rate limits on sensitive pages, traffic-spike alerts, weekly log checks). Autonomous WAF itself is in closed beta for Cloudflare Enterprise customers. Comment SECURE for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #cybersecurity #cloudflare #websitesecurity #webdevelopment",
+  "tags": [
+    "cloudflare autonomous waf",
+    "cloudflare waf",
+    "web application firewall",
+    "website security",
+    "bot attack detection",
+    "rate limiting",
+    "how to protect website from bots",
+    "traffic spike attack",
+    "waf vs rate limiting",
+    "website scraping attack",
+    "cybersecurity for small business",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-27-cloudflare-autonomous-waf-presenter.mp4",
+      "say": "Your website could lose data to 125,000 requests in 15 minutes. Why did your firewall see nothing wrong?",
+      "head": "Firewall blind?",
+      "highlight": "blind",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Cloudflare blog, Dec 22"
+    },
+    {
+      "kind": "stat",
+      "big": "125K",
+      "audio": "../videos/2026-12-27-cloudflare-autonomous-waf-s2.wav",
+      "say": "Cloudflare says one site got 125,000 requests for internal documents in just 15 minutes.",
+      "head": "requests, 15 min",
+      "tag": "Cloudflare blog, Dec 22"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-27-cloudflare-autonomous-waf-s3.wav",
+      "say": "Each request looked normal, so the firewall didn't flag them. The pattern was the attack.",
+      "head": "Looked normal",
+      "highlight": "normal",
+      "bullets": [
+        "Not flagged one by one",
+        "Pattern = the attack"
+      ],
+      "tag": "Cloudflare blog, Dec 22"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-27-cloudflare-autonomous-waf-s4.wav",
+      "say": "Ninety-eight percent came from one network, at over 25 times normal traffic.",
+      "head": "98% one network",
+      "highlight": "98%",
+      "bullets": [
+        "25x normal traffic",
+        "Same TLS fingerprint"
+      ],
+      "tag": "Cloudflare blog, Dec 22"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-27-cloudflare-autonomous-waf-s5.wav",
+      "say": "So rate-limit sensitive pages, set alerts for traffic spikes, and check your logs weekly.",
+      "head": "Do this now",
+      "bullets": [
+        "Rate-limit key pages",
+        "Alert on traffic spikes",
+        "Check logs weekly"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-27-cloudflare-autonomous-waf-s6.wav",
+      "say": "Comment SECURE for a free website speed check. Send this to your developer.",
+      "head": "Comment SECURE",
+      "highlight": "SECURE",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment SECURE below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}
