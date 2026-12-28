@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-28",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Instagram cut: GA4 Ask Advisor + Google Trends traffic-drop check",
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-28-ga4-trends-traffic-drop-presenter.mp4",
+      "say": "Traffic dropped? You could waste money on the wrong fix. Which 1 question tells you?",
+      "head": "Not your fault?",
+      "highlight": "fault",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Google blog, Dec 21"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-28-ga4-trends-traffic-drop-s3.wav",
+      "say": "Ask it: did search interest in my category fall while my organic traffic dropped?",
+      "head": "Ask this 1 thing",
+      "highlight": "1 thing",
+      "bullets": [
+        "Category searches down?",
+        "While my traffic fell?"
+      ],
+      "tag": "Google's own example"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-28-ga4-trends-traffic-drop-ig-loop.wav",
+      "say": "So before you pay anyone for SEO fixes, check if the whole market dipped, because",
+      "head": "Market dip?",
+      "highlight": "dip",
+      "bullets": [
+        "Check before you pay",
+        "Trends vs your traffic"
+      ],
+      "tag": "Save your budget"
+    }
+  ],
+  "end_card": false
+}

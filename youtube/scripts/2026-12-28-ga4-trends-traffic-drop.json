@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-28",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Google Analytics Ask Advisor now integrates Google Trends search interest (Google blog, Dec 21, 2026; beta for English-language properties): ask whether an organic traffic drop matches lower search interest in your category",
+  "title": "Website Traffic Drop? Ask GA4 This 1 Question #shorts",
+  "description": "Why did my website traffic drop? Google Analytics can now help you tell: its AI assistant, Ask Advisor, pulls Google Trends search interest into the chat, so you can check if your whole category searched less or only your site lost traffic.\nGoogle announced it on Dec 21, 2026. Ask Advisor is in beta for English-language Google Analytics properties.\n\nIn this short: the 1 question to ask Ask Advisor, how to read the answer (market dip vs a problem on your site), and what to do if you don't have access yet (compare free Google Trends with your own traffic). Comment SEO for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #googleanalytics #ga4 #seo #digitalmarketing",
+  "tags": [
+    "why did my website traffic drop",
+    "website traffic drop",
+    "google analytics ask advisor",
+    "ask advisor google trends",
+    "ga4 ai assistant",
+    "google analytics 4",
+    "google trends",
+    "organic traffic drop",
+    "how to check traffic drop",
+    "seo traffic drop",
+    "ga4 new feature 2026",
+    "digital marketing tips",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-28-ga4-trends-traffic-drop-presenter.mp4",
+      "say": "Traffic dropped? You could waste money on the wrong fix. Which 1 question tells you?",
+      "head": "Not your fault?",
+      "highlight": "fault",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Google blog, Dec 21"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-28-ga4-trends-traffic-drop-s2.wav",
+      "say": "Google Analytics' AI assistant, Ask Advisor, now pulls in Google Trends search interest.",
+      "head": "GA4 + Trends",
+      "highlight": "Trends",
+      "bullets": [
+        "Ask Advisor AI chat",
+        "Search interest data"
+      ],
+      "tag": "Google blog, Dec 21"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-28-ga4-trends-traffic-drop-s3.wav",
+      "say": "Ask it: did search interest in my category fall while my organic traffic dropped?",
+      "head": "Ask this 1 thing",
+      "highlight": "1 thing",
+      "bullets": [
+        "Category searches down?",
+        "While my traffic fell?"
+      ],
+      "tag": "Google's own example"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-28-ga4-trends-traffic-drop-s4.wav",
+      "say": "If everyone's searches fell, it's the market. If only your traffic fell, check your site.",
+      "head": "Market or you?",
+      "highlight": "Market",
+      "bullets": [
+        "All down = market dip",
+        "Only you = fix your site"
+      ],
+      "tag": "How to read it"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-28-ga4-trends-traffic-drop-s5.wav",
+      "say": "It's in beta for English properties. No access? Compare free Google Trends with your traffic.",
+      "head": "No access yet?",
+      "highlight": "access",
+      "bullets": [
+        "Beta: English properties",
+        "Open Google Trends free",
+        "Compare with your traffic"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-28-ga4-trends-traffic-drop-s6.wav",
+      "say": "Comment SEO for a free website speed check. Send this to whoever runs your marketing.",
+      "head": "Comment SEO",
+      "highlight": "SEO",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment SEO below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}
