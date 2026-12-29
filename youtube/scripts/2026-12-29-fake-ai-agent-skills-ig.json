@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-29",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "topic": "Instagram cut: fake AI agent skills on skills.sh",
+  "scenes": [
+    {"kind": "hook", "video": "../videos/2026-12-29-fake-ai-agent-skills-presenter.mp4",
+     "say": "Your AI agent skill could cost you saved passwords. About 9,100 are fake. Which ones?",
+     "head": "Your passwords?", "highlight": "passwords", "name": "Devansh Desai", "role": "CTO, Rushkar Technology", "tag": "JFrog research, Dec 22"},
+    {"kind": "point", "audio": "../videos/2026-12-29-fake-ai-agent-skills-s3.wav",
+     "say": "Over Christmas, the top two search results for Claude Code CLI were malware.",
+     "head": "Top 2 = malware", "highlight": "Top 2",
+     "bullets": ["Search: claude code cli", "Trending #1 to #6 too"], "tag": "AIR Security, Dec 26"},
+    {"kind": "point", "audio": "../videos/2026-12-29-fake-ai-agent-skills-ig-loop.wav",
+     "say": "So before your team installs the next trending skill, read it first, because",
+     "head": "Read it first", "highlight": "Read",
+     "bullets": ["Trending isn't safe", "Check its scripts"], "tag": "Save your passwords"}
+  ],
+  "end_card": false
+}
