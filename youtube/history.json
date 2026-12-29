@@ -651,8 +651,12 @@
    "higgsfield": {
     "presenter_job": "487444b0-6af2-4097-ae84-a2b83c64a58b",
     "resolution": "480p",
-    "balance_before": 233.5
-   }
+    "balance_before": 233.5,
+    "balance_after": 214.2,
+    "credits_used": 19.3
+   },
+   "playlist": "PLVbGba1UuNYU",
+   "playlist_item_id": "UExWYkdiYTFVdU5ZVS4zMDg5MkQ5MEVDMEM1NTg2"
   }
  ],
  "replied_comments": [
