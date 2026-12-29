@@ -642,7 +642,7 @@
    "instagram_buffer_post_id": "6b33705a540cfa944392a1a2",
    "instagram_trial_media_id": "18117729500579627",
    "linkedin_buffer_post_id": "6b3370b713c76ae0623032ab",
-   "gmb_buffer_post_id": null,
+   "gmb_buffer_post_id": "6b3370c428d8733306f6e3c4",
    "sources": [
     "https://www.air.security/blog-posts/the-naughty-list",
     "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
@@ -660,7 +660,10 @@
    "instagram_scheduled": "2026-12-29T19:10:00+05:30",
    "instagram_caption": "Using AI coding agents? That \"popular\" agent skill could steal your saved passwords 🔐\n\nJFrog counted about 9,100 fake AI agent skills on skills.sh pushing a Windows password stealer.\nOver Christmas, the top 2 skills.sh results for \"claude code cli\" were malware (AIR Security, Dec 26).\nTrending doesn't mean safe: read the SKILL.md and its scripts before you install.\nAlready installed one on Windows? Isolate the PC and change passwords from a clean device.\n\nSend this to a developer friend who uses Claude Code or AI agents 📩\nFollow @rushkartechnology for a daily tech tip\nComment AI for a free website speed check.\nPresented by an AI avatar of our CTO, Devansh Desai.\n\n#aiagents #cybersecurity #claudecode #developers",
    "instagram_trial_caption": "Before your team installs the next trending AI agent skill, check this first ⚠️\n\nOver Christmas, the top 2 skills.sh search results for \"claude code cli\" were malware (AIR Security, Dec 26).\nJFrog counted about 9,100 fake agent skills pushing a Windows password stealer.\nRead the SKILL.md and its scripts, and install from a commit you reviewed.\n\nSend this to whoever manages your dev team 📩\nFollow @rushkartechnology for a daily tech tip\nComment AI for a free website speed check.\n\n#aiagents #cybersecurity #claudecode #devsecops\n\nAI avatar of our CTO Devansh Desai.",
-   "linkedin_scheduled": "2026-12-29T19:20:00+05:30"
+   "linkedin_scheduled": "2026-12-29T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-29T19:30:00+05:30",
+   "gmb_media": "image videos/2026-12-29-fake-ai-agent-skills-cover.jpg (GMB refuses video)",
+   "note": "AI pillar (last trending: 12-26 AI, 12-27 software, 12-28 DM). Hook type: cost/loss + surprising number, hookscore 71 (15-word presenter line). Facts: AIR Security research blog Dec 26 (primary: top 2 skills.sh results for 'claude code cli' malware, trending #1-#6 over Christmas) + The Hacker News Dec 21/22 on JFrog (~9,100 fake skills, Windows infostealer) + Crypto Briefing (9,100). 480p presenter quoted 15 credits; 10.04 s clip, cut a 1.2 s mid pause -> 9.09 s; clean background. Full video 47.07 s, IG cut 22.33 s. No new YouTube or Instagram comments. Queue empty, so no second upload. Tuesday: no Devansh personal LinkedIn post."
   }
  ],
  "replied_comments": [
