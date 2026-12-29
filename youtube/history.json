@@ -639,7 +639,7 @@
    "headline_stat": "about 9,100 fake skills on skills.sh (JFrog, via The Hacker News Dec 22 update)",
    "comment_keyword": "AI",
    "instagram_video": "videos/2026-12-29-fake-ai-agent-skills-ig.mp4",
-   "instagram_buffer_post_id": null,
+   "instagram_buffer_post_id": "6b33705a540cfa944392a1a2",
    "instagram_trial_media_id": null,
    "linkedin_buffer_post_id": null,
    "gmb_buffer_post_id": null,
@@ -656,7 +656,9 @@
     "credits_used": 19.3
    },
    "playlist": "PLVbGba1UuNYU",
-   "playlist_item_id": "UExWYkdiYTFVdU5ZVS4zMDg5MkQ5MEVDMEM1NTg2"
+   "playlist_item_id": "UExWYkdiYTFVdU5ZVS4zMDg5MkQ5MEVDMEM1NTg2",
+   "instagram_scheduled": "2026-12-29T19:10:00+05:30",
+   "instagram_caption": "Using AI coding agents? That \"popular\" agent skill could steal your saved passwords 🔐\n\nJFrog counted about 9,100 fake AI agent skills on skills.sh pushing a Windows password stealer.\nOver Christmas, the top 2 skills.sh results for \"claude code cli\" were malware (AIR Security, Dec 26).\nTrending doesn't mean safe: read the SKILL.md and its scripts before you install.\nAlready installed one on Windows? Isolate the PC and change passwords from a clean device.\n\nSend this to a developer friend who uses Claude Code or AI agents 📩\nFollow @rushkartechnology for a daily tech tip\nComment AI for a free website speed check.\nPresented by an AI avatar of our CTO, Devansh Desai.\n\n#aiagents #cybersecurity #claudecode #developers"
   }
  ],
  "replied_comments": [
