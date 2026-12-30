@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-30",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {
+    "name": "Rushkar Technology",
+    "url": "rushkar.com"
+  },
+  "topic": "Apple App Store age rating: two new declarations (Shared Location; Dating and Relationships) in App Store Connect, required for every app by January 12, 2027 (Apple Developer News, Nov 2, 2026). Dating and Relationships = minimum 18+ rating; Brazil A16/A18.",
+  "title": "App Store Age Rating Questions: Jan 12, 2027 Deadline #shorts",
+  "description": "What are Apple's new App Store age rating questions? Every iPhone and iPad app must answer two new declarations in App Store Connect, Shared Location and Dating and Relationships, by January 12, 2027.\nApple says apps with dating features or an AI companion that engages in romantic content get a minimum 18+ rating (Apple Developer News, Nov 2, 2026).\n\nIn this short: the January 12 deadline, what each question means, which apps become 18+, where to answer it (App Store Connect > App Information > Age Rating), and why you should check with your developer today. Comment APP for a free website speed check.\n\nRushkar Technology builds web, mobile and AI apps: https://rushkar.com\n\nPresenter: AI avatar of Devansh Desai (CTO, Rushkar Technology), used with his consent.\n\n#shorts #appstore #iosdev #appdevelopment",
+  "tags": [
+    "app store age rating",
+    "app store age rating questions",
+    "apple age rating update",
+    "app store connect age rating",
+    "january 12 2027 app store deadline",
+    "shared location age rating",
+    "dating and relationships age rating",
+    "app store 18+ rating",
+    "ios app update requirements",
+    "apple developer news",
+    "how to update age rating app store connect",
+    "ios app development",
+    "Rushkar Technology"
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "video": "../videos/2026-12-30-app-store-age-rating-presenter.mp4",
+      "say": "Your iPhone app owes Apple 2 answers before January 12. Did your developer send them?",
+      "head": "2 answers owed?",
+      "highlight": "2 answers",
+      "name": "Devansh Desai",
+      "role": "CTO, Rushkar Technology",
+      "tag": "Apple Developer, Nov 2"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-30-app-store-age-rating-s2.wav",
+      "say": "Apple says every app must complete two new age rating declarations by January 12, 2027.",
+      "head": "Jan 12 deadline",
+      "highlight": "Jan 12",
+      "bullets": [
+        "Every App Store app",
+        "Even if nothing changed"
+      ],
+      "tag": "Apple Developer News"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-30-app-store-age-rating-s3.wav",
+      "say": "Question one, shared location: does your app share someone's real location with another person or group?",
+      "head": "Shared location?",
+      "highlight": "Shared",
+      "bullets": [
+        "With a person or group",
+        "Brazil: rated A16"
+      ],
+      "tag": "Question 1"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-30-app-store-age-rating-s4.wav",
+      "say": "Question two: dating features, or an AI companion with romantic content? That means 18 plus.",
+      "head": "18+ for dating",
+      "highlight": "18+",
+      "bullets": [
+        "Real-people dating",
+        "Romantic AI companions"
+      ],
+      "tag": "Question 2"
+    },
+    {
+      "kind": "point",
+      "audio": "../videos/2026-12-30-app-store-age-rating-s5.wav",
+      "say": "Open App Store Connect, go to App Information, and answer both age rating questions today.",
+      "head": "Answer today",
+      "highlight": "today",
+      "bullets": [
+        "App Store Connect",
+        "App Information",
+        "Age Rating: 2 answers"
+      ],
+      "tag": "Your to-do"
+    },
+    {
+      "kind": "cta",
+      "audio": "../videos/2026-12-30-app-store-age-rating-s6.wav",
+      "say": "Comment APP for a free website speed check. Send this to your app developer.",
+      "head": "Comment APP",
+      "highlight": "APP",
+      "sub": "Free website speed check",
+      "bullets": [
+        "Comment APP below",
+        "Get your speed check"
+      ],
+      "tag": "Rushkar Technology"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-30",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "topic": "Instagram cut: App Store age rating questions due Jan 12, 2027",
+  "scenes": [
+    {"kind": "hook", "video": "../videos/2026-12-30-app-store-age-rating-presenter.mp4",
+     "say": "Your iPhone app owes Apple 2 answers before January 12. Did your developer send them?",
+     "head": "2 answers owed?", "highlight": "2 answers", "name": "Devansh Desai", "role": "CTO, Rushkar Technology", "tag": "Apple Developer, Nov 2"},
+    {"kind": "point", "audio": "../videos/2026-12-30-app-store-age-rating-s4.wav",
+     "say": "Question two: dating features, or an AI companion with romantic content? That means 18 plus.",
+     "head": "18+ for dating", "highlight": "18+",
+     "bullets": ["Real-people dating", "Romantic AI companions"], "tag": "Question 2"},
+    {"kind": "point", "audio": "../videos/2026-12-30-app-store-age-rating-ig-loop.wav",
+     "say": "So check with your developer before January 12, because",
+     "head": "Ask your dev", "highlight": "Ask",
+     "bullets": ["Every App Store app", "Due Jan 12, 2027"], "tag": "App Store Connect"}
+  ],
+  "end_card": false
+}
