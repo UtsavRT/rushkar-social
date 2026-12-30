@@ -684,7 +684,7 @@
    "instagram_buffer_post_id": "6b34c30d131484acae683cfe",
    "instagram_trial_media_id": "18110165768375804",
    "linkedin_buffer_post_id": "6b34c34f929979eff7af95e8",
-   "gmb_buffer_post_id": null,
+   "gmb_buffer_post_id": "6b34c35b83506ddadd2b8714",
    "playlist": "PLVbGba1UuNYU",
    "playlist_item_id": "UExWYkdiYTFVdU5ZVS41Mzk2QTAxMTkzNDk4MDhF",
    "sources": [
@@ -695,12 +695,17 @@
    "higgsfield": {
     "presenter_job": "125fd9c8-d9c6-4917-9561-b3dcc2735923",
     "resolution": "480p",
-    "balance_before": 214.2
+    "balance_before": 214.2,
+    "balance_after": 198.3,
+    "credits_used": 15.9
    },
    "instagram_scheduled": "2026-12-30T19:10:00+05:30",
    "instagram_caption": "Have an iPhone app? Apple's new App Store age rating questions are due January 12, 2027 📱\n\nEvery App Store app must answer 2 new declarations in App Store Connect.\n1) Shared Location: does your app share real-world location with another person or group?\n2) Dating and Relationships: dating features or a romantic AI companion means a minimum 18+ rating.\nSource: Apple Developer News, Nov 2, 2026.\n\nSend this to a founder friend who has an app on the App Store 📩\nFollow @rushkartechnology for a daily tech tip\nComment APP for a free website speed check.\nPresented by an AI avatar of our CTO, Devansh Desai.\n\n#appstore #iosdev #appdevelopment #mobileapps",
    "instagram_trial_caption": "Your developer may not have told you: Apple wants 2 new App Store answers by January 12, 2027 ⏳\n\nEvery iPhone and iPad app must complete two age rating declarations in App Store Connect: Shared Location, and Dating and Relationships.\nApps with dating features or a romantic AI companion get a minimum 18+ rating (Apple Developer News, Nov 2, 2026).\nWhere: App Store Connect, App Information, Age Rating.\n\nSend this to whoever manages your app 📩\nFollow @rushkartechnology for a daily tech tip\nComment APP for a free website speed check.\n\n#appstore #iosdev #appdevelopment #startups\n\nAI avatar of our CTO Devansh Desai.",
-   "linkedin_scheduled": "2026-12-30T19:20:00+05:30"
+   "linkedin_scheduled": "2026-12-30T19:20:00+05:30",
+   "gmb_scheduled": "2026-12-30T19:30:00+05:30",
+   "gmb_media": "image videos/2026-12-30-app-store-age-rating-cover.jpg (GMB refuses video)",
+   "note": "Software pillar (last trending: 12-27 software, 12-28 DM, 12-29 AI). First app-store/mobile topic; deadline + scenario hook ('Your iPhone app owes Apple 2 answers'), hookscore 73. Facts: Apple Developer News Nov 2, 2026 (primary) + Digital Trends + DEV Community Dec 29 coverage. First upload got HTTP 400 'invalid video description' because of '>' characters; replaced with commas. 480p presenter quoted 10.5 credits; 7.04 s clip, cut a 1.2 s pause and 0.65 s tail -> 5.64 s; clean background. First render 39.3 s (<40), so s2/s3 lines were extended by ~4 words each (2 credits) -> 43.3 s; IG cut 18.2 s. No YouTube or Instagram comments in the last 7 days. Queue empty, no second upload. Wednesday: no Devansh personal LinkedIn channel in Buffer, skipped."
   }
  ],
  "replied_comments": [
