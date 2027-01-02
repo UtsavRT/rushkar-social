@@ -706,6 +706,40 @@
    "gmb_scheduled": "2026-12-30T19:30:00+05:30",
    "gmb_media": "image videos/2026-12-30-app-store-age-rating-cover.jpg (GMB refuses video)",
    "note": "Software pillar (last trending: 12-27 software, 12-28 DM, 12-29 AI). First app-store/mobile topic; deadline + scenario hook ('Your iPhone app owes Apple 2 answers'), hookscore 73. Facts: Apple Developer News Nov 2, 2026 (primary) + Digital Trends + DEV Community Dec 29 coverage. First upload got HTTP 400 'invalid video description' because of '>' characters; replaced with commas. 480p presenter quoted 10.5 credits; 7.04 s clip, cut a 1.2 s pause and 0.65 s tail -> 5.64 s; clean background. First render 39.3 s (<40), so s2/s3 lines were extended by ~4 words each (2 credits) -> 43.3 s; IG cut 18.2 s. No YouTube or Instagram comments in the last 7 days. Queue empty, no second upload. Wednesday: no Devansh personal LinkedIn channel in Buffer, skipped."
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "Google Ads account pausing expanded to restricted content needing certification/verification (was gambling only; now e.g. some healthcare and medicines, crypto, prediction markets, dating, copyrights); apply or remove ads before Jan 30, 2027; deleting/editing ads won't unpause (Google Ads Help, posted Dec 30, 2026)",
+   "script": "scripts/2027-01-02-google-ads-account-pausing.json",
+   "video": "videos/2027-01-02-google-ads-account-pausing.mp4",
+   "youtube_id": null,
+   "status": "rendered_upload_pending",
+   "title": "Google Ads Certification Deadline: Jan 30, 2027 #shorts",
+   "kind": "trending",
+   "pillar": "digital marketing",
+   "presenter": true,
+   "hook": "Your whole Google Ads account could stop after January 30. Which ads put it at risk?",
+   "onscreen_hook": "Account paused?",
+   "headline_stat": "Apply for certification before Jan 30, 2027 or risk a full Google Ads account pause (Google Ads Help, Dec 30)",
+   "comment_keyword": "SEO",
+   "instagram_video": "videos/2027-01-02-google-ads-account-pausing-ig.mp4",
+   "instagram_buffer_post_id": null,
+   "instagram_trial_media_id": null,
+   "linkedin_buffer_post_id": null,
+   "gmb_buffer_post_id": null,
+   "playlist": "PLVbGba1UuNYU",
+   "playlist_item_id": null,
+   "sources": [
+    "https://support.google.com/adspolicy/answer/19018884",
+    "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+    "https://mktmovers.com/latest-news/google-ads-account-pausing-certification/"
+   ],
+   "higgsfield": {
+    "presenter_job": "7ce8620b-b1e9-48a9-abe2-3085eb769975",
+    "resolution": "480p",
+    "balance_before": 198.3
+   },
+   "note": "Upload at 02:45 UTC refused by Windsor: 'daily YouTube upload capacity is used up, resets at midnight Pacific' (no upload via Windsor since Dec 30, so the limit is on Windsor's side). Retry after 08:00 UTC (13:30 IST)."
   }
  ],
  "replied_comments": [
