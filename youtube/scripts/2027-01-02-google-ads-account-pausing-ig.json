@@ -1,0 +1,22 @@
+{
+  "date": "2027-01-02",
+  "voice": "am_michael",
+  "speed": 1.07,
+  "presenter": true,
+  "brand": {"name": "Rushkar Technology", "url": "rushkar.com"},
+  "topic": "Instagram cut: Google Ads account pausing for missing certification, deadline Jan 30, 2027",
+  "scenes": [
+    {"kind": "hook", "video": "../videos/2027-01-02-google-ads-account-pausing-presenter.mp4",
+     "say": "Your whole Google Ads account could stop after January 30. Which ads put it at risk?",
+     "head": "Account paused?", "highlight": "paused", "name": "Devansh Desai", "role": "CTO, Rushkar Technology", "tag": "Google Ads Help, Dec 30"},
+    {"kind": "point", "audio": "../videos/2027-01-02-google-ads-account-pausing-s4.wav",
+     "say": "The trap: deleting or editing the ad won't unpause your account. Only approved certification does.",
+     "head": "No quick fix", "highlight": "No",
+     "bullets": ["Health, crypto, dating ads", "Editing won't unpause"], "tag": "Google Ads policy"},
+    {"kind": "point", "audio": "../videos/2027-01-02-google-ads-account-pausing-ig-loop.wav",
+     "say": "So check your campaigns before January 30, because",
+     "head": "Jan 30: act now", "highlight": "Jan 30",
+     "bullets": ["Apply for certification", "Or remove those ads"], "tag": "Your to-do"}
+  ],
+  "end_card": false
+}
