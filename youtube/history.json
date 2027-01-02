@@ -723,7 +723,7 @@
    "headline_stat": "Apply for certification before Jan 30, 2027 or risk a full Google Ads account pause (Google Ads Help, Dec 30)",
    "comment_keyword": "SEO",
    "instagram_video": "videos/2027-01-02-google-ads-account-pausing-ig.mp4",
-   "instagram_buffer_post_id": null,
+   "instagram_buffer_post_id": "6b38b39d4ded4d9c91681e73",
    "instagram_trial_media_id": null,
    "linkedin_buffer_post_id": null,
    "gmb_buffer_post_id": null,
@@ -739,7 +739,8 @@
     "resolution": "480p",
     "balance_before": 198.3
    },
-   "note": "Upload at 02:45 UTC refused by Windsor: 'daily YouTube upload capacity is used up, resets at midnight Pacific' (no upload via Windsor since Dec 30, so the limit is on Windsor's side). Retry after 08:00 UTC (13:30 IST)."
+   "note": "Upload at 02:45 UTC refused by Windsor: 'daily YouTube upload capacity is used up, resets at midnight Pacific' (no upload via Windsor since Dec 30, so the limit is on Windsor's side). Retry after 08:00 UTC (13:30 IST).",
+   "instagram_scheduled": "2027-01-02T19:10:00+05:30"
   }
  ],
  "replied_comments": [
