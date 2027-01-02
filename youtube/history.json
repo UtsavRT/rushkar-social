@@ -724,7 +724,7 @@
    "comment_keyword": "SEO",
    "instagram_video": "videos/2027-01-02-google-ads-account-pausing-ig.mp4",
    "instagram_buffer_post_id": "6b38b39d4ded4d9c91681e73",
-   "instagram_trial_media_id": null,
+   "instagram_trial_media_id": "18593704801076852",
    "linkedin_buffer_post_id": "6b38b3ac85d68a419cab2129",
    "gmb_buffer_post_id": "6b38b3bb5491fab3509af14e",
    "playlist": "PLVbGba1UuNYU",
@@ -737,13 +737,17 @@
    "higgsfield": {
     "presenter_job": "7ce8620b-b1e9-48a9-abe2-3085eb769975",
     "resolution": "480p",
-    "balance_before": 198.3
+    "balance_before": 198.3,
+    "balance_after": 182.1,
+    "credits_used": 16.2
    },
-   "note": "Upload at 02:45 UTC refused by Windsor: 'daily YouTube upload capacity is used up, resets at midnight Pacific' (no upload via Windsor since Dec 30, so the limit is on Windsor's side). Retry after 08:00 UTC (13:30 IST).",
+   "note": "Upload at 02:45 UTC refused by Windsor: 'daily YouTube upload capacity is used up, resets at midnight Pacific' (no upload via Windsor since Dec 30, so the limit is on Windsor's side). Retry after 08:00 UTC (13:30 IST). Retry at 08:20 UTC succeeded: mhi-KSK_YoQ public; playlist, IG Buffer 19:10, LinkedIn 19:20, GMB 19:30 scheduled; trial reel posted. Saturday: no Devansh LinkedIn post (Mon/Wed/Fri only). No comments in last 7 days. Queue empty.",
    "instagram_scheduled": "2027-01-02T19:10:00+05:30",
    "linkedin_scheduled": "2027-01-02T19:20:00+05:30",
    "gmb_scheduled": "2027-01-02T19:30:00+05:30",
-   "gmb_media": "image videos/2027-01-02-google-ads-account-pausing-cover.jpg (GMB refuses video)"
+   "gmb_media": "image videos/2027-01-02-google-ads-account-pausing-cover.jpg (GMB refuses video)",
+   "instagram_caption": "Run Google Ads? Your whole ads account could be paused after January 30, 2027 (see Buffer post 6b38b39d4ded4d9c91681e73)",
+   "instagram_trial_caption": "Deleting the ad won't save your Google Ads account after January 30, 2027 ... AI avatar of our CTO Devansh Desai."
   }
  ],
  "replied_comments": [
