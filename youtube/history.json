@@ -725,7 +725,7 @@
    "instagram_video": "videos/2027-01-02-google-ads-account-pausing-ig.mp4",
    "instagram_buffer_post_id": "6b38b39d4ded4d9c91681e73",
    "instagram_trial_media_id": null,
-   "linkedin_buffer_post_id": null,
+   "linkedin_buffer_post_id": "6b38b3ac85d68a419cab2129",
    "gmb_buffer_post_id": null,
    "playlist": "PLVbGba1UuNYU",
    "playlist_item_id": "UExWYkdiYTFVdU5ZVS5EQUE1NTFDRjcwMDg0NEMz",
@@ -740,7 +740,8 @@
     "balance_before": 198.3
    },
    "note": "Upload at 02:45 UTC refused by Windsor: 'daily YouTube upload capacity is used up, resets at midnight Pacific' (no upload via Windsor since Dec 30, so the limit is on Windsor's side). Retry after 08:00 UTC (13:30 IST).",
-   "instagram_scheduled": "2027-01-02T19:10:00+05:30"
+   "instagram_scheduled": "2027-01-02T19:10:00+05:30",
+   "linkedin_scheduled": "2027-01-02T19:20:00+05:30"
   }
  ],
  "replied_comments": [
